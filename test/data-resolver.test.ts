@@ -32,7 +32,7 @@ describe('data resolver', () => {
   test('discovers data versions in Minecraft version order', () => {
     const versions = discoverDataVersions();
     expect(versions.slice(0, 3)).toEqual(['1.12', '1.13', '1.14']);
-    expect(versions.at(-1)).toBe('26.3');
+    expect(versions.at(-1)).toBe('26.4');
   });
 
   test('every data version lists each item id once', () => {
