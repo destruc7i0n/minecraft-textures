@@ -38,7 +38,7 @@
     },
     {
       "id": "minecraft:grass",
-      "readable": "Grass",
+      "readable": "Grass Block",
       "texture": "1.12/grass.png"
     },
     {
@@ -63,32 +63,32 @@
     },
     {
       "id": "minecraft:planks",
-      "readable": "Oak Wood Plank",
+      "readable": "Oak Wood Planks",
       "texture": "1.12/planks.png"
     },
     {
       "id": "minecraft:planks:1",
-      "readable": "Spruce Wood Plank",
+      "readable": "Spruce Wood Planks",
       "texture": "1.12/planks_1.png"
     },
     {
       "id": "minecraft:planks:2",
-      "readable": "Birch Wood Plank",
+      "readable": "Birch Wood Planks",
       "texture": "1.12/planks_2.png"
     },
     {
       "id": "minecraft:planks:3",
-      "readable": "Jungle Wood Plank",
+      "readable": "Jungle Wood Planks",
       "texture": "1.12/planks_3.png"
     },
     {
       "id": "minecraft:planks:4",
-      "readable": "Acacia Wood Plank",
+      "readable": "Acacia Wood Planks",
       "texture": "1.12/planks_4.png"
     },
     {
       "id": "minecraft:planks:5",
-      "readable": "Dark Oak Wood Plank",
+      "readable": "Dark Oak Wood Planks",
       "texture": "1.12/planks_5.png"
     },
     {
@@ -358,7 +358,7 @@
     },
     {
       "id": "minecraft:tallgrass:1",
-      "readable": "Tall Grass",
+      "readable": "Grass",
       "texture": "1.12/tallgrass_1.png"
     },
     {
@@ -518,12 +518,12 @@
     },
     {
       "id": "minecraft:gold_block",
-      "readable": "Gold Block",
+      "readable": "Block of Gold",
       "texture": "1.12/gold_block.png"
     },
     {
       "id": "minecraft:iron_block",
-      "readable": "Iron Block",
+      "readable": "Block of Iron",
       "texture": "1.12/iron_block.png"
     },
     {
@@ -548,12 +548,12 @@
     },
     {
       "id": "minecraft:stone_slab:4",
-      "readable": "Brick Slab",
+      "readable": "Bricks Slab",
       "texture": "1.12/stone_slab_4.png"
     },
     {
       "id": "minecraft:stone_slab:5",
-      "readable": "Stone Brick Slab",
+      "readable": "Stone Bricks Slab",
       "texture": "1.12/stone_slab_5.png"
     },
     {
@@ -623,7 +623,7 @@
     },
     {
       "id": "minecraft:diamond_block",
-      "readable": "Diamond Block",
+      "readable": "Block of Diamond",
       "texture": "1.12/diamond_block.png"
     },
     {
@@ -1003,7 +1003,7 @@
     },
     {
       "id": "minecraft:end_portal_frame",
-      "readable": "End Portal Frame",
+      "readable": "End Portal",
       "texture": "1.12/end_portal_frame.png"
     },
     {
@@ -1018,7 +1018,7 @@
     },
     {
       "id": "minecraft:redstone_lamp",
-      "readable": "Redstone Lamp (inactive)",
+      "readable": "Redstone Lamp",
       "texture": "1.12/redstone_lamp.png"
     },
     {
@@ -1073,7 +1073,7 @@
     },
     {
       "id": "minecraft:emerald_block",
-      "readable": "Emerald Block",
+      "readable": "Block of Emerald",
       "texture": "1.12/emerald_block.png"
     },
     {
@@ -1138,12 +1138,12 @@
     },
     {
       "id": "minecraft:light_weighted_pressure_plate",
-      "readable": "Weighted Pressure Plate (light)",
+      "readable": "Weighted Pressure Plate (Light)",
       "texture": "1.12/light_weighted_pressure_plate.png"
     },
     {
       "id": "minecraft:heavy_weighted_pressure_plate",
-      "readable": "Weighted Pressure Plate (heavy)",
+      "readable": "Weighted Pressure Plate (Heavy)",
       "texture": "1.12/heavy_weighted_pressure_plate.png"
     },
     {
@@ -1153,7 +1153,7 @@
     },
     {
       "id": "minecraft:redstone_block",
-      "readable": "Redstone Block",
+      "readable": "Block of Redstone",
       "texture": "1.12/redstone_block.png"
     },
     {
@@ -1168,7 +1168,7 @@
     },
     {
       "id": "minecraft:quartz_block",
-      "readable": "Quartz Block",
+      "readable": "Block of Quartz",
       "texture": "1.12/quartz_block.png"
     },
     {
@@ -2273,7 +2273,7 @@
     },
     {
       "id": "minecraft:wheat_seeds",
-      "readable": "Wheat Seeds",
+      "readable": "Seeds",
       "texture": "1.12/wheat_seeds.png"
     },
     {
@@ -2288,7 +2288,7 @@
     },
     {
       "id": "minecraft:leather_helmet",
-      "readable": "Leather Helmet",
+      "readable": "Leather Cap",
       "texture": "1.12/leather_helmet.png"
     },
     {
@@ -2308,22 +2308,22 @@
     },
     {
       "id": "minecraft:chainmail_helmet",
-      "readable": "Chainmail Helmet",
+      "readable": "Chain Helmet",
       "texture": "1.12/chainmail_helmet.png"
     },
     {
       "id": "minecraft:chainmail_chestplate",
-      "readable": "Chainmail Chestplate",
+      "readable": "Chain Chestplate",
       "texture": "1.12/chainmail_chestplate.png"
     },
     {
       "id": "minecraft:chainmail_leggings",
-      "readable": "Chainmail Leggings",
+      "readable": "Chain Leggings",
       "texture": "1.12/chainmail_leggings.png"
     },
     {
       "id": "minecraft:chainmail_boots",
-      "readable": "Chainmail Boots",
+      "readable": "Chain Boots",
       "texture": "1.12/chainmail_boots.png"
     },
     {
@@ -2478,7 +2478,7 @@
     },
     {
       "id": "minecraft:milk_bucket",
-      "readable": "Milk Bucket",
+      "readable": "Milk",
       "texture": "1.12/milk_bucket.png"
     },
     {
@@ -2583,7 +2583,7 @@
     },
     {
       "id": "minecraft:dye",
-      "readable": "Ink Sack",
+      "readable": "Ink Sac",
       "texture": "1.12/dye.png"
     },
     {
@@ -2598,7 +2598,7 @@
     },
     {
       "id": "minecraft:dye:3",
-      "readable": "Coco Beans",
+      "readable": "Cocoa Beans",
       "texture": "1.12/dye_3.png"
     },
     {
@@ -3093,32 +3093,32 @@
     },
     {
       "id": "minecraft:skull",
-      "readable": "Mob Head (Skeleton)",
+      "readable": "Skeleton Skull",
       "texture": "1.12/skull_2.png"
     },
     {
       "id": "minecraft:skull:1",
-      "readable": "Mob Head (Wither Skeleton)",
+      "readable": "Wither Skeleton Skull",
       "texture": "1.12/skull_1.png"
     },
     {
       "id": "minecraft:skull:2",
-      "readable": "Mob Head (Zombie)",
+      "readable": "Zombie Head",
       "texture": "1.12/skull_2_2.png"
     },
     {
       "id": "minecraft:skull:3",
-      "readable": "Mob Head (Human)",
+      "readable": "Head",
       "texture": "1.12/skull_3.png"
     },
     {
       "id": "minecraft:skull:4",
-      "readable": "Mob Head (Creeper)",
+      "readable": "Creeper Head",
       "texture": "1.12/skull_4.png"
     },
     {
       "id": "minecraft:skull:5",
-      "readable": "Mob Head (Dragon)",
+      "readable": "Dragon Head",
       "texture": "1.12/skull_5.png"
     },
     {
@@ -3223,7 +3223,7 @@
     },
     {
       "id": "minecraft:golden_horse_armor",
-      "readable": "Golden Horse Armor",
+      "readable": "Gold Horse Armor",
       "texture": "1.12/golden_horse_armor.png"
     },
     {
@@ -3258,7 +3258,7 @@
     },
     {
       "id": "minecraft:banner",
-      "readable": "Banner",
+      "readable": "Black Banner",
       "texture": "1.12/banner.png"
     },
     {

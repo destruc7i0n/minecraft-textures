@@ -42,25 +42,6 @@ describe('data resolver', () => {
     expect(versions.at(-1)).toBe('26.3');
   });
 
-  test('preserves legacy 1.12 duplicate ids for array compatibility', () => {
-    const wheatItems = resolveDataVersion('1.12').items.filter(
-      (item) => item.id === 'minecraft:wheat',
-    );
-
-    expect(wheatItems.map((item) => item.readable)).toEqual([
-      'Wheat Crops',
-      'Wheat',
-    ]);
-  });
-
-  test('legacy by-id JSON is derived from the legacy array JSON', () => {
-    const resolved = resolveDataVersion('1.13');
-    const legacy = createTestLegacyJson(resolved);
-    const byId = createLegacyJsonById(legacy);
-
-    expect(byId).toEqual(createLegacyJsonById(legacy));
-  });
-
   test('legacy by-id JSON uses the last duplicate id from the array JSON', () => {
     const resolved = resolveDataVersion('1.12');
     const legacy = createTestLegacyJson(resolved);

@@ -42,23 +42,1628 @@
     "minecraft:slime_block": {
       "texture": "1.15/slime_block.png"
     },
-    "minecraft:cobweb": {
-      "texture": "1.15/cobweb.png"
-    },
-    "minecraft:torch": {
-      "texture": "1.15/torch.png"
-    },
-    "minecraft:painting": {
-      "texture": "1.15/painting.png"
-    },
-    "minecraft:charcoal": {
-      "texture": "1.15/charcoal.png"
-    },
-    "minecraft:nautilus_shell": {
-      "texture": "1.15/nautilus_shell.png"
-    },
     "minecraft:cod_spawn_egg": {
       "texture": "1.15/cod_spawn_egg.png"
+    },
+    "minecraft:oak_log": {
+      "texture": "1.15/oak_log.png"
+    },
+    "minecraft:oak_wood": {
+      "texture": "1.15/oak_wood.png"
+    },
+    "minecraft:stripped_oak_log": {
+      "texture": "1.15/stripped_oak_log.png"
+    },
+    "minecraft:stripped_oak_wood": {
+      "texture": "1.15/stripped_oak_wood.png"
+    },
+    "minecraft:oak_planks": {
+      "texture": "1.15/oak_planks.png"
+    },
+    "minecraft:oak_stairs": {
+      "texture": "1.15/oak_stairs.png"
+    },
+    "minecraft:oak_slab": {
+      "texture": "1.15/oak_slab.png"
+    },
+    "minecraft:oak_fence": {
+      "texture": "1.15/oak_fence.png"
+    },
+    "minecraft:oak_fence_gate": {
+      "texture": "1.15/oak_fence_gate.png"
+    },
+    "minecraft:oak_trapdoor": {
+      "texture": "1.15/oak_trapdoor.png"
+    },
+    "minecraft:oak_pressure_plate": {
+      "texture": "1.15/oak_pressure_plate.png"
+    },
+    "minecraft:oak_button": {
+      "texture": "1.15/oak_button.png"
+    },
+    "minecraft:spruce_log": {
+      "texture": "1.15/spruce_log.png"
+    },
+    "minecraft:spruce_wood": {
+      "texture": "1.15/spruce_wood.png"
+    },
+    "minecraft:stripped_spruce_log": {
+      "texture": "1.15/stripped_spruce_log.png"
+    },
+    "minecraft:stripped_spruce_wood": {
+      "texture": "1.15/stripped_spruce_wood.png"
+    },
+    "minecraft:spruce_planks": {
+      "texture": "1.15/spruce_planks.png"
+    },
+    "minecraft:spruce_stairs": {
+      "texture": "1.15/spruce_stairs.png"
+    },
+    "minecraft:spruce_slab": {
+      "texture": "1.15/spruce_slab.png"
+    },
+    "minecraft:spruce_fence": {
+      "texture": "1.15/spruce_fence.png"
+    },
+    "minecraft:spruce_fence_gate": {
+      "texture": "1.15/spruce_fence_gate.png"
+    },
+    "minecraft:spruce_trapdoor": {
+      "texture": "1.15/spruce_trapdoor.png"
+    },
+    "minecraft:spruce_pressure_plate": {
+      "texture": "1.15/spruce_pressure_plate.png"
+    },
+    "minecraft:spruce_button": {
+      "texture": "1.15/spruce_button.png"
+    },
+    "minecraft:birch_log": {
+      "texture": "1.15/birch_log.png"
+    },
+    "minecraft:birch_wood": {
+      "texture": "1.15/birch_wood.png"
+    },
+    "minecraft:stripped_birch_log": {
+      "texture": "1.15/stripped_birch_log.png"
+    },
+    "minecraft:stripped_birch_wood": {
+      "texture": "1.15/stripped_birch_wood.png"
+    },
+    "minecraft:birch_planks": {
+      "texture": "1.15/birch_planks.png"
+    },
+    "minecraft:birch_stairs": {
+      "texture": "1.15/birch_stairs.png"
+    },
+    "minecraft:birch_slab": {
+      "texture": "1.15/birch_slab.png"
+    },
+    "minecraft:birch_fence": {
+      "texture": "1.15/birch_fence.png"
+    },
+    "minecraft:birch_fence_gate": {
+      "texture": "1.15/birch_fence_gate.png"
+    },
+    "minecraft:birch_trapdoor": {
+      "texture": "1.15/birch_trapdoor.png"
+    },
+    "minecraft:birch_pressure_plate": {
+      "texture": "1.15/birch_pressure_plate.png"
+    },
+    "minecraft:birch_button": {
+      "texture": "1.15/birch_button.png"
+    },
+    "minecraft:jungle_log": {
+      "texture": "1.15/jungle_log.png"
+    },
+    "minecraft:jungle_wood": {
+      "texture": "1.15/jungle_wood.png"
+    },
+    "minecraft:stripped_jungle_log": {
+      "texture": "1.15/stripped_jungle_log.png"
+    },
+    "minecraft:stripped_jungle_wood": {
+      "texture": "1.15/stripped_jungle_wood.png"
+    },
+    "minecraft:jungle_planks": {
+      "texture": "1.15/jungle_planks.png"
+    },
+    "minecraft:jungle_stairs": {
+      "texture": "1.15/jungle_stairs.png"
+    },
+    "minecraft:jungle_slab": {
+      "texture": "1.15/jungle_slab.png"
+    },
+    "minecraft:jungle_fence": {
+      "texture": "1.15/jungle_fence.png"
+    },
+    "minecraft:jungle_fence_gate": {
+      "texture": "1.15/jungle_fence_gate.png"
+    },
+    "minecraft:jungle_trapdoor": {
+      "texture": "1.15/jungle_trapdoor.png"
+    },
+    "minecraft:jungle_pressure_plate": {
+      "texture": "1.15/jungle_pressure_plate.png"
+    },
+    "minecraft:jungle_button": {
+      "texture": "1.15/jungle_button.png"
+    },
+    "minecraft:acacia_log": {
+      "texture": "1.15/acacia_log.png"
+    },
+    "minecraft:acacia_wood": {
+      "texture": "1.15/acacia_wood.png"
+    },
+    "minecraft:stripped_acacia_log": {
+      "texture": "1.15/stripped_acacia_log.png"
+    },
+    "minecraft:stripped_acacia_wood": {
+      "texture": "1.15/stripped_acacia_wood.png"
+    },
+    "minecraft:acacia_planks": {
+      "texture": "1.15/acacia_planks.png"
+    },
+    "minecraft:acacia_stairs": {
+      "texture": "1.15/acacia_stairs.png"
+    },
+    "minecraft:acacia_slab": {
+      "texture": "1.15/acacia_slab.png"
+    },
+    "minecraft:acacia_fence": {
+      "texture": "1.15/acacia_fence.png"
+    },
+    "minecraft:acacia_fence_gate": {
+      "texture": "1.15/acacia_fence_gate.png"
+    },
+    "minecraft:acacia_trapdoor": {
+      "texture": "1.15/acacia_trapdoor.png"
+    },
+    "minecraft:acacia_pressure_plate": {
+      "texture": "1.15/acacia_pressure_plate.png"
+    },
+    "minecraft:acacia_button": {
+      "texture": "1.15/acacia_button.png"
+    },
+    "minecraft:dark_oak_log": {
+      "texture": "1.15/dark_oak_log.png"
+    },
+    "minecraft:dark_oak_wood": {
+      "texture": "1.15/dark_oak_wood.png"
+    },
+    "minecraft:stripped_dark_oak_log": {
+      "texture": "1.15/stripped_dark_oak_log.png"
+    },
+    "minecraft:stripped_dark_oak_wood": {
+      "texture": "1.15/stripped_dark_oak_wood.png"
+    },
+    "minecraft:dark_oak_planks": {
+      "texture": "1.15/dark_oak_planks.png"
+    },
+    "minecraft:dark_oak_stairs": {
+      "texture": "1.15/dark_oak_stairs.png"
+    },
+    "minecraft:dark_oak_slab": {
+      "texture": "1.15/dark_oak_slab.png"
+    },
+    "minecraft:dark_oak_fence": {
+      "texture": "1.15/dark_oak_fence.png"
+    },
+    "minecraft:dark_oak_fence_gate": {
+      "texture": "1.15/dark_oak_fence_gate.png"
+    },
+    "minecraft:dark_oak_trapdoor": {
+      "texture": "1.15/dark_oak_trapdoor.png"
+    },
+    "minecraft:dark_oak_pressure_plate": {
+      "texture": "1.15/dark_oak_pressure_plate.png"
+    },
+    "minecraft:dark_oak_button": {
+      "texture": "1.15/dark_oak_button.png"
+    },
+    "minecraft:stone": {
+      "texture": "1.15/stone.png"
+    },
+    "minecraft:stone_stairs": {
+      "texture": "1.15/stone_stairs.png"
+    },
+    "minecraft:stone_slab": {
+      "texture": "1.15/stone_slab.png"
+    },
+    "minecraft:stone_pressure_plate": {
+      "texture": "1.15/stone_pressure_plate.png"
+    },
+    "minecraft:stone_button": {
+      "texture": "1.15/stone_button.png"
+    },
+    "minecraft:cobblestone": {
+      "texture": "1.15/cobblestone.png"
+    },
+    "minecraft:cobblestone_stairs": {
+      "texture": "1.15/cobblestone_stairs.png"
+    },
+    "minecraft:cobblestone_slab": {
+      "texture": "1.15/cobblestone_slab.png"
+    },
+    "minecraft:cobblestone_wall": {
+      "texture": "1.15/cobblestone_wall.png"
+    },
+    "minecraft:mossy_cobblestone": {
+      "texture": "1.15/mossy_cobblestone.png"
+    },
+    "minecraft:mossy_cobblestone_stairs": {
+      "texture": "1.15/mossy_cobblestone_stairs.png"
+    },
+    "minecraft:mossy_cobblestone_slab": {
+      "texture": "1.15/mossy_cobblestone_slab.png"
+    },
+    "minecraft:mossy_cobblestone_wall": {
+      "texture": "1.15/mossy_cobblestone_wall.png"
+    },
+    "minecraft:smooth_stone": {
+      "texture": "1.15/smooth_stone.png"
+    },
+    "minecraft:smooth_stone_slab": {
+      "texture": "1.15/smooth_stone_slab.png"
+    },
+    "minecraft:stone_bricks": {
+      "texture": "1.15/stone_bricks.png"
+    },
+    "minecraft:cracked_stone_bricks": {
+      "texture": "1.15/cracked_stone_bricks.png"
+    },
+    "minecraft:stone_brick_stairs": {
+      "texture": "1.15/stone_brick_stairs.png"
+    },
+    "minecraft:stone_brick_slab": {
+      "texture": "1.15/stone_brick_slab.png"
+    },
+    "minecraft:stone_brick_wall": {
+      "texture": "1.15/stone_brick_wall.png"
+    },
+    "minecraft:chiseled_stone_bricks": {
+      "texture": "1.15/chiseled_stone_bricks.png"
+    },
+    "minecraft:mossy_stone_bricks": {
+      "texture": "1.15/mossy_stone_bricks.png"
+    },
+    "minecraft:mossy_stone_brick_stairs": {
+      "texture": "1.15/mossy_stone_brick_stairs.png"
+    },
+    "minecraft:mossy_stone_brick_slab": {
+      "texture": "1.15/mossy_stone_brick_slab.png"
+    },
+    "minecraft:mossy_stone_brick_wall": {
+      "texture": "1.15/mossy_stone_brick_wall.png"
+    },
+    "minecraft:granite": {
+      "texture": "1.15/granite.png"
+    },
+    "minecraft:granite_stairs": {
+      "texture": "1.15/granite_stairs.png"
+    },
+    "minecraft:granite_slab": {
+      "texture": "1.15/granite_slab.png"
+    },
+    "minecraft:granite_wall": {
+      "texture": "1.15/granite_wall.png"
+    },
+    "minecraft:polished_granite": {
+      "texture": "1.15/polished_granite.png"
+    },
+    "minecraft:polished_granite_stairs": {
+      "texture": "1.15/polished_granite_stairs.png"
+    },
+    "minecraft:polished_granite_slab": {
+      "texture": "1.15/polished_granite_slab.png"
+    },
+    "minecraft:diorite": {
+      "texture": "1.15/diorite.png"
+    },
+    "minecraft:diorite_stairs": {
+      "texture": "1.15/diorite_stairs.png"
+    },
+    "minecraft:diorite_slab": {
+      "texture": "1.15/diorite_slab.png"
+    },
+    "minecraft:diorite_wall": {
+      "texture": "1.15/diorite_wall.png"
+    },
+    "minecraft:polished_diorite": {
+      "texture": "1.15/polished_diorite.png"
+    },
+    "minecraft:polished_diorite_stairs": {
+      "texture": "1.15/polished_diorite_stairs.png"
+    },
+    "minecraft:polished_diorite_slab": {
+      "texture": "1.15/polished_diorite_slab.png"
+    },
+    "minecraft:andesite": {
+      "texture": "1.15/andesite.png"
+    },
+    "minecraft:andesite_stairs": {
+      "texture": "1.15/andesite_stairs.png"
+    },
+    "minecraft:andesite_slab": {
+      "texture": "1.15/andesite_slab.png"
+    },
+    "minecraft:andesite_wall": {
+      "texture": "1.15/andesite_wall.png"
+    },
+    "minecraft:polished_andesite": {
+      "texture": "1.15/polished_andesite.png"
+    },
+    "minecraft:polished_andesite_stairs": {
+      "texture": "1.15/polished_andesite_stairs.png"
+    },
+    "minecraft:polished_andesite_slab": {
+      "texture": "1.15/polished_andesite_slab.png"
+    },
+    "minecraft:bricks": {
+      "texture": "1.15/bricks.png"
+    },
+    "minecraft:brick_stairs": {
+      "texture": "1.15/brick_stairs.png"
+    },
+    "minecraft:brick_slab": {
+      "texture": "1.15/brick_slab.png"
+    },
+    "minecraft:brick_wall": {
+      "texture": "1.15/brick_wall.png"
+    },
+    "minecraft:sandstone": {
+      "texture": "1.15/sandstone.png"
+    },
+    "minecraft:sandstone_stairs": {
+      "texture": "1.15/sandstone_stairs.png"
+    },
+    "minecraft:sandstone_slab": {
+      "texture": "1.15/sandstone_slab.png"
+    },
+    "minecraft:sandstone_wall": {
+      "texture": "1.15/sandstone_wall.png"
+    },
+    "minecraft:chiseled_sandstone": {
+      "texture": "1.15/chiseled_sandstone.png"
+    },
+    "minecraft:smooth_sandstone": {
+      "texture": "1.15/smooth_sandstone.png"
+    },
+    "minecraft:smooth_sandstone_stairs": {
+      "texture": "1.15/smooth_sandstone_stairs.png"
+    },
+    "minecraft:smooth_sandstone_slab": {
+      "texture": "1.15/smooth_sandstone_slab.png"
+    },
+    "minecraft:cut_sandstone": {
+      "texture": "1.15/cut_sandstone.png"
+    },
+    "minecraft:cut_sandstone_slab": {
+      "texture": "1.15/cut_sandstone_slab.png"
+    },
+    "minecraft:red_sandstone": {
+      "texture": "1.15/red_sandstone.png"
+    },
+    "minecraft:red_sandstone_stairs": {
+      "texture": "1.15/red_sandstone_stairs.png"
+    },
+    "minecraft:red_sandstone_slab": {
+      "texture": "1.15/red_sandstone_slab.png"
+    },
+    "minecraft:red_sandstone_wall": {
+      "texture": "1.15/red_sandstone_wall.png"
+    },
+    "minecraft:chiseled_red_sandstone": {
+      "texture": "1.15/chiseled_red_sandstone.png"
+    },
+    "minecraft:smooth_red_sandstone": {
+      "texture": "1.15/smooth_red_sandstone.png"
+    },
+    "minecraft:smooth_red_sandstone_stairs": {
+      "texture": "1.15/smooth_red_sandstone_stairs.png"
+    },
+    "minecraft:smooth_red_sandstone_slab": {
+      "texture": "1.15/smooth_red_sandstone_slab.png"
+    },
+    "minecraft:cut_red_sandstone": {
+      "texture": "1.15/cut_red_sandstone.png"
+    },
+    "minecraft:cut_red_sandstone_slab": {
+      "texture": "1.15/cut_red_sandstone_slab.png"
+    },
+    "minecraft:sea_lantern": {
+      "texture": "1.15/sea_lantern.png"
+    },
+    "minecraft:prismarine": {
+      "texture": "1.15/prismarine.png"
+    },
+    "minecraft:prismarine_stairs": {
+      "texture": "1.15/prismarine_stairs.png"
+    },
+    "minecraft:prismarine_slab": {
+      "texture": "1.15/prismarine_slab.png"
+    },
+    "minecraft:prismarine_wall": {
+      "texture": "1.15/prismarine_wall.png"
+    },
+    "minecraft:prismarine_bricks": {
+      "texture": "1.15/prismarine_bricks.png"
+    },
+    "minecraft:prismarine_brick_stairs": {
+      "texture": "1.15/prismarine_brick_stairs.png"
+    },
+    "minecraft:prismarine_brick_slab": {
+      "texture": "1.15/prismarine_brick_slab.png"
+    },
+    "minecraft:dark_prismarine": {
+      "texture": "1.15/dark_prismarine.png"
+    },
+    "minecraft:dark_prismarine_stairs": {
+      "texture": "1.15/dark_prismarine_stairs.png"
+    },
+    "minecraft:dark_prismarine_slab": {
+      "texture": "1.15/dark_prismarine_slab.png"
+    },
+    "minecraft:netherrack": {
+      "texture": "1.15/netherrack.png"
+    },
+    "minecraft:nether_bricks": {
+      "texture": "1.15/nether_bricks.png"
+    },
+    "minecraft:nether_brick_stairs": {
+      "texture": "1.15/nether_brick_stairs.png"
+    },
+    "minecraft:nether_brick_slab": {
+      "texture": "1.15/nether_brick_slab.png"
+    },
+    "minecraft:nether_brick_wall": {
+      "texture": "1.15/nether_brick_wall.png"
+    },
+    "minecraft:nether_brick_fence": {
+      "texture": "1.15/nether_brick_fence.png"
+    },
+    "minecraft:red_nether_bricks": {
+      "texture": "1.15/red_nether_bricks.png"
+    },
+    "minecraft:red_nether_brick_stairs": {
+      "texture": "1.15/red_nether_brick_stairs.png"
+    },
+    "minecraft:red_nether_brick_slab": {
+      "texture": "1.15/red_nether_brick_slab.png"
+    },
+    "minecraft:red_nether_brick_wall": {
+      "texture": "1.15/red_nether_brick_wall.png"
+    },
+    "minecraft:end_stone": {
+      "texture": "1.15/end_stone.png"
+    },
+    "minecraft:end_stone_bricks": {
+      "texture": "1.15/end_stone_bricks.png"
+    },
+    "minecraft:end_stone_brick_stairs": {
+      "texture": "1.15/end_stone_brick_stairs.png"
+    },
+    "minecraft:end_stone_brick_slab": {
+      "texture": "1.15/end_stone_brick_slab.png"
+    },
+    "minecraft:end_stone_brick_wall": {
+      "texture": "1.15/end_stone_brick_wall.png"
+    },
+    "minecraft:purpur_block": {
+      "texture": "1.15/purpur_block.png"
+    },
+    "minecraft:purpur_pillar": {
+      "texture": "1.15/purpur_pillar.png"
+    },
+    "minecraft:purpur_stairs": {
+      "texture": "1.15/purpur_stairs.png"
+    },
+    "minecraft:purpur_slab": {
+      "texture": "1.15/purpur_slab.png"
+    },
+    "minecraft:iron_block": {
+      "texture": "1.15/iron_block.png"
+    },
+    "minecraft:iron_trapdoor": {
+      "texture": "1.15/iron_trapdoor.png"
+    },
+    "minecraft:heavy_weighted_pressure_plate": {
+      "texture": "1.15/heavy_weighted_pressure_plate.png"
+    },
+    "minecraft:gold_block": {
+      "texture": "1.15/gold_block.png"
+    },
+    "minecraft:light_weighted_pressure_plate": {
+      "texture": "1.15/light_weighted_pressure_plate.png"
+    },
+    "minecraft:redstone_block": {
+      "texture": "1.15/redstone_block.png"
+    },
+    "minecraft:emerald_block": {
+      "texture": "1.15/emerald_block.png"
+    },
+    "minecraft:lapis_block": {
+      "texture": "1.15/lapis_block.png"
+    },
+    "minecraft:diamond_block": {
+      "texture": "1.15/diamond_block.png"
+    },
+    "minecraft:quartz_block": {
+      "texture": "1.15/quartz_block.png"
+    },
+    "minecraft:quartz_stairs": {
+      "texture": "1.15/quartz_stairs.png"
+    },
+    "minecraft:quartz_slab": {
+      "texture": "1.15/quartz_slab.png"
+    },
+    "minecraft:chiseled_quartz_block": {
+      "texture": "1.15/chiseled_quartz_block.png"
+    },
+    "minecraft:quartz_pillar": {
+      "texture": "1.15/quartz_pillar.png"
+    },
+    "minecraft:smooth_quartz": {
+      "texture": "1.15/smooth_quartz.png"
+    },
+    "minecraft:smooth_quartz_stairs": {
+      "texture": "1.15/smooth_quartz_stairs.png"
+    },
+    "minecraft:smooth_quartz_slab": {
+      "texture": "1.15/smooth_quartz_slab.png"
+    },
+    "minecraft:white_wool": {
+      "texture": "1.15/white_wool.png"
+    },
+    "minecraft:light_gray_wool": {
+      "texture": "1.15/light_gray_wool.png"
+    },
+    "minecraft:gray_wool": {
+      "texture": "1.15/gray_wool.png"
+    },
+    "minecraft:brown_wool": {
+      "texture": "1.15/brown_wool.png"
+    },
+    "minecraft:red_wool": {
+      "texture": "1.15/red_wool.png"
+    },
+    "minecraft:orange_wool": {
+      "texture": "1.15/orange_wool.png"
+    },
+    "minecraft:yellow_wool": {
+      "texture": "1.15/yellow_wool.png"
+    },
+    "minecraft:lime_wool": {
+      "texture": "1.15/lime_wool.png"
+    },
+    "minecraft:green_wool": {
+      "texture": "1.15/green_wool.png"
+    },
+    "minecraft:cyan_wool": {
+      "texture": "1.15/cyan_wool.png"
+    },
+    "minecraft:light_blue_wool": {
+      "texture": "1.15/light_blue_wool.png"
+    },
+    "minecraft:blue_wool": {
+      "texture": "1.15/blue_wool.png"
+    },
+    "minecraft:purple_wool": {
+      "texture": "1.15/purple_wool.png"
+    },
+    "minecraft:magenta_wool": {
+      "texture": "1.15/magenta_wool.png"
+    },
+    "minecraft:pink_wool": {
+      "texture": "1.15/pink_wool.png"
+    },
+    "minecraft:white_carpet": {
+      "texture": "1.15/white_carpet.png"
+    },
+    "minecraft:light_gray_carpet": {
+      "texture": "1.15/light_gray_carpet.png"
+    },
+    "minecraft:gray_carpet": {
+      "texture": "1.15/gray_carpet.png"
+    },
+    "minecraft:brown_carpet": {
+      "texture": "1.15/brown_carpet.png"
+    },
+    "minecraft:red_carpet": {
+      "texture": "1.15/red_carpet.png"
+    },
+    "minecraft:orange_carpet": {
+      "texture": "1.15/orange_carpet.png"
+    },
+    "minecraft:yellow_carpet": {
+      "texture": "1.15/yellow_carpet.png"
+    },
+    "minecraft:lime_carpet": {
+      "texture": "1.15/lime_carpet.png"
+    },
+    "minecraft:green_carpet": {
+      "texture": "1.15/green_carpet.png"
+    },
+    "minecraft:cyan_carpet": {
+      "texture": "1.15/cyan_carpet.png"
+    },
+    "minecraft:light_blue_carpet": {
+      "texture": "1.15/light_blue_carpet.png"
+    },
+    "minecraft:blue_carpet": {
+      "texture": "1.15/blue_carpet.png"
+    },
+    "minecraft:purple_carpet": {
+      "texture": "1.15/purple_carpet.png"
+    },
+    "minecraft:magenta_carpet": {
+      "texture": "1.15/magenta_carpet.png"
+    },
+    "minecraft:pink_carpet": {
+      "texture": "1.15/pink_carpet.png"
+    },
+    "minecraft:terracotta": {
+      "texture": "1.15/terracotta.png"
+    },
+    "minecraft:white_terracotta": {
+      "texture": "1.15/white_terracotta.png"
+    },
+    "minecraft:light_gray_terracotta": {
+      "texture": "1.15/light_gray_terracotta.png"
+    },
+    "minecraft:gray_terracotta": {
+      "texture": "1.15/gray_terracotta.png"
+    },
+    "minecraft:brown_terracotta": {
+      "texture": "1.15/brown_terracotta.png"
+    },
+    "minecraft:red_terracotta": {
+      "texture": "1.15/red_terracotta.png"
+    },
+    "minecraft:orange_terracotta": {
+      "texture": "1.15/orange_terracotta.png"
+    },
+    "minecraft:yellow_terracotta": {
+      "texture": "1.15/yellow_terracotta.png"
+    },
+    "minecraft:lime_terracotta": {
+      "texture": "1.15/lime_terracotta.png"
+    },
+    "minecraft:green_terracotta": {
+      "texture": "1.15/green_terracotta.png"
+    },
+    "minecraft:cyan_terracotta": {
+      "texture": "1.15/cyan_terracotta.png"
+    },
+    "minecraft:light_blue_terracotta": {
+      "texture": "1.15/light_blue_terracotta.png"
+    },
+    "minecraft:blue_terracotta": {
+      "texture": "1.15/blue_terracotta.png"
+    },
+    "minecraft:purple_terracotta": {
+      "texture": "1.15/purple_terracotta.png"
+    },
+    "minecraft:magenta_terracotta": {
+      "texture": "1.15/magenta_terracotta.png"
+    },
+    "minecraft:pink_terracotta": {
+      "texture": "1.15/pink_terracotta.png"
+    },
+    "minecraft:white_concrete": {
+      "texture": "1.15/white_concrete.png"
+    },
+    "minecraft:light_gray_concrete": {
+      "texture": "1.15/light_gray_concrete.png"
+    },
+    "minecraft:gray_concrete": {
+      "texture": "1.15/gray_concrete.png"
+    },
+    "minecraft:brown_concrete": {
+      "texture": "1.15/brown_concrete.png"
+    },
+    "minecraft:red_concrete": {
+      "texture": "1.15/red_concrete.png"
+    },
+    "minecraft:orange_concrete": {
+      "texture": "1.15/orange_concrete.png"
+    },
+    "minecraft:yellow_concrete": {
+      "texture": "1.15/yellow_concrete.png"
+    },
+    "minecraft:lime_concrete": {
+      "texture": "1.15/lime_concrete.png"
+    },
+    "minecraft:green_concrete": {
+      "texture": "1.15/green_concrete.png"
+    },
+    "minecraft:cyan_concrete": {
+      "texture": "1.15/cyan_concrete.png"
+    },
+    "minecraft:light_blue_concrete": {
+      "texture": "1.15/light_blue_concrete.png"
+    },
+    "minecraft:blue_concrete": {
+      "texture": "1.15/blue_concrete.png"
+    },
+    "minecraft:purple_concrete": {
+      "texture": "1.15/purple_concrete.png"
+    },
+    "minecraft:magenta_concrete": {
+      "texture": "1.15/magenta_concrete.png"
+    },
+    "minecraft:pink_concrete": {
+      "texture": "1.15/pink_concrete.png"
+    },
+    "minecraft:white_concrete_powder": {
+      "texture": "1.15/white_concrete_powder.png"
+    },
+    "minecraft:light_gray_concrete_powder": {
+      "texture": "1.15/light_gray_concrete_powder.png"
+    },
+    "minecraft:gray_concrete_powder": {
+      "texture": "1.15/gray_concrete_powder.png"
+    },
+    "minecraft:black_concrete_powder": {
+      "texture": "1.15/black_concrete_powder.png"
+    },
+    "minecraft:brown_concrete_powder": {
+      "texture": "1.15/brown_concrete_powder.png"
+    },
+    "minecraft:red_concrete_powder": {
+      "texture": "1.15/red_concrete_powder.png"
+    },
+    "minecraft:orange_concrete_powder": {
+      "texture": "1.15/orange_concrete_powder.png"
+    },
+    "minecraft:yellow_concrete_powder": {
+      "texture": "1.15/yellow_concrete_powder.png"
+    },
+    "minecraft:lime_concrete_powder": {
+      "texture": "1.15/lime_concrete_powder.png"
+    },
+    "minecraft:green_concrete_powder": {
+      "texture": "1.15/green_concrete_powder.png"
+    },
+    "minecraft:cyan_concrete_powder": {
+      "texture": "1.15/cyan_concrete_powder.png"
+    },
+    "minecraft:light_blue_concrete_powder": {
+      "texture": "1.15/light_blue_concrete_powder.png"
+    },
+    "minecraft:blue_concrete_powder": {
+      "texture": "1.15/blue_concrete_powder.png"
+    },
+    "minecraft:purple_concrete_powder": {
+      "texture": "1.15/purple_concrete_powder.png"
+    },
+    "minecraft:magenta_concrete_powder": {
+      "texture": "1.15/magenta_concrete_powder.png"
+    },
+    "minecraft:pink_concrete_powder": {
+      "texture": "1.15/pink_concrete_powder.png"
+    },
+    "minecraft:white_glazed_terracotta": {
+      "texture": "1.15/white_glazed_terracotta.png"
+    },
+    "minecraft:light_gray_glazed_terracotta": {
+      "texture": "1.15/light_gray_glazed_terracotta.png"
+    },
+    "minecraft:gray_glazed_terracotta": {
+      "texture": "1.15/gray_glazed_terracotta.png"
+    },
+    "minecraft:black_glazed_terracotta": {
+      "texture": "1.15/black_glazed_terracotta.png"
+    },
+    "minecraft:brown_glazed_terracotta": {
+      "texture": "1.15/brown_glazed_terracotta.png"
+    },
+    "minecraft:red_glazed_terracotta": {
+      "texture": "1.15/red_glazed_terracotta.png"
+    },
+    "minecraft:orange_glazed_terracotta": {
+      "texture": "1.15/orange_glazed_terracotta.png"
+    },
+    "minecraft:yellow_glazed_terracotta": {
+      "texture": "1.15/yellow_glazed_terracotta.png"
+    },
+    "minecraft:lime_glazed_terracotta": {
+      "texture": "1.15/lime_glazed_terracotta.png"
+    },
+    "minecraft:green_glazed_terracotta": {
+      "texture": "1.15/green_glazed_terracotta.png"
+    },
+    "minecraft:cyan_glazed_terracotta": {
+      "texture": "1.15/cyan_glazed_terracotta.png"
+    },
+    "minecraft:light_blue_glazed_terracotta": {
+      "texture": "1.15/light_blue_glazed_terracotta.png"
+    },
+    "minecraft:blue_glazed_terracotta": {
+      "texture": "1.15/blue_glazed_terracotta.png"
+    },
+    "minecraft:purple_glazed_terracotta": {
+      "texture": "1.15/purple_glazed_terracotta.png"
+    },
+    "minecraft:magenta_glazed_terracotta": {
+      "texture": "1.15/magenta_glazed_terracotta.png"
+    },
+    "minecraft:pink_glazed_terracotta": {
+      "texture": "1.15/pink_glazed_terracotta.png"
+    },
+    "minecraft:glass": {
+      "texture": "1.15/glass.png"
+    },
+    "minecraft:white_stained_glass": {
+      "texture": "1.15/white_stained_glass.png"
+    },
+    "minecraft:light_gray_stained_glass": {
+      "texture": "1.15/light_gray_stained_glass.png"
+    },
+    "minecraft:gray_stained_glass": {
+      "texture": "1.15/gray_stained_glass.png"
+    },
+    "minecraft:black_stained_glass": {
+      "texture": "1.15/black_stained_glass.png"
+    },
+    "minecraft:brown_stained_glass": {
+      "texture": "1.15/brown_stained_glass.png"
+    },
+    "minecraft:red_stained_glass": {
+      "texture": "1.15/red_stained_glass.png"
+    },
+    "minecraft:orange_stained_glass": {
+      "texture": "1.15/orange_stained_glass.png"
+    },
+    "minecraft:yellow_stained_glass": {
+      "texture": "1.15/yellow_stained_glass.png"
+    },
+    "minecraft:lime_stained_glass": {
+      "texture": "1.15/lime_stained_glass.png"
+    },
+    "minecraft:green_stained_glass": {
+      "texture": "1.15/green_stained_glass.png"
+    },
+    "minecraft:cyan_stained_glass": {
+      "texture": "1.15/cyan_stained_glass.png"
+    },
+    "minecraft:light_blue_stained_glass": {
+      "texture": "1.15/light_blue_stained_glass.png"
+    },
+    "minecraft:blue_stained_glass": {
+      "texture": "1.15/blue_stained_glass.png"
+    },
+    "minecraft:purple_stained_glass": {
+      "texture": "1.15/purple_stained_glass.png"
+    },
+    "minecraft:magenta_stained_glass": {
+      "texture": "1.15/magenta_stained_glass.png"
+    },
+    "minecraft:pink_stained_glass": {
+      "texture": "1.15/pink_stained_glass.png"
+    },
+    "minecraft:shulker_box": {
+      "texture": "1.15/shulker_box.png"
+    },
+    "minecraft:white_shulker_box": {
+      "texture": "1.15/white_shulker_box.png"
+    },
+    "minecraft:light_gray_shulker_box": {
+      "texture": "1.15/light_gray_shulker_box.png"
+    },
+    "minecraft:gray_shulker_box": {
+      "texture": "1.15/gray_shulker_box.png"
+    },
+    "minecraft:brown_shulker_box": {
+      "texture": "1.15/brown_shulker_box.png"
+    },
+    "minecraft:red_shulker_box": {
+      "texture": "1.15/red_shulker_box.png"
+    },
+    "minecraft:orange_shulker_box": {
+      "texture": "1.15/orange_shulker_box.png"
+    },
+    "minecraft:yellow_shulker_box": {
+      "texture": "1.15/yellow_shulker_box.png"
+    },
+    "minecraft:lime_shulker_box": {
+      "texture": "1.15/lime_shulker_box.png"
+    },
+    "minecraft:green_shulker_box": {
+      "texture": "1.15/green_shulker_box.png"
+    },
+    "minecraft:cyan_shulker_box": {
+      "texture": "1.15/cyan_shulker_box.png"
+    },
+    "minecraft:light_blue_shulker_box": {
+      "texture": "1.15/light_blue_shulker_box.png"
+    },
+    "minecraft:blue_shulker_box": {
+      "texture": "1.15/blue_shulker_box.png"
+    },
+    "minecraft:purple_shulker_box": {
+      "texture": "1.15/purple_shulker_box.png"
+    },
+    "minecraft:magenta_shulker_box": {
+      "texture": "1.15/magenta_shulker_box.png"
+    },
+    "minecraft:pink_shulker_box": {
+      "texture": "1.15/pink_shulker_box.png"
+    },
+    "minecraft:white_bed": {
+      "texture": "1.15/white_bed.png"
+    },
+    "minecraft:light_gray_bed": {
+      "texture": "1.15/light_gray_bed.png"
+    },
+    "minecraft:gray_bed": {
+      "texture": "1.15/gray_bed.png"
+    },
+    "minecraft:black_bed": {
+      "texture": "1.15/black_bed.png"
+    },
+    "minecraft:brown_bed": {
+      "texture": "1.15/brown_bed.png"
+    },
+    "minecraft:red_bed": {
+      "texture": "1.15/red_bed.png"
+    },
+    "minecraft:orange_bed": {
+      "texture": "1.15/orange_bed.png"
+    },
+    "minecraft:yellow_bed": {
+      "texture": "1.15/yellow_bed.png"
+    },
+    "minecraft:lime_bed": {
+      "texture": "1.15/lime_bed.png"
+    },
+    "minecraft:green_bed": {
+      "texture": "1.15/green_bed.png"
+    },
+    "minecraft:cyan_bed": {
+      "texture": "1.15/cyan_bed.png"
+    },
+    "minecraft:light_blue_bed": {
+      "texture": "1.15/light_blue_bed.png"
+    },
+    "minecraft:blue_bed": {
+      "texture": "1.15/blue_bed.png"
+    },
+    "minecraft:purple_bed": {
+      "texture": "1.15/purple_bed.png"
+    },
+    "minecraft:magenta_bed": {
+      "texture": "1.15/magenta_bed.png"
+    },
+    "minecraft:pink_bed": {
+      "texture": "1.15/pink_bed.png"
+    },
+    "minecraft:white_banner": {
+      "texture": "1.15/white_banner.png"
+    },
+    "minecraft:light_gray_banner": {
+      "texture": "1.15/light_gray_banner.png"
+    },
+    "minecraft:gray_banner": {
+      "texture": "1.15/gray_banner.png"
+    },
+    "minecraft:black_banner": {
+      "texture": "1.15/black_banner.png"
+    },
+    "minecraft:brown_banner": {
+      "texture": "1.15/brown_banner.png"
+    },
+    "minecraft:red_banner": {
+      "texture": "1.15/red_banner.png"
+    },
+    "minecraft:orange_banner": {
+      "texture": "1.15/orange_banner.png"
+    },
+    "minecraft:yellow_banner": {
+      "texture": "1.15/yellow_banner.png"
+    },
+    "minecraft:lime_banner": {
+      "texture": "1.15/lime_banner.png"
+    },
+    "minecraft:green_banner": {
+      "texture": "1.15/green_banner.png"
+    },
+    "minecraft:cyan_banner": {
+      "texture": "1.15/cyan_banner.png"
+    },
+    "minecraft:light_blue_banner": {
+      "texture": "1.15/light_blue_banner.png"
+    },
+    "minecraft:blue_banner": {
+      "texture": "1.15/blue_banner.png"
+    },
+    "minecraft:purple_banner": {
+      "texture": "1.15/purple_banner.png"
+    },
+    "minecraft:magenta_banner": {
+      "texture": "1.15/magenta_banner.png"
+    },
+    "minecraft:pink_banner": {
+      "texture": "1.15/pink_banner.png"
+    },
+    "minecraft:grass_block": {
+      "texture": "1.15/grass_block.png"
+    },
+    "minecraft:podzol": {
+      "texture": "1.15/podzol.png"
+    },
+    "minecraft:mycelium": {
+      "texture": "1.15/mycelium.png"
+    },
+    "minecraft:dirt": {
+      "texture": "1.15/dirt.png"
+    },
+    "minecraft:coarse_dirt": {
+      "texture": "1.15/coarse_dirt.png"
+    },
+    "minecraft:farmland": {
+      "texture": "1.15/farmland.png"
+    },
+    "minecraft:clay": {
+      "texture": "1.15/clay.png"
+    },
+    "minecraft:gravel": {
+      "texture": "1.15/gravel.png"
+    },
+    "minecraft:sand": {
+      "texture": "1.15/sand.png"
+    },
+    "minecraft:red_sand": {
+      "texture": "1.15/red_sand.png"
+    },
+    "minecraft:ice": {
+      "texture": "1.15/ice.png"
+    },
+    "minecraft:packed_ice": {
+      "texture": "1.15/packed_ice.png"
+    },
+    "minecraft:blue_ice": {
+      "texture": "1.15/blue_ice.png"
+    },
+    "minecraft:snow_block": {
+      "texture": "1.15/snow_block.png"
+    },
+    "minecraft:snow": {
+      "texture": "1.15/snow.png"
+    },
+    "minecraft:magma_block": {
+      "texture": "1.15/magma_block.png"
+    },
+    "minecraft:obsidian": {
+      "texture": "1.15/obsidian.png"
+    },
+    "minecraft:soul_sand": {
+      "texture": "1.15/soul_sand.png"
+    },
+    "minecraft:bone_block": {
+      "texture": "1.15/bone_block.png"
+    },
+    "minecraft:coal_ore": {
+      "texture": "1.15/coal_ore.png"
+    },
+    "minecraft:iron_ore": {
+      "texture": "1.15/iron_ore.png"
+    },
+    "minecraft:gold_ore": {
+      "texture": "1.15/gold_ore.png"
+    },
+    "minecraft:redstone_ore": {
+      "texture": "1.15/redstone_ore.png"
+    },
+    "minecraft:emerald_ore": {
+      "texture": "1.15/emerald_ore.png"
+    },
+    "minecraft:lapis_ore": {
+      "texture": "1.15/lapis_ore.png"
+    },
+    "minecraft:diamond_ore": {
+      "texture": "1.15/diamond_ore.png"
+    },
+    "minecraft:nether_quartz_ore": {
+      "texture": "1.15/nether_quartz_ore.png"
+    },
+    "minecraft:glowstone": {
+      "texture": "1.15/glowstone.png"
+    },
+    "minecraft:oak_leaves": {
+      "texture": "1.15/oak_leaves.png"
+    },
+    "minecraft:spruce_leaves": {
+      "texture": "1.15/spruce_leaves.png"
+    },
+    "minecraft:birch_leaves": {
+      "texture": "1.15/birch_leaves.png"
+    },
+    "minecraft:jungle_leaves": {
+      "texture": "1.15/jungle_leaves.png"
+    },
+    "minecraft:acacia_leaves": {
+      "texture": "1.15/acacia_leaves.png"
+    },
+    "minecraft:dark_oak_leaves": {
+      "texture": "1.15/dark_oak_leaves.png"
+    },
+    "minecraft:brown_mushroom_block": {
+      "texture": "1.15/brown_mushroom_block.png"
+    },
+    "minecraft:red_mushroom_block": {
+      "texture": "1.15/red_mushroom_block.png"
+    },
+    "minecraft:mushroom_stem": {
+      "texture": "1.15/mushroom_stem.png"
+    },
+    "minecraft:nether_wart_block": {
+      "texture": "1.15/nether_wart_block.png"
+    },
+    "minecraft:fern": {
+      "texture": "1.15/fern.png"
+    },
+    "minecraft:cactus": {
+      "texture": "1.15/cactus.png"
+    },
+    "minecraft:vine": {
+      "texture": "1.15/vine.png"
+    },
+    "minecraft:tall_grass": {
+      "texture": "1.15/tall_grass.png"
+    },
+    "minecraft:large_fern": {
+      "texture": "1.15/large_fern.png"
+    },
+    "minecraft:chorus_plant": {
+      "texture": "1.15/chorus_plant.png"
+    },
+    "minecraft:chorus_flower": {
+      "texture": "1.15/chorus_flower.png"
+    },
+    "minecraft:lily_pad": {
+      "texture": "1.15/lily_pad.png"
+    },
+    "minecraft:dried_kelp_block": {
+      "texture": "1.15/dried_kelp_block.png"
+    },
+    "minecraft:tube_coral_block": {
+      "texture": "1.15/tube_coral_block.png"
+    },
+    "minecraft:brain_coral_block": {
+      "texture": "1.15/brain_coral_block.png"
+    },
+    "minecraft:bubble_coral_block": {
+      "texture": "1.15/bubble_coral_block.png"
+    },
+    "minecraft:fire_coral_block": {
+      "texture": "1.15/fire_coral_block.png"
+    },
+    "minecraft:horn_coral_block": {
+      "texture": "1.15/horn_coral_block.png"
+    },
+    "minecraft:dead_tube_coral_block": {
+      "texture": "1.15/dead_tube_coral_block.png"
+    },
+    "minecraft:dead_brain_coral_block": {
+      "texture": "1.15/dead_brain_coral_block.png"
+    },
+    "minecraft:dead_bubble_coral_block": {
+      "texture": "1.15/dead_bubble_coral_block.png"
+    },
+    "minecraft:dead_fire_coral_block": {
+      "texture": "1.15/dead_fire_coral_block.png"
+    },
+    "minecraft:dead_horn_coral_block": {
+      "texture": "1.15/dead_horn_coral_block.png"
+    },
+    "minecraft:sponge": {
+      "texture": "1.15/sponge.png"
+    },
+    "minecraft:wet_sponge": {
+      "texture": "1.15/wet_sponge.png"
+    },
+    "minecraft:melon": {
+      "texture": "1.15/melon.png"
+    },
+    "minecraft:pumpkin": {
+      "texture": "1.15/pumpkin.png"
+    },
+    "minecraft:carved_pumpkin": {
+      "texture": "1.15/carved_pumpkin.png"
+    },
+    "minecraft:jack_o_lantern": {
+      "texture": "1.15/jack_o_lantern.png"
+    },
+    "minecraft:hay_block": {
+      "texture": "1.15/hay_block.png"
+    },
+    "minecraft:bedrock": {
+      "texture": "1.15/bedrock.png"
+    },
+    "minecraft:end_rod": {
+      "texture": "1.15/end_rod.png"
+    },
+    "minecraft:redstone_lamp": {
+      "texture": "1.15/redstone_lamp.png"
+    },
+    "minecraft:crafting_table": {
+      "texture": "1.15/crafting_table.png"
+    },
+    "minecraft:stonecutter": {
+      "texture": "1.15/stonecutter.png"
+    },
+    "minecraft:cartography_table": {
+      "texture": "1.15/cartography_table.png"
+    },
+    "minecraft:fletching_table": {
+      "texture": "1.15/fletching_table.png"
+    },
+    "minecraft:smithing_table": {
+      "texture": "1.15/smithing_table.png"
+    },
+    "minecraft:grindstone": {
+      "texture": "1.15/grindstone.png"
+    },
+    "minecraft:loom": {
+      "texture": "1.15/loom.png"
+    },
+    "minecraft:furnace": {
+      "texture": "1.15/furnace.png"
+    },
+    "minecraft:smoker": {
+      "texture": "1.15/smoker.png"
+    },
+    "minecraft:blast_furnace": {
+      "texture": "1.15/blast_furnace.png"
+    },
+    "minecraft:anvil": {
+      "texture": "1.15/anvil.png"
+    },
+    "minecraft:chipped_anvil": {
+      "texture": "1.15/chipped_anvil.png"
+    },
+    "minecraft:damaged_anvil": {
+      "texture": "1.15/damaged_anvil.png"
+    },
+    "minecraft:composter": {
+      "texture": "1.15/composter.png"
+    },
+    "minecraft:note_block": {
+      "texture": "1.15/note_block.png"
+    },
+    "minecraft:jukebox": {
+      "texture": "1.15/jukebox.png"
+    },
+    "minecraft:enchanting_table": {
+      "texture": "1.15/enchanting_table.png"
+    },
+    "minecraft:end_crystal": {
+      "texture": "1.15/end_crystal.png"
+    },
+    "minecraft:beacon": {
+      "texture": "1.15/beacon.png"
+    },
+    "minecraft:conduit": {
+      "texture": "1.15/conduit.png"
+    },
+    "minecraft:scaffolding": {
+      "texture": "1.15/scaffolding.png"
+    },
+    "minecraft:bookshelf": {
+      "texture": "1.15/bookshelf.png"
+    },
+    "minecraft:lectern": {
+      "texture": "1.15/lectern.png"
+    },
+    "minecraft:chest": {
+      "texture": "1.15/chest.png"
+    },
+    "minecraft:barrel": {
+      "texture": "1.15/barrel.png"
+    },
+    "minecraft:ender_chest": {
+      "texture": "1.15/ender_chest.png"
+    },
+    "minecraft:skeleton_skull": {
+      "texture": "1.15/skeleton_skull.png"
+    },
+    "minecraft:wither_skeleton_skull": {
+      "texture": "1.15/wither_skeleton_skull.png"
+    },
+    "minecraft:player_head": {
+      "texture": "1.15/player_head.png"
+    },
+    "minecraft:zombie_head": {
+      "texture": "1.15/zombie_head.png"
+    },
+    "minecraft:creeper_head": {
+      "texture": "1.15/creeper_head.png"
+    },
+    "minecraft:dragon_head": {
+      "texture": "1.15/dragon_head.png"
+    },
+    "minecraft:dragon_egg": {
+      "texture": "1.15/dragon_egg.png"
+    },
+    "minecraft:end_portal_frame": {
+      "texture": "1.15/end_portal_frame.png"
+    },
+    "minecraft:infested_stone": {
+      "texture": "1.15/infested_stone.png"
+    },
+    "minecraft:infested_cobblestone": {
+      "texture": "1.15/infested_cobblestone.png"
+    },
+    "minecraft:infested_stone_bricks": {
+      "texture": "1.15/infested_stone_bricks.png"
+    },
+    "minecraft:infested_mossy_stone_bricks": {
+      "texture": "1.15/infested_mossy_stone_bricks.png"
+    },
+    "minecraft:infested_cracked_stone_bricks": {
+      "texture": "1.15/infested_cracked_stone_bricks.png"
+    },
+    "minecraft:infested_chiseled_stone_bricks": {
+      "texture": "1.15/infested_chiseled_stone_bricks.png"
+    },
+    "minecraft:daylight_detector": {
+      "texture": "1.15/daylight_detector.png"
+    },
+    "minecraft:piston": {
+      "texture": "1.15/piston.png"
+    },
+    "minecraft:sticky_piston": {
+      "texture": "1.15/sticky_piston.png"
+    },
+    "minecraft:dispenser": {
+      "texture": "1.15/dispenser.png"
+    },
+    "minecraft:dropper": {
+      "texture": "1.15/dropper.png"
+    },
+    "minecraft:trapped_chest": {
+      "texture": "1.15/trapped_chest.png"
+    },
+    "minecraft:observer": {
+      "texture": "1.15/observer.png"
+    },
+    "minecraft:tnt": {
+      "texture": "1.15/tnt.png"
+    },
+    "minecraft:shield": {
+      "texture": "1.15/shield.png"
+    },
+    "minecraft:leather_helmet": {
+      "texture": "1.15/leather_helmet.png"
+    },
+    "minecraft:leather_chestplate": {
+      "texture": "1.15/leather_chestplate.png"
+    },
+    "minecraft:leather_leggings": {
+      "texture": "1.15/leather_leggings.png"
+    },
+    "minecraft:leather_boots": {
+      "texture": "1.15/leather_boots.png"
+    },
+    "minecraft:leather_horse_armor": {
+      "texture": "1.15/leather_horse_armor.png"
+    },
+    "minecraft:enchanted_golden_apple": {
+      "texture": "1.15/enchanted_golden_apple.png"
+    },
+    "minecraft:nether_star": {
+      "texture": "1.15/nether_star.png"
+    },
+    "minecraft:firework_star": {
+      "texture": "1.15/firework_star.png"
+    },
+    "minecraft:experience_bottle": {
+      "texture": "1.15/experience_bottle.png"
+    },
+    "minecraft:enchanted_book": {
+      "texture": "1.15/enchanted_book.png"
+    },
+    "minecraft:spawner": {
+      "texture": "1.15/spawner.png"
+    },
+    "minecraft:chicken_spawn_egg": {
+      "texture": "1.15/chicken_spawn_egg.png"
+    },
+    "minecraft:cow_spawn_egg": {
+      "texture": "1.15/cow_spawn_egg.png"
+    },
+    "minecraft:pig_spawn_egg": {
+      "texture": "1.15/pig_spawn_egg.png"
+    },
+    "minecraft:sheep_spawn_egg": {
+      "texture": "1.15/sheep_spawn_egg.png"
+    },
+    "minecraft:donkey_spawn_egg": {
+      "texture": "1.15/donkey_spawn_egg.png"
+    },
+    "minecraft:horse_spawn_egg": {
+      "texture": "1.15/horse_spawn_egg.png"
+    },
+    "minecraft:cat_spawn_egg": {
+      "texture": "1.15/cat_spawn_egg.png"
+    },
+    "minecraft:parrot_spawn_egg": {
+      "texture": "1.15/parrot_spawn_egg.png"
+    },
+    "minecraft:wolf_spawn_egg": {
+      "texture": "1.15/wolf_spawn_egg.png"
+    },
+    "minecraft:fox_spawn_egg": {
+      "texture": "1.15/fox_spawn_egg.png"
+    },
+    "minecraft:llama_spawn_egg": {
+      "texture": "1.15/llama_spawn_egg.png"
+    },
+    "minecraft:ocelot_spawn_egg": {
+      "texture": "1.15/ocelot_spawn_egg.png"
+    },
+    "minecraft:panda_spawn_egg": {
+      "texture": "1.15/panda_spawn_egg.png"
+    },
+    "minecraft:polar_bear_spawn_egg": {
+      "texture": "1.15/polar_bear_spawn_egg.png"
+    },
+    "minecraft:rabbit_spawn_egg": {
+      "texture": "1.15/rabbit_spawn_egg.png"
+    },
+    "minecraft:dolphin_spawn_egg": {
+      "texture": "1.15/dolphin_spawn_egg.png"
+    },
+    "minecraft:pufferfish_spawn_egg": {
+      "texture": "1.15/pufferfish_spawn_egg.png"
+    },
+    "minecraft:salmon_spawn_egg": {
+      "texture": "1.15/salmon_spawn_egg.png"
+    },
+    "minecraft:squid_spawn_egg": {
+      "texture": "1.15/squid_spawn_egg.png"
+    },
+    "minecraft:tropical_fish_spawn_egg": {
+      "texture": "1.15/tropical_fish_spawn_egg.png"
+    },
+    "minecraft:turtle_spawn_egg": {
+      "texture": "1.15/turtle_spawn_egg.png"
+    },
+    "minecraft:mooshroom_spawn_egg": {
+      "texture": "1.15/mooshroom_spawn_egg.png"
+    },
+    "minecraft:trader_llama_spawn_egg": {
+      "texture": "1.15/trader_llama_spawn_egg.png"
+    },
+    "minecraft:villager_spawn_egg": {
+      "texture": "1.15/villager_spawn_egg.png"
+    },
+    "minecraft:wandering_trader_spawn_egg": {
+      "texture": "1.15/wandering_trader_spawn_egg.png"
+    },
+    "minecraft:drowned_spawn_egg": {
+      "texture": "1.15/drowned_spawn_egg.png"
+    },
+    "minecraft:husk_spawn_egg": {
+      "texture": "1.15/husk_spawn_egg.png"
+    },
+    "minecraft:skeleton_spawn_egg": {
+      "texture": "1.15/skeleton_spawn_egg.png"
+    },
+    "minecraft:skeleton_horse_spawn_egg": {
+      "texture": "1.15/skeleton_horse_spawn_egg.png"
+    },
+    "minecraft:stray_spawn_egg": {
+      "texture": "1.15/stray_spawn_egg.png"
+    },
+    "minecraft:zombie_spawn_egg": {
+      "texture": "1.15/zombie_spawn_egg.png"
+    },
+    "minecraft:zombie_horse_spawn_egg": {
+      "texture": "1.15/zombie_horse_spawn_egg.png"
+    },
+    "minecraft:zombie_villager_spawn_egg": {
+      "texture": "1.15/zombie_villager_spawn_egg.png"
+    },
+    "minecraft:cave_spider_spawn_egg": {
+      "texture": "1.15/cave_spider_spawn_egg.png"
+    },
+    "minecraft:spider_spawn_egg": {
+      "texture": "1.15/spider_spawn_egg.png"
+    },
+    "minecraft:creeper_spawn_egg": {
+      "texture": "1.15/creeper_spawn_egg.png"
+    },
+    "minecraft:elder_guardian_spawn_egg": {
+      "texture": "1.15/elder_guardian_spawn_egg.png"
+    },
+    "minecraft:guardian_spawn_egg": {
+      "texture": "1.15/guardian_spawn_egg.png"
+    },
+    "minecraft:phantom_spawn_egg": {
+      "texture": "1.15/phantom_spawn_egg.png"
+    },
+    "minecraft:silverfish_spawn_egg": {
+      "texture": "1.15/silverfish_spawn_egg.png"
+    },
+    "minecraft:slime_spawn_egg": {
+      "texture": "1.15/slime_spawn_egg.png"
+    },
+    "minecraft:witch_spawn_egg": {
+      "texture": "1.15/witch_spawn_egg.png"
+    },
+    "minecraft:evoker_spawn_egg": {
+      "texture": "1.15/evoker_spawn_egg.png"
+    },
+    "minecraft:pillager_spawn_egg": {
+      "texture": "1.15/pillager_spawn_egg.png"
+    },
+    "minecraft:ravager_spawn_egg": {
+      "texture": "1.15/ravager_spawn_egg.png"
+    },
+    "minecraft:vex_spawn_egg": {
+      "texture": "1.15/vex_spawn_egg.png"
+    },
+    "minecraft:vindicator_spawn_egg": {
+      "texture": "1.15/vindicator_spawn_egg.png"
+    },
+    "minecraft:blaze_spawn_egg": {
+      "texture": "1.15/blaze_spawn_egg.png"
+    },
+    "minecraft:ghast_spawn_egg": {
+      "texture": "1.15/ghast_spawn_egg.png"
+    },
+    "minecraft:endermite_spawn_egg": {
+      "texture": "1.15/endermite_spawn_egg.png"
+    },
+    "minecraft:shulker_spawn_egg": {
+      "texture": "1.15/shulker_spawn_egg.png"
+    },
+    "minecraft:grass": {
+      "texture": "1.15/grass.png"
+    },
+    "minecraft:petrified_oak_slab": {
+      "texture": "1.15/petrified_oak_slab.png"
+    },
+    "minecraft:grass_path": {
+      "texture": "1.15/grass_path.png"
+    },
+    "minecraft:written_book": {
+      "texture": "1.15/written_book.png"
+    },
+    "minecraft:zombie_pigman_spawn_egg": {
+      "texture": "1.15/zombie_pigman_spawn_egg.png"
+    },
+    "minecraft:command_block": {
+      "texture": "1.15/command_block.png"
+    },
+    "minecraft:repeating_command_block": {
+      "texture": "1.15/repeating_command_block.png"
+    },
+    "minecraft:chain_command_block": {
+      "texture": "1.15/chain_command_block.png"
+    },
+    "minecraft:structure_block": {
+      "texture": "1.15/structure_block.png"
+    },
+    "minecraft:debug_stick": {
+      "texture": "1.15/debug_stick.png"
+    },
+    "minecraft:jigsaw": {
+      "texture": "1.15/jigsaw.png"
+    },
+    "minecraft:tipped_arrow": {
+      "texture": "1.15/tipped_arrow.png"
+    },
+    "minecraft:potion": {
+      "texture": "1.15/potion.png"
+    },
+    "minecraft:splash_potion": {
+      "texture": "1.15/splash_potion.png"
+    },
+    "minecraft:lingering_potion": {
+      "texture": "1.15/lingering_potion.png"
     }
   },
   "order": [
@@ -476,6 +2081,7 @@
     "minecraft:dark_oak_leaves",
     "minecraft:brown_mushroom_block",
     "minecraft:red_mushroom_block",
+    "minecraft:mushroom_stem",
     "minecraft:nether_wart_block",
     "minecraft:oak_sapling",
     "minecraft:spruce_sapling",

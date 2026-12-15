@@ -99,62 +99,32 @@
     }
   ],
   "update": {
-    "minecraft:wheat_seeds": {
-      "texture": "1.21.6/wheat_seeds.png"
+    "minecraft:small_dripleaf": {
+      "texture": "1.21.6/small_dripleaf.png"
     },
-    "minecraft:warped_fungus_on_a_stick": {
-      "texture": "1.21.6/warped_fungus_on_a_stick.png"
+    "minecraft:sculk_sensor": {
+      "texture": "1.21.6/sculk_sensor.png"
     },
-    "minecraft:oak_boat": {
-      "texture": "1.21.6/oak_boat.png"
+    "minecraft:lectern": {
+      "texture": "1.21.6/lectern.png"
     },
-    "minecraft:spruce_boat": {
-      "texture": "1.21.6/spruce_boat.png"
+    "minecraft:calibrated_sculk_sensor": {
+      "texture": "1.21.6/calibrated_sculk_sensor.png"
     },
-    "minecraft:spruce_chest_boat": {
-      "texture": "1.21.6/spruce_chest_boat.png"
+    "minecraft:pale_oak_boat": {
+      "texture": "1.21.6/pale_oak_boat.png"
     },
-    "minecraft:birch_boat": {
-      "texture": "1.21.6/birch_boat.png"
+    "minecraft:pale_oak_chest_boat": {
+      "texture": "1.21.6/pale_oak_chest_boat.png"
     },
-    "minecraft:birch_chest_boat": {
-      "texture": "1.21.6/birch_chest_boat.png"
+    "minecraft:mooshroom_spawn_egg": {
+      "texture": "1.21.6/mooshroom_spawn_egg.png"
     },
-    "minecraft:jungle_boat": {
-      "texture": "1.21.6/jungle_boat.png"
+    "minecraft:breeze_spawn_egg": {
+      "texture": "1.21.6/breeze_spawn_egg.png"
     },
-    "minecraft:jungle_chest_boat": {
-      "texture": "1.21.6/jungle_chest_boat.png"
-    },
-    "minecraft:acacia_boat": {
-      "texture": "1.21.6/acacia_boat.png"
-    },
-    "minecraft:acacia_chest_boat": {
-      "texture": "1.21.6/acacia_chest_boat.png"
-    },
-    "minecraft:dark_oak_boat": {
-      "texture": "1.21.6/dark_oak_boat.png"
-    },
-    "minecraft:dark_oak_chest_boat": {
-      "texture": "1.21.6/dark_oak_chest_boat.png"
-    },
-    "minecraft:mangrove_boat": {
-      "texture": "1.21.6/mangrove_boat.png"
-    },
-    "minecraft:mangrove_chest_boat": {
-      "texture": "1.21.6/mangrove_chest_boat.png"
-    },
-    "minecraft:cherry_boat": {
-      "texture": "1.21.6/cherry_boat.png"
-    },
-    "minecraft:cherry_chest_boat": {
-      "texture": "1.21.6/cherry_chest_boat.png"
-    },
-    "minecraft:iron_helmet": {
-      "texture": "1.21.6/iron_helmet.png"
-    },
-    "minecraft:repeating_command_block": {
-      "texture": "1.21.6/repeating_command_block.png"
+    "minecraft:blaze_spawn_egg": {
+      "texture": "1.21.6/blaze_spawn_egg.png"
     }
   },
   "order": [
