@@ -55,7 +55,7 @@ The legacy base64 JSON files are still generated for compatibility, but they
 are deprecated. New consumers should use `minecraft-textures/manifest/*.json`
 plus PNG assets from `dist/textures/assets`.
 
-These imports will be removed in a future major release.
+These imports will be removed in 27.1.
 
 For legacy array JSON:
 
