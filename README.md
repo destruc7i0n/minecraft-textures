@@ -88,6 +88,10 @@ const sword = textures.items['minecraft:diamond_sword'];
 
 ## Update Notes
 
+### 26.4.0
+
+- Add 28 items, and add a 26.4 potion manifest with the freezing potions.
+
 ### 26.3.0
 
 - Add 121 items and update map textures.
