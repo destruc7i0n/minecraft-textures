@@ -113,6 +113,7 @@ test.each([
   ['1.21', '659363e5df0faab12b600e368fd0f87c212d89695cbfeabf9f8c8635aa8b0c71'],
   ['26.2', '5c9ba8774ef2732a0f2988b77a3ad6c48c16637e984caeb5c405822c3cb963b5'],
   ['26.3', '8dbc67bb303bfcfdf9da0028d56e07bd3c5760a6661a8575b167c30e9d5537cf'],
+  ['26.4', '39e6cce61f3fcfb36a6012c3577a7e27dfc04ec88899940508b7bcab8e0f0d81'],
 ])(
   '%s potion metadata and image contents remain unchanged',
   (version, digest) => {
