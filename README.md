@@ -88,13 +88,6 @@ const sword = textures.items['minecraft:diamond_sword'];
 
 ## Update Notes
 
-### 26.4.0
-
-- Add 28 items, and add a 26.4 potion manifest with the freezing potions.
-- Replace item and potion textures in every version with new inventory renders, checked against the game. Each version uses the newest release in its range (for example, 1.19 uses 1.19.4). This fixes many outdated or incorrect textures, such as sculk vein.
-- The generic potion, splash potion, lingering potion and tipped arrow entries now show their water versions.
-- Use each version's in-game item names, except where several items share one name in game, such as music discs.
-
 ### 26.3.0
 
 - Add 121 items and update map textures.
