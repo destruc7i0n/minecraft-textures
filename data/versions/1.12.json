@@ -632,11 +632,6 @@
       "texture": "1.12/crafting_table.png"
     },
     {
-      "id": "minecraft:wheat",
-      "readable": "Wheat Crops",
-      "texture": "1.12/wheat.png"
-    },
-    {
       "id": "minecraft:farmland",
       "readable": "Farmland",
       "texture": "1.12/farmland.png"
@@ -645,11 +640,6 @@
       "id": "minecraft:furnace",
       "readable": "Furnace",
       "texture": "1.12/furnace.png"
-    },
-    {
-      "id": "minecraft:wooden_door",
-      "readable": "Oak Door Block",
-      "texture": "1.12/wooden_door.png"
     },
     {
       "id": "minecraft:ladder",
@@ -675,11 +665,6 @@
       "id": "minecraft:stone_pressure_plate",
       "readable": "Stone Pressure Plate",
       "texture": "1.12/stone_pressure_plate.png"
-    },
-    {
-      "id": "minecraft:iron_door",
-      "readable": "Iron Door Block",
-      "texture": "1.12/iron_door.png"
     },
     {
       "id": "minecraft:wooden_pressure_plate",
@@ -770,11 +755,6 @@
       "id": "minecraft:lit_pumpkin",
       "readable": "Jack o'Lantern",
       "texture": "1.12/lit_pumpkin.png"
-    },
-    {
-      "id": "minecraft:cake",
-      "readable": "Cake Block",
-      "texture": "1.12/cake.png"
     },
     {
       "id": "minecraft:stained_glass",
@@ -982,24 +962,9 @@
       "texture": "1.12/nether_brick_stairs.png"
     },
     {
-      "id": "minecraft:nether_wart",
-      "readable": "Nether Wart",
-      "texture": "1.12/nether_wart.png"
-    },
-    {
       "id": "minecraft:enchanting_table",
       "readable": "Enchantment Table",
       "texture": "1.12/enchanting_table.png"
-    },
-    {
-      "id": "minecraft:brewing_stand",
-      "readable": "Brewing Stand",
-      "texture": "1.12/brewing_stand.png"
-    },
-    {
-      "id": "minecraft:cauldron",
-      "readable": "Cauldron",
-      "texture": "1.12/cauldron.png"
     },
     {
       "id": "minecraft:end_portal_frame",
@@ -1112,19 +1077,9 @@
       "texture": "1.12/cobblestone_wall_1.png"
     },
     {
-      "id": "minecraft:flower_pot",
-      "readable": "Flower Pot",
-      "texture": "1.12/flower_pot.png"
-    },
-    {
       "id": "minecraft:wooden_button",
       "readable": "Wooden Button",
       "texture": "1.12/wooden_button.png"
-    },
-    {
-      "id": "minecraft:skull",
-      "readable": "Mob Head",
-      "texture": "1.12/skull.png"
     },
     {
       "id": "minecraft:anvil",
@@ -1630,31 +1585,6 @@
       "id": "minecraft:acacia_fence",
       "readable": "Acacia Fence",
       "texture": "1.12/acacia_fence.png"
-    },
-    {
-      "id": "minecraft:spruce_door",
-      "readable": "Spruce Door Block",
-      "texture": "1.12/spruce_door.png"
-    },
-    {
-      "id": "minecraft:birch_door",
-      "readable": "Birch Door Block",
-      "texture": "1.12/birch_door.png"
-    },
-    {
-      "id": "minecraft:jungle_door",
-      "readable": "Jungle Door Block",
-      "texture": "1.12/jungle_door.png"
-    },
-    {
-      "id": "minecraft:acacia_door",
-      "readable": "Acacia Door Block",
-      "texture": "1.12/acacia_door.png"
-    },
-    {
-      "id": "minecraft:dark_oak_door",
-      "readable": "Dark Oak Door Block",
-      "texture": "1.12/dark_oak_door.png"
     },
     {
       "id": "minecraft:end_rod",
@@ -2279,7 +2209,7 @@
     {
       "id": "minecraft:wheat",
       "readable": "Wheat",
-      "texture": "1.12/wheat_2.png"
+      "texture": "1.12/wheat.png"
     },
     {
       "id": "minecraft:bread",
@@ -2674,7 +2604,7 @@
     {
       "id": "minecraft:cake",
       "readable": "Cake",
-      "texture": "1.12/cake_2.png"
+      "texture": "1.12/cake.png"
     },
     {
       "id": "minecraft:repeater",
@@ -2759,7 +2689,7 @@
     {
       "id": "minecraft:nether_wart",
       "readable": "Nether Wart",
-      "texture": "1.12/nether_wart_2.png"
+      "texture": "1.12/nether_wart.png"
     },
     {
       "id": "minecraft:potion",
@@ -2794,12 +2724,12 @@
     {
       "id": "minecraft:brewing_stand",
       "readable": "Brewing Stand",
-      "texture": "1.12/brewing_stand_2.png"
+      "texture": "1.12/brewing_stand.png"
     },
     {
       "id": "minecraft:cauldron",
       "readable": "Cauldron",
-      "texture": "1.12/cauldron_2.png"
+      "texture": "1.12/cauldron.png"
     },
     {
       "id": "minecraft:ender_eye",
@@ -3059,7 +2989,7 @@
     {
       "id": "minecraft:flower_pot",
       "readable": "Flower Pot",
-      "texture": "1.12/flower_pot_2.png"
+      "texture": "1.12/flower_pot.png"
     },
     {
       "id": "minecraft:carrot",
@@ -3094,7 +3024,7 @@
     {
       "id": "minecraft:skull",
       "readable": "Skeleton Skull",
-      "texture": "1.12/skull_2.png"
+      "texture": "1.12/skull.png"
     },
     {
       "id": "minecraft:skull:1",
@@ -3157,9 +3087,9 @@
       "texture": "1.12/comparator.png"
     },
     {
-      "id": "minecraft:nether_brick",
-      "readable": "Nether Brick (item)",
-      "texture": "1.12/nether_brick_2.png"
+      "id": "minecraft:netherbrick",
+      "readable": "Nether Brick",
+      "texture": "1.12/netherbrick.png"
     },
     {
       "id": "minecraft:quartz",

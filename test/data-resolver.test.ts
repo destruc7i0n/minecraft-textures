@@ -4,10 +4,6 @@ import { dirname, join } from 'path';
 import { tmpdir } from 'os';
 
 import {
-  createLegacyJson,
-  createLegacyJsonById,
-} from '../scripts/lib/data/legacy';
-import {
   defaultTextureName,
   resolveDataVersion,
 } from '../scripts/lib/data/resolver';
@@ -32,9 +28,6 @@ const writeJson = (path: string, value: unknown) => {
   writeFileSync(path, `${JSON.stringify(value, null, 2)}\n`);
 };
 
-const createTestLegacyJson = (version: ReturnType<typeof resolveDataVersion>) =>
-  createLegacyJson(version, (item) => item.dataTexturePath);
-
 describe('data resolver', () => {
   test('discovers data versions in Minecraft version order', () => {
     const versions = discoverDataVersions();
@@ -42,23 +35,12 @@ describe('data resolver', () => {
     expect(versions.at(-1)).toBe('26.3');
   });
 
-  test('legacy by-id JSON uses the last duplicate id from the array JSON', () => {
-    const resolved = resolveDataVersion('1.12');
-    const legacy = createTestLegacyJson(resolved);
-    const byId = createLegacyJsonById(legacy);
-    const wheatItems = legacy.items.filter(
-      (item) => item.id === 'minecraft:wheat',
-    );
-
-    expect(wheatItems.map((item) => item.readable)).toEqual([
-      'Wheat Crops',
-      'Wheat',
-    ]);
-    const lastWheatItem = wheatItems[wheatItems.length - 1]!;
-    expect(byId.items['minecraft:wheat']).toEqual({
-      readable: lastWheatItem.readable,
-      texture: lastWheatItem.texture,
-    });
+  test('every data version lists each item id once', () => {
+    for (const version of discoverDataVersions()) {
+      const ids = resolveDataVersion(version).items.map((item) => item.id);
+      const duplicates = ids.filter((id, index) => ids.indexOf(id) !== index);
+      expect({ version, duplicates }).toEqual({ version, duplicates: [] });
+    }
   });
 
   test('preserves inherited explicit texture paths across overlays', async () => {
