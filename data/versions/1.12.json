@@ -1062,6 +1062,16 @@
       "texture": "1.12/anvil.png"
     },
     {
+      "id": "minecraft:anvil:1",
+      "readable": "Slightly Damaged Anvil",
+      "texture": "1.12/anvil_1.png"
+    },
+    {
+      "id": "minecraft:anvil:2",
+      "readable": "Very Damaged Anvil",
+      "texture": "1.12/anvil_2.png"
+    },
+    {
       "id": "minecraft:trapped_chest",
       "readable": "Trapped Chest",
       "texture": "1.12/trapped_chest.png"
@@ -3160,6 +3170,81 @@
       "id": "minecraft:banner",
       "readable": "Black Banner",
       "texture": "1.12/banner.png"
+    },
+    {
+      "id": "minecraft:banner:1",
+      "readable": "Red Banner",
+      "texture": "1.12/banner_1.png"
+    },
+    {
+      "id": "minecraft:banner:2",
+      "readable": "Green Banner",
+      "texture": "1.12/banner_2.png"
+    },
+    {
+      "id": "minecraft:banner:3",
+      "readable": "Brown Banner",
+      "texture": "1.12/banner_3.png"
+    },
+    {
+      "id": "minecraft:banner:4",
+      "readable": "Blue Banner",
+      "texture": "1.12/banner_4.png"
+    },
+    {
+      "id": "minecraft:banner:5",
+      "readable": "Purple Banner",
+      "texture": "1.12/banner_5.png"
+    },
+    {
+      "id": "minecraft:banner:6",
+      "readable": "Cyan Banner",
+      "texture": "1.12/banner_6.png"
+    },
+    {
+      "id": "minecraft:banner:7",
+      "readable": "Light Gray Banner",
+      "texture": "1.12/banner_7.png"
+    },
+    {
+      "id": "minecraft:banner:8",
+      "readable": "Gray Banner",
+      "texture": "1.12/banner_8.png"
+    },
+    {
+      "id": "minecraft:banner:9",
+      "readable": "Pink Banner",
+      "texture": "1.12/banner_9.png"
+    },
+    {
+      "id": "minecraft:banner:10",
+      "readable": "Lime Banner",
+      "texture": "1.12/banner_10.png"
+    },
+    {
+      "id": "minecraft:banner:11",
+      "readable": "Yellow Banner",
+      "texture": "1.12/banner_11.png"
+    },
+    {
+      "id": "minecraft:banner:12",
+      "readable": "Light Blue Banner",
+      "texture": "1.12/banner_12.png"
+    },
+    {
+      "id": "minecraft:banner:13",
+      "readable": "Magenta Banner",
+      "texture": "1.12/banner_13.png"
+    },
+    {
+      "id": "minecraft:banner:14",
+      "readable": "Orange Banner",
+      "texture": "1.12/banner_14.png"
+    },
+    {
+      "id": "minecraft:banner:15",
+      "readable": "White Banner",
+      "texture": "1.12/banner_15.png"
     },
     {
       "id": "minecraft:spruce_door",
