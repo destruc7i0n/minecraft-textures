@@ -516,15 +516,34 @@
       "id": "minecraft:wither_spawn_egg",
       "readable": "Wither Spawn Egg",
       "texture": "1.20/wither_spawn_egg.png"
+    },
+    {
+      "id": "minecraft:short_grass",
+      "readable": "Short Grass",
+      "texture": "1.17/grass.png"
+    },
+    {
+      "id": "minecraft:wolf_armor",
+      "readable": "Wolf Armor",
+      "texture": "1.20/wolf_armor.png"
+    },
+    {
+      "id": "minecraft:turtle_scute",
+      "readable": "Turtle Scute",
+      "texture": "1.13/scute.png"
+    },
+    {
+      "id": "minecraft:armadillo_scute",
+      "readable": "Armadillo Scute",
+      "texture": "1.20/armadillo_scute.png"
+    },
+    {
+      "id": "minecraft:armadillo_spawn_egg",
+      "readable": "Armadillo Spawn Egg",
+      "texture": "1.20/armadillo_spawn_egg.png"
     }
   ],
   "update": {
-    "minecraft:grass": {
-      "readable": "Short Grass"
-    },
-    "minecraft:scute": {
-      "readable": "Turtle Scute"
-    },
     "minecraft:purple_glazed_terracotta": {
       "texture": "1.20/purple_glazed_terracotta.png"
     },
@@ -541,6 +560,7 @@
       "texture": "1.20/spawner.png"
     }
   },
+  "remove": ["minecraft:grass", "minecraft:scute"],
   "order": [
     "minecraft:oak_log",
     "minecraft:oak_wood",
@@ -1179,6 +1199,7 @@
     "minecraft:red_mushroom",
     "minecraft:crimson_fungus",
     "minecraft:warped_fungus",
+    "minecraft:short_grass",
     "minecraft:fern",
     "minecraft:dead_bush",
     "minecraft:dandelion",
@@ -1533,6 +1554,7 @@
     "minecraft:iron_horse_armor",
     "minecraft:golden_horse_armor",
     "minecraft:diamond_horse_armor",
+    "minecraft:wolf_armor",
     "minecraft:totem_of_undying",
     "minecraft:snowball",
     "minecraft:egg",
@@ -1610,6 +1632,8 @@
     "minecraft:honeycomb",
     "minecraft:ink_sac",
     "minecraft:glow_ink_sac",
+    "minecraft:turtle_scute",
+    "minecraft:armadillo_scute",
     "minecraft:slime_ball",
     "minecraft:clay_ball",
     "minecraft:prismarine_shard",
@@ -1713,6 +1737,7 @@
     "minecraft:cat_spawn_egg",
     "minecraft:parrot_spawn_egg",
     "minecraft:wolf_spawn_egg",
+    "minecraft:armadillo_spawn_egg",
     "minecraft:bat_spawn_egg",
     "minecraft:bee_spawn_egg",
     "minecraft:fox_spawn_egg",
@@ -1777,14 +1802,12 @@
     "minecraft:enderman_spawn_egg",
     "minecraft:endermite_spawn_egg",
     "minecraft:shulker_spawn_egg",
-    "minecraft:grass",
     "minecraft:petrified_oak_slab",
     "minecraft:frosted_ice",
     "minecraft:command_block_minecart",
     "minecraft:knowledge_book",
     "minecraft:written_book",
     "minecraft:filled_map",
-    "minecraft:scute",
     "minecraft:command_block",
     "minecraft:repeating_command_block",
     "minecraft:chain_command_block",

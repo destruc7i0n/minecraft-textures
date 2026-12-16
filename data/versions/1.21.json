@@ -268,11 +268,6 @@
       "texture": "1.21/waxed_oxidized_copper_bulb.png"
     },
     {
-      "id": "minecraft:short_grass",
-      "readable": "Short Grass",
-      "texture": "1.17/grass.png"
-    },
-    {
       "id": "minecraft:vault",
       "readable": "Vault",
       "texture": "1.21/vault.png"
@@ -308,24 +303,9 @@
       "texture": "1.21/mace.png"
     },
     {
-      "id": "minecraft:wolf_armor",
-      "readable": "Wolf Armor",
-      "texture": "1.21/wolf_armor.png"
-    },
-    {
       "id": "minecraft:ominous_bottle",
       "readable": "Ominous Bottle",
       "texture": "1.21/ominous_bottle.png"
-    },
-    {
-      "id": "minecraft:turtle_scute",
-      "readable": "Turtle Scute",
-      "texture": "1.13/scute.png"
-    },
-    {
-      "id": "minecraft:armadillo_scute",
-      "readable": "Armadillo Scute",
-      "texture": "1.21/armadillo_scute.png"
     },
     {
       "id": "minecraft:breeze_rod",
@@ -388,11 +368,6 @@
       "texture": "1.21/trial_spawner.png"
     },
     {
-      "id": "minecraft:armadillo_spawn_egg",
-      "readable": "Armadillo Spawn Egg",
-      "texture": "1.21/armadillo_spawn_egg.png"
-    },
-    {
       "id": "minecraft:bogged_spawn_egg",
       "readable": "Bogged Spawn Egg",
       "texture": "1.21/bogged_spawn_egg.png"
@@ -403,7 +378,6 @@
       "texture": "1.21/breeze_spawn_egg.png"
     }
   ],
-  "remove": ["minecraft:grass", "minecraft:scute"],
   "order": [
     "minecraft:oak_log",
     "minecraft:oak_wood",
