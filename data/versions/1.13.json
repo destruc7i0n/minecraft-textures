@@ -2573,7 +2573,7 @@
     },
     {
       "id": "minecraft:redstone",
-      "readable": "Redstone Dust",
+      "readable": "Redstone",
       "texture": "1.13/redstone.png"
     },
     {

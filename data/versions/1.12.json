@@ -127,16 +127,6 @@
       "texture": "1.12/bedrock.png"
     },
     {
-      "id": "minecraft:water",
-      "readable": "Still Water",
-      "texture": "1.12/water.png"
-    },
-    {
-      "id": "minecraft:lava",
-      "readable": "Still Lava",
-      "texture": "1.12/lava.png"
-    },
-    {
       "id": "minecraft:sand",
       "readable": "Sand",
       "texture": "1.12/sand.png"
@@ -597,11 +587,6 @@
       "texture": "1.12/torch.png"
     },
     {
-      "id": "minecraft:fire",
-      "readable": "Fire",
-      "texture": "1.12/fire.png"
-    },
-    {
       "id": "minecraft:mob_spawner",
       "readable": "Monster Spawner",
       "texture": "1.12/mob_spawner.png"
@@ -712,11 +697,6 @@
       "texture": "1.12/clay.png"
     },
     {
-      "id": "minecraft:sugar_cane",
-      "readable": "Sugar Cane",
-      "texture": "1.12/sugar_cane.png"
-    },
-    {
       "id": "minecraft:jukebox",
       "readable": "Jukebox",
       "texture": "1.12/jukebox.png"
@@ -745,11 +725,6 @@
       "id": "minecraft:glowstone",
       "readable": "Glowstone",
       "texture": "1.12/glowstone.png"
-    },
-    {
-      "id": "minecraft:portal",
-      "readable": "Nether Portal",
-      "texture": "1.12/portal.png"
     },
     {
       "id": "minecraft:lit_pumpkin",
@@ -1527,11 +1502,6 @@
       "texture": "1.12/red_sandstone_stairs.png"
     },
     {
-      "id": "minecraft:double_stone_slab2",
-      "readable": "Double Red Sandstone Slab",
-      "texture": "1.12/double_stone_slab2.png"
-    },
-    {
       "id": "minecraft:stone_slab2",
       "readable": "Red Sandstone Slab",
       "texture": "1.12/stone_slab2.png"
@@ -1797,9 +1767,9 @@
       "texture": "1.12/gray_glazed_terracotta.png"
     },
     {
-      "id": "minecraft:light_gray_glazed_terracotta",
+      "id": "minecraft:silver_glazed_terracotta",
       "readable": "Light Gray Glazed Terracotta",
-      "texture": "1.12/light_gray_glazed_terracotta.png"
+      "texture": "1.12/silver_glazed_terracotta.png"
     },
     {
       "id": "minecraft:cyan_glazed_terracotta",
@@ -3067,14 +3037,14 @@
       "texture": "1.12/pumpkin_pie.png"
     },
     {
-      "id": "minecraft:firework_rocket",
+      "id": "minecraft:fireworks",
       "readable": "Firework Rocket",
-      "texture": "1.12/firework_rocket.png"
+      "texture": "1.12/fireworks.png"
     },
     {
-      "id": "minecraft:firework_star",
+      "id": "minecraft:firework_charge",
       "readable": "Firework Star",
-      "texture": "1.12/firework_star.png"
+      "texture": "1.12/firework_charge.png"
     },
     {
       "id": "minecraft:enchanted_book",

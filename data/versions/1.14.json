@@ -562,7 +562,8 @@
       "texture": "1.14/infested_chiseled_stone_bricks.png"
     },
     "minecraft:redstone": {
-      "texture": "1.14/redstone.png"
+      "texture": "1.14/redstone.png",
+      "readable": "Redstone Dust"
     },
     "minecraft:repeater": {
       "texture": "1.14/repeater.png"
