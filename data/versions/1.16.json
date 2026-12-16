@@ -566,9 +566,6 @@
     "minecraft:clay_ball": {
       "readable": "Clay Ball"
     },
-    "minecraft:filled_map": {
-      "texture": "1.16/filled_map.png"
-    },
     "minecraft:jigsaw": {
       "texture": "1.16/jigsaw.png"
     }

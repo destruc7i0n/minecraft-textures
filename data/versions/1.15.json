@@ -1664,6 +1664,54 @@
     },
     "minecraft:lingering_potion": {
       "texture": "1.15/lingering_potion.png"
+    },
+    "minecraft:white_stained_glass_pane": {
+      "texture": "1.15/white_stained_glass_pane.png"
+    },
+    "minecraft:light_gray_stained_glass_pane": {
+      "texture": "1.15/light_gray_stained_glass_pane.png"
+    },
+    "minecraft:gray_stained_glass_pane": {
+      "texture": "1.15/gray_stained_glass_pane.png"
+    },
+    "minecraft:black_stained_glass_pane": {
+      "texture": "1.15/black_stained_glass_pane.png"
+    },
+    "minecraft:brown_stained_glass_pane": {
+      "texture": "1.15/brown_stained_glass_pane.png"
+    },
+    "minecraft:red_stained_glass_pane": {
+      "texture": "1.15/red_stained_glass_pane.png"
+    },
+    "minecraft:orange_stained_glass_pane": {
+      "texture": "1.15/orange_stained_glass_pane.png"
+    },
+    "minecraft:yellow_stained_glass_pane": {
+      "texture": "1.15/yellow_stained_glass_pane.png"
+    },
+    "minecraft:lime_stained_glass_pane": {
+      "texture": "1.15/lime_stained_glass_pane.png"
+    },
+    "minecraft:green_stained_glass_pane": {
+      "texture": "1.15/green_stained_glass_pane.png"
+    },
+    "minecraft:cyan_stained_glass_pane": {
+      "texture": "1.15/cyan_stained_glass_pane.png"
+    },
+    "minecraft:light_blue_stained_glass_pane": {
+      "texture": "1.15/light_blue_stained_glass_pane.png"
+    },
+    "minecraft:blue_stained_glass_pane": {
+      "texture": "1.15/blue_stained_glass_pane.png"
+    },
+    "minecraft:purple_stained_glass_pane": {
+      "texture": "1.15/purple_stained_glass_pane.png"
+    },
+    "minecraft:magenta_stained_glass_pane": {
+      "texture": "1.15/magenta_stained_glass_pane.png"
+    },
+    "minecraft:pink_stained_glass_pane": {
+      "texture": "1.15/pink_stained_glass_pane.png"
     }
   },
   "order": [
