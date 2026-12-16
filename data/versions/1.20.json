@@ -498,26 +498,6 @@
       "texture": "1.20/sniffer_spawn_egg.png"
     },
     {
-      "id": "minecraft:iron_golem_spawn_egg",
-      "readable": "Iron Golem Spawn Egg",
-      "texture": "1.20/iron_golem_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:snow_golem_spawn_egg",
-      "readable": "Snow Golem Spawn Egg",
-      "texture": "1.20/snow_golem_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:ender_dragon_spawn_egg",
-      "readable": "Ender Dragon Spawn Egg",
-      "texture": "1.20/ender_dragon_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:wither_spawn_egg",
-      "readable": "Wither Spawn Egg",
-      "texture": "1.20/wither_spawn_egg.png"
-    },
-    {
       "id": "minecraft:short_grass",
       "readable": "Short Grass",
       "texture": "1.17/grass.png"

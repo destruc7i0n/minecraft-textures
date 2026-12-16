@@ -256,6 +256,26 @@
       "id": "minecraft:warden_spawn_egg",
       "readable": "Warden Spawn Egg",
       "texture": "1.19/warden_spawn_egg.png"
+    },
+    {
+      "id": "minecraft:iron_golem_spawn_egg",
+      "readable": "Iron Golem Spawn Egg",
+      "texture": "1.19/iron_golem_spawn_egg.png"
+    },
+    {
+      "id": "minecraft:snow_golem_spawn_egg",
+      "readable": "Snow Golem Spawn Egg",
+      "texture": "1.19/snow_golem_spawn_egg.png"
+    },
+    {
+      "id": "minecraft:ender_dragon_spawn_egg",
+      "readable": "Ender Dragon Spawn Egg",
+      "texture": "1.19/ender_dragon_spawn_egg.png"
+    },
+    {
+      "id": "minecraft:wither_spawn_egg",
+      "readable": "Wither Spawn Egg",
+      "texture": "1.19/wither_spawn_egg.png"
     }
   ],
   "update": {
@@ -1446,6 +1466,8 @@
     "minecraft:turtle_spawn_egg",
     "minecraft:allay_spawn_egg",
     "minecraft:mooshroom_spawn_egg",
+    "minecraft:iron_golem_spawn_egg",
+    "minecraft:snow_golem_spawn_egg",
     "minecraft:trader_llama_spawn_egg",
     "minecraft:villager_spawn_egg",
     "minecraft:wandering_trader_spawn_egg",
@@ -1502,6 +1524,8 @@
     "minecraft:debug_stick",
     "minecraft:jigsaw",
     "minecraft:chain",
-    "minecraft:light"
+    "minecraft:light",
+    "minecraft:ender_dragon_spawn_egg",
+    "minecraft:wither_spawn_egg"
   ]
 }
