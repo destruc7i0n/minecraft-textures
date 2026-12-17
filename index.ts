@@ -22,6 +22,7 @@ export const textures = [
   '26.1',
   '26.2',
   '26.3',
+  '26.4',
 ] as const;
 
 export const versions = textures;
