@@ -1,6 +1,6 @@
 {
   "version": "1.19.4",
-  "extends": "1.14",
+  "extends": "1.17",
   "update": {
     "minecraft:lingering_potion|minecraft:fire_resistance": {
       "tooltip": ["Fire Resistance (00:45)"],
