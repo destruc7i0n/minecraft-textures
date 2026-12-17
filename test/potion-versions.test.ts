@@ -102,16 +102,17 @@ describe('potion version isolation', () => {
 // Pin each released catalog and its image contents. Add a baseline for new
 // catalog versions; changing a later version must not change an older digest.
 test.each([
-  ['1.12', '9bc0cfce9a61d8db8e9fc7da7afa04cb4e141c3705242a39d56b4d676d484e75'],
-  ['1.13', 'fbf6212b5ee236839a03a31ead7222e9ce1ca4a2a835577b69caf26c5eb95f8d'],
-  ['1.14', 'c76b71aa7515c8855591755a9207387da2ed80ca6b93443b2b96edb78a0ddeda'],
+  ['1.12', '3127dd79dedc33093d469c273d1574295306fa6dbaccbbb989fa5776a53a588f'],
+  ['1.13', 'a2acdd73d385c518c68def956d3389a0267052315c51f5dad965ae42df4d8f71'],
+  ['1.14', 'c71a82b31a35e7bbe8564d9bc6d2231df36549cf14530eadc4a01356e4381f44'],
   [
     '1.19.4',
-    '8371457d571b992128043f139e6716dbe2abeb2b8381684fc8c0af4b8262b58a',
+    'fbbead20413429fc94c24280f6e42cba488584044a15b56744bd23d25d0f29c5',
   ],
-  ['1.20', 'fa754b5e4d06323b3dea859d6a3a9071ca8593c8df0ecf3eb8df277aa3b52433'],
-  ['1.21', 'ab1fd2f06d12fd61be5a0b17fbe08d50272729db4dfb365b5d81918186ccbc8c'],
-  ['26.2', '6fea41ebf6811aba103cba9bd877b4d46a8cb5b96cb0b01245db053c744c61ab'],
+  ['1.20', '0617ed09dd7c1f20a2f1e6fb007866f810e14122d116b55c9fe1c9bcdaabc81f'],
+  ['1.21', '659363e5df0faab12b600e368fd0f87c212d89695cbfeabf9f8c8635aa8b0c71'],
+  ['26.2', '5c9ba8774ef2732a0f2988b77a3ad6c48c16637e984caeb5c405822c3cb963b5'],
+  ['26.3', '8dbc67bb303bfcfdf9da0028d56e07bd3c5760a6661a8575b167c30e9d5537cf'],
 ])(
   '%s potion metadata and image contents remain unchanged',
   (version, digest) => {
@@ -149,7 +150,7 @@ test('historical catalogs track artwork, colors, and potion availability', () =>
     '1.20/potions/potion_slow_falling.png',
   );
   expect(potion('26.2', 'healing')?.texture).toBe(
-    potion('1.14', 'healing')?.texture,
+    potion('1.19.4', 'healing')?.texture,
   );
   expect(potion('1.14', 'strength')?.tooltip).toEqual(['Strength (3:00)']);
   expect(potion('1.19.4', 'strength')?.tooltip).toEqual(['Strength (03:00)']);

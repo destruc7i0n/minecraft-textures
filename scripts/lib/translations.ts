@@ -32,5 +32,7 @@ export const getVanillaName = async (
 ): Promise<string | undefined> => {
   const lang = await getLang(version);
   const key = `minecraft.${id.replace(/^minecraft:/, '')}`;
-  return lang[`block.${key}`] ?? lang[`item.${key}`];
+  // an id with both keys is an item planted as a separate block (wheat is
+  // "Wheat Crops" as a block); the inventory shows the item name
+  return lang[`item.${key}`] ?? lang[`block.${key}`];
 };

@@ -174,60 +174,6 @@
     }
   ],
   "update": {
-    "minecraft:bamboo_block": {
-      "texture": "1.21.4/bamboo_block.png"
-    },
-    "minecraft:stripped_bamboo_block": {
-      "texture": "1.21.4/stripped_bamboo_block.png"
-    },
-    "minecraft:bamboo_planks": {
-      "texture": "1.21.4/bamboo_planks.png"
-    },
-    "minecraft:bamboo_mosaic": {
-      "texture": "1.21.4/bamboo_mosaic.png"
-    },
-    "minecraft:bamboo_stairs": {
-      "texture": "1.21.4/bamboo_stairs.png"
-    },
-    "minecraft:bamboo_mosaic_stairs": {
-      "texture": "1.21.4/bamboo_mosaic_stairs.png"
-    },
-    "minecraft:bamboo_slab": {
-      "texture": "1.21.4/bamboo_slab.png"
-    },
-    "minecraft:bamboo_mosaic_slab": {
-      "texture": "1.21.4/bamboo_mosaic_slab.png"
-    },
-    "minecraft:bamboo_fence": {
-      "texture": "1.21.4/bamboo_fence.png"
-    },
-    "minecraft:bamboo_fence_gate": {
-      "texture": "1.21.4/bamboo_fence_gate.png"
-    },
-    "minecraft:bamboo_door": {
-      "texture": "1.21.4/bamboo_door.png"
-    },
-    "minecraft:bamboo_trapdoor": {
-      "texture": "1.21.4/bamboo_trapdoor.png"
-    },
-    "minecraft:bamboo_pressure_plate": {
-      "texture": "1.21.4/bamboo_pressure_plate.png"
-    },
-    "minecraft:red_sandstone_wall": {
-      "texture": "1.21.4/red_sandstone_wall.png"
-    },
-    "minecraft:chiseled_red_sandstone": {
-      "texture": "1.21.4/chiseled_red_sandstone.png"
-    },
-    "minecraft:smooth_red_sandstone": {
-      "texture": "1.21.4/smooth_red_sandstone.png"
-    },
-    "minecraft:smooth_red_sandstone_stairs": {
-      "texture": "1.21.4/smooth_red_sandstone_stairs.png"
-    },
-    "minecraft:smooth_red_sandstone_slab": {
-      "texture": "1.21.4/smooth_red_sandstone_slab.png"
-    },
     "minecraft:nether_bricks": {
       "texture": "1.21.4/nether_bricks.png"
     },
@@ -240,53 +186,26 @@
     "minecraft:red_nether_bricks": {
       "texture": "1.21.4/red_nether_bricks.png"
     },
-    "minecraft:deepslate_gold_ore": {
-      "texture": "1.21.4/deepslate_gold_ore.png"
+    "minecraft:nether_brick_stairs": {
+      "texture": "1.21.4/nether_brick_stairs.png"
     },
-    "minecraft:redstone_ore": {
-      "texture": "1.21.4/redstone_ore.png"
+    "minecraft:nether_brick_slab": {
+      "texture": "1.21.4/nether_brick_slab.png"
     },
-    "minecraft:deepslate_redstone_ore": {
-      "texture": "1.21.4/deepslate_redstone_ore.png"
+    "minecraft:nether_brick_wall": {
+      "texture": "1.21.4/nether_brick_wall.png"
     },
-    "minecraft:short_grass": {
-      "texture": "1.21.4/short_grass.png"
+    "minecraft:nether_brick_fence": {
+      "texture": "1.21.4/nether_brick_fence.png"
     },
-    "minecraft:wither_rose": {
-      "texture": "1.21.4/wither_rose.png"
+    "minecraft:red_nether_brick_stairs": {
+      "texture": "1.21.4/red_nether_brick_stairs.png"
     },
-    "minecraft:glow_lichen": {
-      "texture": "1.21.4/glow_lichen.png"
+    "minecraft:red_nether_brick_slab": {
+      "texture": "1.21.4/red_nether_brick_slab.png"
     },
-    "minecraft:hanging_roots": {
-      "texture": "1.21.4/hanging_roots.png"
-    },
-    "minecraft:smoker": {
-      "texture": "1.21.4/smoker.png"
-    },
-    "minecraft:infested_chiseled_stone_bricks": {
-      "texture": "1.21.4/infested_chiseled_stone_bricks.png"
-    },
-    "minecraft:infested_deepslate": {
-      "texture": "1.21.4/infested_deepslate.png"
-    },
-    "minecraft:mace": {
-      "texture": "1.21.4/mace.png"
-    },
-    "minecraft:shield": {
-      "texture": "1.21.4/shield.png"
-    },
-    "minecraft:blue_dye": {
-      "texture": "1.21.4/blue_dye.png"
-    },
-    "minecraft:danger_pottery_sherd": {
-      "texture": "1.21.4/danger_pottery_sherd.png"
-    },
-    "minecraft:allay_spawn_egg": {
-      "texture": "1.21.4/allay_spawn_egg.png"
-    },
-    "minecraft:repeating_command_block": {
-      "texture": "1.21.4/repeating_command_block.png"
+    "minecraft:red_nether_brick_wall": {
+      "texture": "1.21.4/red_nether_brick_wall.png"
     }
   },
   "order": [

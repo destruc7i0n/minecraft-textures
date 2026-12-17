@@ -256,110 +256,34 @@
       "id": "minecraft:warden_spawn_egg",
       "readable": "Warden Spawn Egg",
       "texture": "1.19/warden_spawn_egg.png"
+    },
+    {
+      "id": "minecraft:iron_golem_spawn_egg",
+      "readable": "Iron Golem Spawn Egg",
+      "texture": "1.19/iron_golem_spawn_egg.png"
+    },
+    {
+      "id": "minecraft:snow_golem_spawn_egg",
+      "readable": "Snow Golem Spawn Egg",
+      "texture": "1.19/snow_golem_spawn_egg.png"
+    },
+    {
+      "id": "minecraft:ender_dragon_spawn_egg",
+      "readable": "Ender Dragon Spawn Egg",
+      "texture": "1.19/ender_dragon_spawn_egg.png"
+    },
+    {
+      "id": "minecraft:wither_spawn_egg",
+      "readable": "Wither Spawn Egg",
+      "texture": "1.19/wither_spawn_egg.png"
     }
   ],
   "update": {
-    "minecraft:crimson_stem": {
-      "texture": "1.19/crimson_stem.png"
-    },
-    "minecraft:crimson_hyphae": {
-      "texture": "1.19/crimson_hyphae.png"
-    },
-    "minecraft:stripped_crimson_stem": {
-      "texture": "1.19/stripped_crimson_stem.png"
-    },
-    "minecraft:stripped_crimson_hyphae": {
-      "texture": "1.19/stripped_crimson_hyphae.png"
-    },
-    "minecraft:crimson_planks": {
-      "texture": "1.19/crimson_planks.png"
-    },
-    "minecraft:crimson_stairs": {
-      "texture": "1.19/crimson_stairs.png"
-    },
-    "minecraft:crimson_slab": {
-      "texture": "1.19/crimson_slab.png"
-    },
     "minecraft:crimson_fence": {
       "texture": "1.19/crimson_fence.png"
     },
-    "minecraft:crimson_fence_gate": {
-      "texture": "1.19/crimson_fence_gate.png"
-    },
-    "minecraft:crimson_door": {
-      "texture": "1.19/crimson_door.png"
-    },
-    "minecraft:crimson_trapdoor": {
-      "texture": "1.19/crimson_trapdoor.png"
-    },
-    "minecraft:crimson_pressure_plate": {
-      "texture": "1.19/crimson_pressure_plate.png"
-    },
-    "minecraft:crimson_button": {
-      "texture": "1.19/crimson_button.png"
-    },
-    "minecraft:cut_sandstone": {
-      "texture": "1.19/cut_sandstone.png"
-    },
-    "minecraft:chiseled_red_sandstone": {
-      "texture": "1.19/chiseled_red_sandstone.png"
-    },
-    "minecraft:smooth_red_sandstone": {
-      "texture": "1.19/smooth_red_sandstone.png"
-    },
-    "minecraft:smooth_red_sandstone_stairs": {
-      "texture": "1.19/smooth_red_sandstone_stairs.png"
-    },
-    "minecraft:smooth_red_sandstone_slab": {
-      "texture": "1.19/smooth_red_sandstone_slab.png"
-    },
-    "minecraft:cut_red_sandstone": {
-      "texture": "1.19/cut_red_sandstone.png"
-    },
-    "minecraft:soul_sand": {
-      "texture": "1.19/soul_sand.png"
-    },
-    "minecraft:azalea": {
-      "texture": "1.19/azalea.png"
-    },
-    "minecraft:flowering_azalea": {
-      "texture": "1.19/flowering_azalea.png"
-    },
-    "minecraft:poppy": {
-      "texture": "1.19/poppy.png"
-    },
-    "minecraft:sugar_cane": {
-      "texture": "1.19/sugar_cane.png"
-    },
-    "minecraft:tube_coral": {
-      "texture": "1.19/tube_coral.png"
-    },
-    "minecraft:composter": {
-      "texture": "1.19/composter.png"
-    },
-    "minecraft:note_block": {
-      "texture": "1.19/note_block.png"
-    },
-    "minecraft:jukebox": {
-      "texture": "1.19/jukebox.png"
-    },
-    "minecraft:enchanting_table": {
-      "texture": "1.19/enchanting_table.png"
-    },
     "minecraft:end_crystal": {
       "texture": "1.19/end_crystal.png"
-    },
-    "minecraft:brewing_stand": {
-      "texture": "1.19/brewing_stand.png"
-    },
-    "minecraft:cauldron": {
-      "texture": "1.19/cauldron.png"
-    },
-    "minecraft:dispenser": {
-      "texture": "1.19/dispenser.png"
-    },
-    "minecraft:powder_snow_bucket": {
-      "texture": "1.19/powder_snow_bucket.png"
     },
     "minecraft:oak_boat": {
       "texture": "1.19/oak_boat.png"
@@ -379,53 +303,71 @@
     "minecraft:dark_oak_boat": {
       "texture": "1.19/dark_oak_boat.png"
     },
-    "minecraft:music_disc_mellohi": {
-      "texture": "1.19/music_disc_mellohi.png"
+    "minecraft:oak_fence": {
+      "texture": "1.19/oak_fence.png"
     },
-    "minecraft:netherite_sword": {
-      "texture": "1.19/netherite_sword.png"
+    "minecraft:spruce_fence": {
+      "texture": "1.19/spruce_fence.png"
     },
-    "minecraft:iron_leggings": {
-      "texture": "1.19/iron_leggings.png"
+    "minecraft:birch_fence": {
+      "texture": "1.19/birch_fence.png"
     },
-    "minecraft:golden_helmet": {
-      "texture": "1.19/golden_helmet.png"
+    "minecraft:jungle_fence": {
+      "texture": "1.19/jungle_fence.png"
     },
-    "minecraft:golden_leggings": {
-      "texture": "1.19/golden_leggings.png"
+    "minecraft:acacia_fence": {
+      "texture": "1.19/acacia_fence.png"
     },
-    "minecraft:diamond_helmet": {
-      "texture": "1.19/diamond_helmet.png"
+    "minecraft:dark_oak_fence": {
+      "texture": "1.19/dark_oak_fence.png"
     },
-    "minecraft:diamond_leggings": {
-      "texture": "1.19/diamond_leggings.png"
+    "minecraft:warped_fence": {
+      "texture": "1.19/warped_fence.png"
     },
-    "minecraft:diamond_boots": {
-      "texture": "1.19/diamond_boots.png"
+    "minecraft:nether_brick_fence": {
+      "texture": "1.19/nether_brick_fence.png"
     },
-    "minecraft:netherite_helmet": {
-      "texture": "1.19/netherite_helmet.png"
+    "minecraft:mycelium": {
+      "texture": "1.19/mycelium.png"
     },
-    "minecraft:netherite_chestplate": {
-      "texture": "1.19/netherite_chestplate.png"
+    "minecraft:scaffolding": {
+      "texture": "1.19/scaffolding.png"
     },
-    "minecraft:spectral_arrow": {
-      "texture": "1.19/spectral_arrow.png"
+    "minecraft:player_head": {
+      "texture": "1.19/player_head.png"
     },
-    "minecraft:pig_spawn_egg": {
-      "texture": "1.19/pig_spawn_egg.png"
+    "minecraft:end_portal_frame": {
+      "texture": "1.19/end_portal_frame.png"
     },
-    "minecraft:sheep_spawn_egg": {
-      "texture": "1.19/sheep_spawn_egg.png"
+    "minecraft:piston": {
+      "texture": "1.19/piston.png"
     },
-    "minecraft:frosted_ice": {
-      "texture": "1.19/frosted_ice.png"
+    "minecraft:sticky_piston": {
+      "texture": "1.19/sticky_piston.png"
     },
-    "minecraft:scute": {
-      "texture": "1.19/scute.png"
+    "minecraft:enchanted_golden_apple": {
+      "texture": "1.19/enchanted_golden_apple.png"
     },
-    "minecraft:chain_command_block": {
-      "texture": "1.19/chain_command_block.png"
+    "minecraft:nether_star": {
+      "texture": "1.19/nether_star.png"
+    },
+    "minecraft:experience_bottle": {
+      "texture": "1.19/experience_bottle.png"
+    },
+    "minecraft:enchanted_book": {
+      "texture": "1.19/enchanted_book.png"
+    },
+    "minecraft:spawner": {
+      "readable": "Monster Spawner"
+    },
+    "minecraft:polar_bear_spawn_egg": {
+      "texture": "1.19/polar_bear_spawn_egg.png"
+    },
+    "minecraft:written_book": {
+      "texture": "1.19/written_book.png"
+    },
+    "minecraft:debug_stick": {
+      "texture": "1.19/debug_stick.png"
     }
   },
   "order": [
@@ -1524,6 +1466,8 @@
     "minecraft:turtle_spawn_egg",
     "minecraft:allay_spawn_egg",
     "minecraft:mooshroom_spawn_egg",
+    "minecraft:iron_golem_spawn_egg",
+    "minecraft:snow_golem_spawn_egg",
     "minecraft:trader_llama_spawn_egg",
     "minecraft:villager_spawn_egg",
     "minecraft:wandering_trader_spawn_egg",
@@ -1580,6 +1524,8 @@
     "minecraft:debug_stick",
     "minecraft:jigsaw",
     "minecraft:chain",
-    "minecraft:light"
+    "minecraft:light",
+    "minecraft:ender_dragon_spawn_egg",
+    "minecraft:wither_spawn_egg"
   ]
 }

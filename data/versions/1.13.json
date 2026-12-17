@@ -188,12 +188,12 @@
     },
     {
       "id": "minecraft:iron_block",
-      "readable": "Iron Block",
+      "readable": "Block of Iron",
       "texture": "1.13/iron_block.png"
     },
     {
       "id": "minecraft:gold_block",
-      "readable": "Gold Block",
+      "readable": "Block of Gold",
       "texture": "1.13/gold_block.png"
     },
     {
@@ -203,22 +203,22 @@
     },
     {
       "id": "minecraft:redstone_block",
-      "readable": "Redstone Block",
+      "readable": "Block of Redstone",
       "texture": "1.13/redstone_block.png"
     },
     {
       "id": "minecraft:diamond_block",
-      "readable": "Diamond Block",
+      "readable": "Block of Diamond",
       "texture": "1.13/diamond_block.png"
     },
     {
       "id": "minecraft:emerald_block",
-      "readable": "Emerald Block",
+      "readable": "Block of Emerald",
       "texture": "1.13/emerald_block.png"
     },
     {
       "id": "minecraft:quartz_block",
-      "readable": "Quartz Block",
+      "readable": "Block of Quartz",
       "texture": "1.13/quartz_block.png"
     },
     {
@@ -228,7 +228,7 @@
     },
     {
       "id": "minecraft:quartz_pillar",
-      "readable": "Pillar Quartz Block",
+      "readable": "Quartz Pillar",
       "texture": "1.13/quartz_pillar.png"
     },
     {
@@ -488,32 +488,32 @@
     },
     {
       "id": "minecraft:infested_stone",
-      "readable": "Stone Monster Egg",
+      "readable": "Infested Stone",
       "texture": "1.13/infested_stone.png"
     },
     {
       "id": "minecraft:infested_cobblestone",
-      "readable": "Cobblestone Monster Egg",
+      "readable": "Infested Cobblestone",
       "texture": "1.13/infested_cobblestone.png"
     },
     {
       "id": "minecraft:infested_stone_bricks",
-      "readable": "Stone Brick Monster Egg",
+      "readable": "Infested Stone Bricks",
       "texture": "1.13/infested_stone_bricks.png"
     },
     {
       "id": "minecraft:infested_mossy_stone_bricks",
-      "readable": "Mossy Stone Brick Monster Egg",
+      "readable": "Infested Mossy Stone Bricks",
       "texture": "1.13/infested_mossy_stone_bricks.png"
     },
     {
       "id": "minecraft:infested_cracked_stone_bricks",
-      "readable": "Cracked Stone Brick Monster Egg",
+      "readable": "Infested Cracked Stone Bricks",
       "texture": "1.13/infested_cracked_stone_bricks.png"
     },
     {
       "id": "minecraft:infested_chiseled_stone_bricks",
-      "readable": "Chiseled Stone Brick Monster Egg",
+      "readable": "Infested Chiseled Stone Bricks",
       "texture": "1.13/infested_chiseled_stone_bricks.png"
     },
     {
@@ -693,32 +693,32 @@
     },
     {
       "id": "minecraft:oak_slab",
-      "readable": "Oak Wood Slab",
+      "readable": "Oak Slab",
       "texture": "1.13/oak_slab.png"
     },
     {
       "id": "minecraft:spruce_slab",
-      "readable": "Spruce Wood Slab",
+      "readable": "Spruce Slab",
       "texture": "1.13/spruce_slab.png"
     },
     {
       "id": "minecraft:birch_slab",
-      "readable": "Birch Wood Slab",
+      "readable": "Birch Slab",
       "texture": "1.13/birch_slab.png"
     },
     {
       "id": "minecraft:jungle_slab",
-      "readable": "Jungle Wood Slab",
+      "readable": "Jungle Slab",
       "texture": "1.13/jungle_slab.png"
     },
     {
       "id": "minecraft:acacia_slab",
-      "readable": "Acacia Wood Slab",
+      "readable": "Acacia Slab",
       "texture": "1.13/acacia_slab.png"
     },
     {
       "id": "minecraft:dark_oak_slab",
-      "readable": "Dark Oak Wood Slab",
+      "readable": "Dark Oak Slab",
       "texture": "1.13/dark_oak_slab.png"
     },
     {
@@ -728,7 +728,7 @@
     },
     {
       "id": "minecraft:petrified_oak_slab",
-      "readable": "Old Wooden Slab",
+      "readable": "Petrified Oak Slab",
       "texture": "1.13/petrified_oak_slab.png"
     },
     {
@@ -773,7 +773,7 @@
     },
     {
       "id": "minecraft:mossy_cobblestone",
-      "readable": "Moss Stone",
+      "readable": "Mossy Cobblestone",
       "texture": "1.13/mossy_cobblestone.png"
     },
     {
@@ -793,32 +793,32 @@
     },
     {
       "id": "minecraft:oak_stairs",
-      "readable": "Oak Wood Stairs",
+      "readable": "Oak Stairs",
       "texture": "1.13/oak_stairs.png"
     },
     {
       "id": "minecraft:spruce_stairs",
-      "readable": "Spruce Wood Stairs",
+      "readable": "Spruce Stairs",
       "texture": "1.13/spruce_stairs.png"
     },
     {
       "id": "minecraft:birch_stairs",
-      "readable": "Birch Wood Stairs",
+      "readable": "Birch Stairs",
       "texture": "1.13/birch_stairs.png"
     },
     {
       "id": "minecraft:jungle_stairs",
-      "readable": "Jungle Wood Stairs",
+      "readable": "Jungle Stairs",
       "texture": "1.13/jungle_stairs.png"
     },
     {
       "id": "minecraft:acacia_stairs",
-      "readable": "Acacia Wood Stairs",
+      "readable": "Acacia Stairs",
       "texture": "1.13/acacia_stairs.png"
     },
     {
       "id": "minecraft:dark_oak_stairs",
-      "readable": "Dark Oak Wood Stairs",
+      "readable": "Dark Oak Stairs",
       "texture": "1.13/dark_oak_stairs.png"
     },
     {
@@ -1078,7 +1078,7 @@
     },
     {
       "id": "minecraft:sugar_cane",
-      "readable": "Sugar Canes",
+      "readable": "Sugar Cane",
       "texture": "1.13/sugar_cane.png"
     },
     {
@@ -1293,7 +1293,7 @@
     },
     {
       "id": "minecraft:oak_trapdoor",
-      "readable": "Wooden Trapdoor",
+      "readable": "Oak Trapdoor",
       "texture": "1.13/oak_trapdoor.png"
     },
     {
@@ -1335,6 +1335,11 @@
       "id": "minecraft:red_mushroom_block",
       "readable": "Red Mushroom Block",
       "texture": "1.13/red_mushroom_block.png"
+    },
+    {
+      "id": "minecraft:mushroom_stem",
+      "readable": "Mushroom Stem",
+      "texture": "1.13/mushroom_stem.png"
     },
     {
       "id": "minecraft:iron_bars",
@@ -1388,7 +1393,7 @@
     },
     {
       "id": "minecraft:enchanting_table",
-      "readable": "Enchantment Table",
+      "readable": "Enchanting Table",
       "texture": "1.13/enchanting_table.png"
     },
     {
@@ -1443,7 +1448,7 @@
     },
     {
       "id": "minecraft:oak_button",
-      "readable": "Wooden Button",
+      "readable": "Oak Button",
       "texture": "1.13/oak_button.png"
     },
     {
@@ -1823,7 +1828,7 @@
     },
     {
       "id": "minecraft:tall_grass",
-      "readable": "Double Tallgrass",
+      "readable": "Tall Grass",
       "texture": "1.13/tall_grass.png"
     },
     {
@@ -1898,7 +1903,7 @@
     },
     {
       "id": "minecraft:red_nether_bricks",
-      "readable": "Red Nether Brick",
+      "readable": "Red Nether Bricks",
       "texture": "1.13/red_nether_bricks.png"
     },
     {
@@ -2328,7 +2333,7 @@
     },
     {
       "id": "minecraft:leather_helmet",
-      "readable": "Leather Helmet",
+      "readable": "Leather Cap",
       "texture": "1.13/leather_helmet.png"
     },
     {
@@ -2508,22 +2513,22 @@
     },
     {
       "id": "minecraft:cod_bucket",
-      "readable": "Cod Bucket",
+      "readable": "Bucket of Cod",
       "texture": "1.13/cod_bucket.png"
     },
     {
       "id": "minecraft:salmon_bucket",
-      "readable": "Salmon Bucket",
+      "readable": "Bucket of Salmon",
       "texture": "1.13/salmon_bucket.png"
     },
     {
       "id": "minecraft:pufferfish_bucket",
-      "readable": "Pufferfish Bucket",
+      "readable": "Bucket of Pufferfish",
       "texture": "1.13/pufferfish_bucket.png"
     },
     {
       "id": "minecraft:tropical_fish_bucket",
-      "readable": "Tropical Fish Bucket",
+      "readable": "Bucket of Tropical Fish",
       "texture": "1.13/tropical_fish_bucket.png"
     },
     {
@@ -2593,7 +2598,7 @@
     },
     {
       "id": "minecraft:daylight_detector",
-      "readable": "Daylight Sensor",
+      "readable": "Daylight Detector",
       "texture": "1.13/daylight_detector.png"
     },
     {
@@ -2718,12 +2723,12 @@
     },
     {
       "id": "minecraft:cod",
-      "readable": "Cod",
+      "readable": "Raw Cod",
       "texture": "1.13/cod.png"
     },
     {
       "id": "minecraft:salmon",
-      "readable": "Salmon",
+      "readable": "Raw Salmon",
       "texture": "1.13/salmon.png"
     },
     {
@@ -2748,7 +2753,7 @@
     },
     {
       "id": "minecraft:ink_sac",
-      "readable": "Ink Sack",
+      "readable": "Ink Sac",
       "texture": "1.13/ink_sac.png"
     },
     {
@@ -3363,7 +3368,7 @@
     },
     {
       "id": "minecraft:dragon_head",
-      "readable": "Ender Dragon Head",
+      "readable": "Dragon Head",
       "texture": "1.13/dragon_head.png"
     },
     {
@@ -3638,7 +3643,7 @@
     },
     {
       "id": "minecraft:seagrass",
-      "readable": "Sea Grass",
+      "readable": "Seagrass",
       "texture": "1.13/seagrass.png"
     },
     {
@@ -3698,7 +3703,7 @@
     },
     {
       "id": "minecraft:horn_coral_block",
-      "readable": "Horn Coral block",
+      "readable": "Horn Coral Block",
       "texture": "1.13/horn_coral_block.png"
     },
     {

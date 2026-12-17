@@ -1,396 +1,7 @@
 {
   "version": "1.16",
-  "items": [
-    {
-      "id": "minecraft:oak_log",
-      "readable": "Oak Log",
-      "texture": "1.16/oak_log.png"
-    },
-    {
-      "id": "minecraft:oak_wood",
-      "readable": "Oak Wood",
-      "texture": "1.16/oak_wood.png"
-    },
-    {
-      "id": "minecraft:stripped_oak_log",
-      "readable": "Stripped Oak Log",
-      "texture": "1.16/stripped_oak_log.png"
-    },
-    {
-      "id": "minecraft:stripped_oak_wood",
-      "readable": "Stripped Oak Wood",
-      "texture": "1.16/stripped_oak_wood.png"
-    },
-    {
-      "id": "minecraft:oak_planks",
-      "readable": "Oak Planks",
-      "texture": "1.16/oak_planks.png"
-    },
-    {
-      "id": "minecraft:oak_stairs",
-      "readable": "Oak Stairs",
-      "texture": "1.16/oak_stairs.png"
-    },
-    {
-      "id": "minecraft:oak_slab",
-      "readable": "Oak Slab",
-      "texture": "1.16/oak_slab.png"
-    },
-    {
-      "id": "minecraft:oak_fence",
-      "readable": "Oak Fence",
-      "texture": "1.16/oak_fence.png"
-    },
-    {
-      "id": "minecraft:oak_fence_gate",
-      "readable": "Oak Fence Gate",
-      "texture": "1.16/oak_fence_gate.png"
-    },
-    {
-      "id": "minecraft:oak_door",
-      "readable": "Oak Door",
-      "texture": "1.16/oak_door.png"
-    },
-    {
-      "id": "minecraft:oak_trapdoor",
-      "readable": "Oak Trapdoor",
-      "texture": "1.16/oak_trapdoor.png"
-    },
-    {
-      "id": "minecraft:oak_pressure_plate",
-      "readable": "Oak Pressure Plate",
-      "texture": "1.16/oak_pressure_plate.png"
-    },
-    {
-      "id": "minecraft:oak_button",
-      "readable": "Oak Button",
-      "texture": "1.16/oak_button.png"
-    },
-    {
-      "id": "minecraft:spruce_log",
-      "readable": "Spruce Log",
-      "texture": "1.16/spruce_log.png"
-    },
-    {
-      "id": "minecraft:spruce_wood",
-      "readable": "Spruce Wood",
-      "texture": "1.16/spruce_wood.png"
-    },
-    {
-      "id": "minecraft:stripped_spruce_log",
-      "readable": "Stripped Spruce Log",
-      "texture": "1.16/stripped_spruce_log.png"
-    },
-    {
-      "id": "minecraft:stripped_spruce_wood",
-      "readable": "Stripped Spruce Wood",
-      "texture": "1.16/stripped_spruce_wood.png"
-    },
-    {
-      "id": "minecraft:spruce_planks",
-      "readable": "Spruce Planks",
-      "texture": "1.16/spruce_planks.png"
-    },
-    {
-      "id": "minecraft:spruce_stairs",
-      "readable": "Spruce Stairs",
-      "texture": "1.16/spruce_stairs.png"
-    },
-    {
-      "id": "minecraft:spruce_slab",
-      "readable": "Spruce Slab",
-      "texture": "1.16/spruce_slab.png"
-    },
-    {
-      "id": "minecraft:spruce_fence",
-      "readable": "Spruce Fence",
-      "texture": "1.16/spruce_fence.png"
-    },
-    {
-      "id": "minecraft:spruce_fence_gate",
-      "readable": "Spruce Fence Gate",
-      "texture": "1.16/spruce_fence_gate.png"
-    },
-    {
-      "id": "minecraft:spruce_door",
-      "readable": "Spruce Door",
-      "texture": "1.16/spruce_door.png"
-    },
-    {
-      "id": "minecraft:spruce_trapdoor",
-      "readable": "Spruce Trapdoor",
-      "texture": "1.16/spruce_trapdoor.png"
-    },
-    {
-      "id": "minecraft:spruce_pressure_plate",
-      "readable": "Spruce Pressure Plate",
-      "texture": "1.16/spruce_pressure_plate.png"
-    },
-    {
-      "id": "minecraft:spruce_button",
-      "readable": "Spruce Button",
-      "texture": "1.16/spruce_button.png"
-    },
-    {
-      "id": "minecraft:birch_log",
-      "readable": "Birch Log",
-      "texture": "1.16/birch_log.png"
-    },
-    {
-      "id": "minecraft:birch_wood",
-      "readable": "Birch Wood",
-      "texture": "1.16/birch_wood.png"
-    },
-    {
-      "id": "minecraft:stripped_birch_log",
-      "readable": "Stripped Birch Log",
-      "texture": "1.16/stripped_birch_log.png"
-    },
-    {
-      "id": "minecraft:stripped_birch_wood",
-      "readable": "Stripped Birch Wood",
-      "texture": "1.16/stripped_birch_wood.png"
-    },
-    {
-      "id": "minecraft:birch_planks",
-      "readable": "Birch Planks",
-      "texture": "1.16/birch_planks.png"
-    },
-    {
-      "id": "minecraft:birch_stairs",
-      "readable": "Birch Stairs",
-      "texture": "1.16/birch_stairs.png"
-    },
-    {
-      "id": "minecraft:birch_slab",
-      "readable": "Birch Slab",
-      "texture": "1.16/birch_slab.png"
-    },
-    {
-      "id": "minecraft:birch_fence",
-      "readable": "Birch Fence",
-      "texture": "1.16/birch_fence.png"
-    },
-    {
-      "id": "minecraft:birch_fence_gate",
-      "readable": "Birch Fence Gate",
-      "texture": "1.16/birch_fence_gate.png"
-    },
-    {
-      "id": "minecraft:birch_door",
-      "readable": "Birch Door",
-      "texture": "1.16/birch_door.png"
-    },
-    {
-      "id": "minecraft:birch_trapdoor",
-      "readable": "Birch Trapdoor",
-      "texture": "1.16/birch_trapdoor.png"
-    },
-    {
-      "id": "minecraft:birch_pressure_plate",
-      "readable": "Birch Pressure Plate",
-      "texture": "1.16/birch_pressure_plate.png"
-    },
-    {
-      "id": "minecraft:birch_button",
-      "readable": "Birch Button",
-      "texture": "1.16/birch_button.png"
-    },
-    {
-      "id": "minecraft:jungle_log",
-      "readable": "Jungle Log",
-      "texture": "1.16/jungle_log.png"
-    },
-    {
-      "id": "minecraft:jungle_wood",
-      "readable": "Jungle Wood",
-      "texture": "1.16/jungle_wood.png"
-    },
-    {
-      "id": "minecraft:stripped_jungle_log",
-      "readable": "Stripped Jungle Log",
-      "texture": "1.16/stripped_jungle_log.png"
-    },
-    {
-      "id": "minecraft:stripped_jungle_wood",
-      "readable": "Stripped Jungle Wood",
-      "texture": "1.16/stripped_jungle_wood.png"
-    },
-    {
-      "id": "minecraft:jungle_planks",
-      "readable": "Jungle Planks",
-      "texture": "1.16/jungle_planks.png"
-    },
-    {
-      "id": "minecraft:jungle_stairs",
-      "readable": "Jungle Stairs",
-      "texture": "1.16/jungle_stairs.png"
-    },
-    {
-      "id": "minecraft:jungle_slab",
-      "readable": "Jungle Slab",
-      "texture": "1.16/jungle_slab.png"
-    },
-    {
-      "id": "minecraft:jungle_fence",
-      "readable": "Jungle Fence",
-      "texture": "1.16/jungle_fence.png"
-    },
-    {
-      "id": "minecraft:jungle_fence_gate",
-      "readable": "Jungle Fence Gate",
-      "texture": "1.16/jungle_fence_gate.png"
-    },
-    {
-      "id": "minecraft:jungle_door",
-      "readable": "Jungle Door",
-      "texture": "1.16/jungle_door.png"
-    },
-    {
-      "id": "minecraft:jungle_trapdoor",
-      "readable": "Jungle Trapdoor",
-      "texture": "1.16/jungle_trapdoor.png"
-    },
-    {
-      "id": "minecraft:jungle_pressure_plate",
-      "readable": "Jungle Pressure Plate",
-      "texture": "1.16/jungle_pressure_plate.png"
-    },
-    {
-      "id": "minecraft:jungle_button",
-      "readable": "Jungle Button",
-      "texture": "1.16/jungle_button.png"
-    },
-    {
-      "id": "minecraft:acacia_log",
-      "readable": "Acacia Log",
-      "texture": "1.16/acacia_log.png"
-    },
-    {
-      "id": "minecraft:acacia_wood",
-      "readable": "Acacia Wood",
-      "texture": "1.16/acacia_wood.png"
-    },
-    {
-      "id": "minecraft:stripped_acacia_log",
-      "readable": "Stripped Acacia Log",
-      "texture": "1.16/stripped_acacia_log.png"
-    },
-    {
-      "id": "minecraft:stripped_acacia_wood",
-      "readable": "Stripped Acacia Wood",
-      "texture": "1.16/stripped_acacia_wood.png"
-    },
-    {
-      "id": "minecraft:acacia_planks",
-      "readable": "Acacia Planks",
-      "texture": "1.16/acacia_planks.png"
-    },
-    {
-      "id": "minecraft:acacia_stairs",
-      "readable": "Acacia Stairs",
-      "texture": "1.16/acacia_stairs.png"
-    },
-    {
-      "id": "minecraft:acacia_slab",
-      "readable": "Acacia Slab",
-      "texture": "1.16/acacia_slab.png"
-    },
-    {
-      "id": "minecraft:acacia_fence",
-      "readable": "Acacia Fence",
-      "texture": "1.16/acacia_fence.png"
-    },
-    {
-      "id": "minecraft:acacia_fence_gate",
-      "readable": "Acacia Fence Gate",
-      "texture": "1.16/acacia_fence_gate.png"
-    },
-    {
-      "id": "minecraft:acacia_door",
-      "readable": "Acacia Door",
-      "texture": "1.16/acacia_door.png"
-    },
-    {
-      "id": "minecraft:acacia_trapdoor",
-      "readable": "Acacia Trapdoor",
-      "texture": "1.16/acacia_trapdoor.png"
-    },
-    {
-      "id": "minecraft:acacia_pressure_plate",
-      "readable": "Acacia Pressure Plate",
-      "texture": "1.16/acacia_pressure_plate.png"
-    },
-    {
-      "id": "minecraft:acacia_button",
-      "readable": "Acacia Button",
-      "texture": "1.16/acacia_button.png"
-    },
-    {
-      "id": "minecraft:dark_oak_log",
-      "readable": "Dark Oak Log",
-      "texture": "1.16/dark_oak_log.png"
-    },
-    {
-      "id": "minecraft:dark_oak_wood",
-      "readable": "Dark Oak Wood",
-      "texture": "1.16/dark_oak_wood.png"
-    },
-    {
-      "id": "minecraft:stripped_dark_oak_log",
-      "readable": "Stripped Dark Oak Log",
-      "texture": "1.16/stripped_dark_oak_log.png"
-    },
-    {
-      "id": "minecraft:stripped_dark_oak_wood",
-      "readable": "Stripped Dark Oak Wood",
-      "texture": "1.16/stripped_dark_oak_wood.png"
-    },
-    {
-      "id": "minecraft:dark_oak_planks",
-      "readable": "Dark Oak Planks",
-      "texture": "1.16/dark_oak_planks.png"
-    },
-    {
-      "id": "minecraft:dark_oak_stairs",
-      "readable": "Dark Oak Stairs",
-      "texture": "1.16/dark_oak_stairs.png"
-    },
-    {
-      "id": "minecraft:dark_oak_slab",
-      "readable": "Dark Oak Slab",
-      "texture": "1.16/dark_oak_slab.png"
-    },
-    {
-      "id": "minecraft:dark_oak_fence",
-      "readable": "Dark Oak Fence",
-      "texture": "1.16/dark_oak_fence.png"
-    },
-    {
-      "id": "minecraft:dark_oak_fence_gate",
-      "readable": "Dark Oak Fence Gate",
-      "texture": "1.16/dark_oak_fence_gate.png"
-    },
-    {
-      "id": "minecraft:dark_oak_door",
-      "readable": "Dark Oak Door",
-      "texture": "1.16/dark_oak_door.png"
-    },
-    {
-      "id": "minecraft:dark_oak_trapdoor",
-      "readable": "Dark Oak Trapdoor",
-      "texture": "1.16/dark_oak_trapdoor.png"
-    },
-    {
-      "id": "minecraft:dark_oak_pressure_plate",
-      "readable": "Dark Oak Pressure Plate",
-      "texture": "1.16/dark_oak_pressure_plate.png"
-    },
-    {
-      "id": "minecraft:dark_oak_button",
-      "readable": "Dark Oak Button",
-      "texture": "1.16/dark_oak_button.png"
-    },
+  "extends": "1.15",
+  "add": [
     {
       "id": "minecraft:crimson_stem",
       "readable": "Crimson Stem",
@@ -522,469 +133,14 @@
       "texture": "1.16/warped_button.png"
     },
     {
-      "id": "minecraft:stone",
-      "readable": "Stone",
-      "texture": "1.16/stone.png"
-    },
-    {
-      "id": "minecraft:stone_stairs",
-      "readable": "Stone Stairs",
-      "texture": "1.16/stone_stairs.png"
-    },
-    {
-      "id": "minecraft:stone_slab",
-      "readable": "Stone Slab",
-      "texture": "1.16/stone_slab.png"
-    },
-    {
-      "id": "minecraft:stone_pressure_plate",
-      "readable": "Stone Pressure Plate",
-      "texture": "1.16/stone_pressure_plate.png"
-    },
-    {
-      "id": "minecraft:stone_button",
-      "readable": "Stone Button",
-      "texture": "1.16/stone_button.png"
-    },
-    {
-      "id": "minecraft:cobblestone",
-      "readable": "Cobblestone",
-      "texture": "1.16/cobblestone.png"
-    },
-    {
-      "id": "minecraft:cobblestone_stairs",
-      "readable": "Cobblestone Stairs",
-      "texture": "1.16/cobblestone_stairs.png"
-    },
-    {
-      "id": "minecraft:cobblestone_slab",
-      "readable": "Cobblestone Slab",
-      "texture": "1.16/cobblestone_slab.png"
-    },
-    {
-      "id": "minecraft:cobblestone_wall",
-      "readable": "Cobblestone Wall",
-      "texture": "1.16/cobblestone_wall.png"
-    },
-    {
-      "id": "minecraft:mossy_cobblestone",
-      "readable": "Mossy Cobblestone",
-      "texture": "1.16/mossy_cobblestone.png"
-    },
-    {
-      "id": "minecraft:mossy_cobblestone_stairs",
-      "readable": "Mossy Cobblestone Stairs",
-      "texture": "1.16/mossy_cobblestone_stairs.png"
-    },
-    {
-      "id": "minecraft:mossy_cobblestone_slab",
-      "readable": "Mossy Cobblestone Slab",
-      "texture": "1.16/mossy_cobblestone_slab.png"
-    },
-    {
-      "id": "minecraft:mossy_cobblestone_wall",
-      "readable": "Mossy Cobblestone Wall",
-      "texture": "1.16/mossy_cobblestone_wall.png"
-    },
-    {
-      "id": "minecraft:smooth_stone",
-      "readable": "Smooth Stone",
-      "texture": "1.16/smooth_stone.png"
-    },
-    {
-      "id": "minecraft:smooth_stone_slab",
-      "readable": "Smooth Stone Slab",
-      "texture": "1.16/smooth_stone_slab.png"
-    },
-    {
-      "id": "minecraft:stone_bricks",
-      "readable": "Stone Bricks",
-      "texture": "1.16/stone_bricks.png"
-    },
-    {
-      "id": "minecraft:cracked_stone_bricks",
-      "readable": "Cracked Stone Bricks",
-      "texture": "1.16/cracked_stone_bricks.png"
-    },
-    {
-      "id": "minecraft:stone_brick_stairs",
-      "readable": "Stone Brick Stairs",
-      "texture": "1.16/stone_brick_stairs.png"
-    },
-    {
-      "id": "minecraft:stone_brick_slab",
-      "readable": "Stone Brick Slab",
-      "texture": "1.16/stone_brick_slab.png"
-    },
-    {
-      "id": "minecraft:stone_brick_wall",
-      "readable": "Stone Brick Wall",
-      "texture": "1.16/stone_brick_wall.png"
-    },
-    {
-      "id": "minecraft:chiseled_stone_bricks",
-      "readable": "Chiseled Stone Bricks",
-      "texture": "1.16/chiseled_stone_bricks.png"
-    },
-    {
-      "id": "minecraft:mossy_stone_bricks",
-      "readable": "Mossy Stone Bricks",
-      "texture": "1.16/mossy_stone_bricks.png"
-    },
-    {
-      "id": "minecraft:mossy_stone_brick_stairs",
-      "readable": "Mossy Stone Brick Stairs",
-      "texture": "1.16/mossy_stone_brick_stairs.png"
-    },
-    {
-      "id": "minecraft:mossy_stone_brick_slab",
-      "readable": "Mossy Stone Brick Slab",
-      "texture": "1.16/mossy_stone_brick_slab.png"
-    },
-    {
-      "id": "minecraft:mossy_stone_brick_wall",
-      "readable": "Mossy Stone Brick Wall",
-      "texture": "1.16/mossy_stone_brick_wall.png"
-    },
-    {
-      "id": "minecraft:granite",
-      "readable": "Granite",
-      "texture": "1.16/granite.png"
-    },
-    {
-      "id": "minecraft:granite_stairs",
-      "readable": "Granite Stairs",
-      "texture": "1.16/granite_stairs.png"
-    },
-    {
-      "id": "minecraft:granite_slab",
-      "readable": "Granite Slab",
-      "texture": "1.16/granite_slab.png"
-    },
-    {
-      "id": "minecraft:granite_wall",
-      "readable": "Granite Wall",
-      "texture": "1.16/granite_wall.png"
-    },
-    {
-      "id": "minecraft:polished_granite",
-      "readable": "Polished Granite",
-      "texture": "1.16/polished_granite.png"
-    },
-    {
-      "id": "minecraft:polished_granite_stairs",
-      "readable": "Polished Granite Stairs",
-      "texture": "1.16/polished_granite_stairs.png"
-    },
-    {
-      "id": "minecraft:polished_granite_slab",
-      "readable": "Polished Granite Slab",
-      "texture": "1.16/polished_granite_slab.png"
-    },
-    {
-      "id": "minecraft:diorite",
-      "readable": "Diorite",
-      "texture": "1.16/diorite.png"
-    },
-    {
-      "id": "minecraft:diorite_stairs",
-      "readable": "Diorite Stairs",
-      "texture": "1.16/diorite_stairs.png"
-    },
-    {
-      "id": "minecraft:diorite_slab",
-      "readable": "Diorite Slab",
-      "texture": "1.16/diorite_slab.png"
-    },
-    {
-      "id": "minecraft:diorite_wall",
-      "readable": "Diorite Wall",
-      "texture": "1.16/diorite_wall.png"
-    },
-    {
-      "id": "minecraft:polished_diorite",
-      "readable": "Polished Diorite",
-      "texture": "1.16/polished_diorite.png"
-    },
-    {
-      "id": "minecraft:polished_diorite_stairs",
-      "readable": "Polished Diorite Stairs",
-      "texture": "1.16/polished_diorite_stairs.png"
-    },
-    {
-      "id": "minecraft:polished_diorite_slab",
-      "readable": "Polished Diorite Slab",
-      "texture": "1.16/polished_diorite_slab.png"
-    },
-    {
-      "id": "minecraft:andesite",
-      "readable": "Andesite",
-      "texture": "1.16/andesite.png"
-    },
-    {
-      "id": "minecraft:andesite_stairs",
-      "readable": "Andesite Stairs",
-      "texture": "1.16/andesite_stairs.png"
-    },
-    {
-      "id": "minecraft:andesite_slab",
-      "readable": "Andesite Slab",
-      "texture": "1.16/andesite_slab.png"
-    },
-    {
-      "id": "minecraft:andesite_wall",
-      "readable": "Andesite Wall",
-      "texture": "1.16/andesite_wall.png"
-    },
-    {
-      "id": "minecraft:polished_andesite",
-      "readable": "Polished Andesite",
-      "texture": "1.16/polished_andesite.png"
-    },
-    {
-      "id": "minecraft:polished_andesite_stairs",
-      "readable": "Polished Andesite Stairs",
-      "texture": "1.16/polished_andesite_stairs.png"
-    },
-    {
-      "id": "minecraft:polished_andesite_slab",
-      "readable": "Polished Andesite Slab",
-      "texture": "1.16/polished_andesite_slab.png"
-    },
-    {
-      "id": "minecraft:bricks",
-      "readable": "Bricks",
-      "texture": "1.16/bricks.png"
-    },
-    {
-      "id": "minecraft:brick_stairs",
-      "readable": "Brick Stairs",
-      "texture": "1.16/brick_stairs.png"
-    },
-    {
-      "id": "minecraft:brick_slab",
-      "readable": "Brick Slab",
-      "texture": "1.16/brick_slab.png"
-    },
-    {
-      "id": "minecraft:brick_wall",
-      "readable": "Brick Wall",
-      "texture": "1.16/brick_wall.png"
-    },
-    {
-      "id": "minecraft:sandstone",
-      "readable": "Sandstone",
-      "texture": "1.16/sandstone.png"
-    },
-    {
-      "id": "minecraft:sandstone_stairs",
-      "readable": "Sandstone Stairs",
-      "texture": "1.16/sandstone_stairs.png"
-    },
-    {
-      "id": "minecraft:sandstone_slab",
-      "readable": "Sandstone Slab",
-      "texture": "1.16/sandstone_slab.png"
-    },
-    {
-      "id": "minecraft:sandstone_wall",
-      "readable": "Sandstone Wall",
-      "texture": "1.16/sandstone_wall.png"
-    },
-    {
-      "id": "minecraft:chiseled_sandstone",
-      "readable": "Chiseled Sandstone",
-      "texture": "1.16/chiseled_sandstone.png"
-    },
-    {
-      "id": "minecraft:smooth_sandstone",
-      "readable": "Smooth Sandstone",
-      "texture": "1.16/smooth_sandstone.png"
-    },
-    {
-      "id": "minecraft:smooth_sandstone_stairs",
-      "readable": "Smooth Sandstone Stairs",
-      "texture": "1.16/smooth_sandstone_stairs.png"
-    },
-    {
-      "id": "minecraft:smooth_sandstone_slab",
-      "readable": "Smooth Sandstone Slab",
-      "texture": "1.16/smooth_sandstone_slab.png"
-    },
-    {
-      "id": "minecraft:cut_sandstone",
-      "readable": "Cut Sandstone",
-      "texture": "1.16/cut_sandstone.png"
-    },
-    {
-      "id": "minecraft:cut_sandstone_slab",
-      "readable": "Cut Sandstone Slab",
-      "texture": "1.16/cut_sandstone_slab.png"
-    },
-    {
-      "id": "minecraft:red_sandstone",
-      "readable": "Red Sandstone",
-      "texture": "1.16/red_sandstone.png"
-    },
-    {
-      "id": "minecraft:red_sandstone_stairs",
-      "readable": "Red Sandstone Stairs",
-      "texture": "1.16/red_sandstone_stairs.png"
-    },
-    {
-      "id": "minecraft:red_sandstone_slab",
-      "readable": "Red Sandstone Slab",
-      "texture": "1.16/red_sandstone_slab.png"
-    },
-    {
-      "id": "minecraft:red_sandstone_wall",
-      "readable": "Red Sandstone Wall",
-      "texture": "1.16/red_sandstone_wall.png"
-    },
-    {
-      "id": "minecraft:chiseled_red_sandstone",
-      "readable": "Chiseled Red Sandstone",
-      "texture": "1.16/chiseled_red_sandstone.png"
-    },
-    {
-      "id": "minecraft:smooth_red_sandstone",
-      "readable": "Smooth Red Sandstone",
-      "texture": "1.16/smooth_red_sandstone.png"
-    },
-    {
-      "id": "minecraft:smooth_red_sandstone_stairs",
-      "readable": "Smooth Red Sandstone Stairs",
-      "texture": "1.16/smooth_red_sandstone_stairs.png"
-    },
-    {
-      "id": "minecraft:smooth_red_sandstone_slab",
-      "readable": "Smooth Red Sandstone Slab",
-      "texture": "1.16/smooth_red_sandstone_slab.png"
-    },
-    {
-      "id": "minecraft:cut_red_sandstone",
-      "readable": "Cut Red Sandstone",
-      "texture": "1.16/cut_red_sandstone.png"
-    },
-    {
-      "id": "minecraft:cut_red_sandstone_slab",
-      "readable": "Cut Red Sandstone Slab",
-      "texture": "1.16/cut_red_sandstone_slab.png"
-    },
-    {
-      "id": "minecraft:sea_lantern",
-      "readable": "Sea Lantern",
-      "texture": "1.16/sea_lantern.png"
-    },
-    {
-      "id": "minecraft:prismarine",
-      "readable": "Prismarine",
-      "texture": "1.16/prismarine.png"
-    },
-    {
-      "id": "minecraft:prismarine_stairs",
-      "readable": "Prismarine Stairs",
-      "texture": "1.16/prismarine_stairs.png"
-    },
-    {
-      "id": "minecraft:prismarine_slab",
-      "readable": "Prismarine Slab",
-      "texture": "1.16/prismarine_slab.png"
-    },
-    {
-      "id": "minecraft:prismarine_wall",
-      "readable": "Prismarine Wall",
-      "texture": "1.16/prismarine_wall.png"
-    },
-    {
-      "id": "minecraft:prismarine_bricks",
-      "readable": "Prismarine Bricks",
-      "texture": "1.16/prismarine_bricks.png"
-    },
-    {
-      "id": "minecraft:prismarine_brick_stairs",
-      "readable": "Prismarine Brick Stairs",
-      "texture": "1.16/prismarine_brick_stairs.png"
-    },
-    {
-      "id": "minecraft:prismarine_brick_slab",
-      "readable": "Prismarine Brick Slab",
-      "texture": "1.16/prismarine_brick_slab.png"
-    },
-    {
-      "id": "minecraft:dark_prismarine",
-      "readable": "Dark Prismarine",
-      "texture": "1.16/dark_prismarine.png"
-    },
-    {
-      "id": "minecraft:dark_prismarine_stairs",
-      "readable": "Dark Prismarine Stairs",
-      "texture": "1.16/dark_prismarine_stairs.png"
-    },
-    {
-      "id": "minecraft:dark_prismarine_slab",
-      "readable": "Dark Prismarine Slab",
-      "texture": "1.16/dark_prismarine_slab.png"
-    },
-    {
-      "id": "minecraft:netherrack",
-      "readable": "Netherrack",
-      "texture": "1.16/netherrack.png"
-    },
-    {
-      "id": "minecraft:nether_bricks",
-      "readable": "Nether Bricks",
-      "texture": "1.16/nether_bricks.png"
-    },
-    {
       "id": "minecraft:cracked_nether_bricks",
       "readable": "Cracked Nether Bricks",
       "texture": "1.16/cracked_nether_bricks.png"
     },
     {
-      "id": "minecraft:nether_brick_stairs",
-      "readable": "Nether Brick Stairs",
-      "texture": "1.16/nether_brick_stairs.png"
-    },
-    {
-      "id": "minecraft:nether_brick_slab",
-      "readable": "Nether Brick Slab",
-      "texture": "1.16/nether_brick_slab.png"
-    },
-    {
-      "id": "minecraft:nether_brick_wall",
-      "readable": "Nether Brick Wall",
-      "texture": "1.16/nether_brick_wall.png"
-    },
-    {
-      "id": "minecraft:nether_brick_fence",
-      "readable": "Nether Brick Fence",
-      "texture": "1.16/nether_brick_fence.png"
-    },
-    {
       "id": "minecraft:chiseled_nether_bricks",
       "readable": "Chiseled Nether Bricks",
       "texture": "1.16/chiseled_nether_bricks.png"
-    },
-    {
-      "id": "minecraft:red_nether_bricks",
-      "readable": "Red Nether Bricks",
-      "texture": "1.16/red_nether_bricks.png"
-    },
-    {
-      "id": "minecraft:red_nether_brick_stairs",
-      "readable": "Red Nether Brick Stairs",
-      "texture": "1.16/red_nether_brick_stairs.png"
-    },
-    {
-      "id": "minecraft:red_nether_brick_slab",
-      "readable": "Red Nether Brick Slab",
-      "texture": "1.16/red_nether_brick_slab.png"
-    },
-    {
-      "id": "minecraft:red_nether_brick_wall",
-      "readable": "Red Nether Brick Wall",
-      "texture": "1.16/red_nether_brick_wall.png"
     },
     {
       "id": "minecraft:basalt",
@@ -1082,1144 +238,14 @@
       "texture": "1.16/polished_blackstone_brick_wall.png"
     },
     {
-      "id": "minecraft:end_stone",
-      "readable": "End Stone",
-      "texture": "1.16/end_stone.png"
-    },
-    {
-      "id": "minecraft:end_stone_bricks",
-      "readable": "End Stone Bricks",
-      "texture": "1.16/end_stone_bricks.png"
-    },
-    {
-      "id": "minecraft:end_stone_brick_stairs",
-      "readable": "End Stone Brick Stairs",
-      "texture": "1.16/end_stone_brick_stairs.png"
-    },
-    {
-      "id": "minecraft:end_stone_brick_slab",
-      "readable": "End Stone Brick Slab",
-      "texture": "1.16/end_stone_brick_slab.png"
-    },
-    {
-      "id": "minecraft:end_stone_brick_wall",
-      "readable": "End Stone Brick Wall",
-      "texture": "1.16/end_stone_brick_wall.png"
-    },
-    {
-      "id": "minecraft:purpur_block",
-      "readable": "Purpur Block",
-      "texture": "1.16/purpur_block.png"
-    },
-    {
-      "id": "minecraft:purpur_pillar",
-      "readable": "Purpur Pillar",
-      "texture": "1.16/purpur_pillar.png"
-    },
-    {
-      "id": "minecraft:purpur_stairs",
-      "readable": "Purpur Stairs",
-      "texture": "1.16/purpur_stairs.png"
-    },
-    {
-      "id": "minecraft:purpur_slab",
-      "readable": "Purpur Slab",
-      "texture": "1.16/purpur_slab.png"
-    },
-    {
-      "id": "minecraft:coal_block",
-      "readable": "Block of Coal",
-      "texture": "1.16/coal_block.png"
-    },
-    {
-      "id": "minecraft:iron_block",
-      "readable": "Block of Iron",
-      "texture": "1.16/iron_block.png"
-    },
-    {
-      "id": "minecraft:iron_bars",
-      "readable": "Iron Bars",
-      "texture": "1.16/iron_bars.png"
-    },
-    {
-      "id": "minecraft:iron_door",
-      "readable": "Iron Door",
-      "texture": "1.16/iron_door.png"
-    },
-    {
-      "id": "minecraft:iron_trapdoor",
-      "readable": "Iron Trapdoor",
-      "texture": "1.16/iron_trapdoor.png"
-    },
-    {
-      "id": "minecraft:heavy_weighted_pressure_plate",
-      "readable": "Heavy Weighted Pressure Plate",
-      "texture": "1.16/heavy_weighted_pressure_plate.png"
-    },
-    {
-      "id": "minecraft:gold_block",
-      "readable": "Block of Gold",
-      "texture": "1.16/gold_block.png"
-    },
-    {
-      "id": "minecraft:light_weighted_pressure_plate",
-      "readable": "Light Weighted Pressure Plate",
-      "texture": "1.16/light_weighted_pressure_plate.png"
-    },
-    {
-      "id": "minecraft:redstone_block",
-      "readable": "Block of Redstone",
-      "texture": "1.16/redstone_block.png"
-    },
-    {
-      "id": "minecraft:emerald_block",
-      "readable": "Block of Emerald",
-      "texture": "1.16/emerald_block.png"
-    },
-    {
-      "id": "minecraft:lapis_block",
-      "readable": "Block of Lapis Lazuli",
-      "texture": "1.16/lapis_block.png"
-    },
-    {
-      "id": "minecraft:diamond_block",
-      "readable": "Block of Diamond",
-      "texture": "1.16/diamond_block.png"
-    },
-    {
       "id": "minecraft:netherite_block",
       "readable": "Block of Netherite",
       "texture": "1.16/netherite_block.png"
     },
     {
-      "id": "minecraft:quartz_block",
-      "readable": "Block of Quartz",
-      "texture": "1.16/quartz_block.png"
-    },
-    {
-      "id": "minecraft:quartz_stairs",
-      "readable": "Quartz Stairs",
-      "texture": "1.16/quartz_stairs.png"
-    },
-    {
-      "id": "minecraft:quartz_slab",
-      "readable": "Quartz Slab",
-      "texture": "1.16/quartz_slab.png"
-    },
-    {
-      "id": "minecraft:chiseled_quartz_block",
-      "readable": "Chiseled Quartz Block",
-      "texture": "1.16/chiseled_quartz_block.png"
-    },
-    {
       "id": "minecraft:quartz_bricks",
       "readable": "Quartz Bricks",
       "texture": "1.16/quartz_bricks.png"
-    },
-    {
-      "id": "minecraft:quartz_pillar",
-      "readable": "Quartz Pillar",
-      "texture": "1.16/quartz_pillar.png"
-    },
-    {
-      "id": "minecraft:smooth_quartz",
-      "readable": "Smooth Quartz Block",
-      "texture": "1.16/smooth_quartz.png"
-    },
-    {
-      "id": "minecraft:smooth_quartz_stairs",
-      "readable": "Smooth Quartz Stairs",
-      "texture": "1.16/smooth_quartz_stairs.png"
-    },
-    {
-      "id": "minecraft:smooth_quartz_slab",
-      "readable": "Smooth Quartz Slab",
-      "texture": "1.16/smooth_quartz_slab.png"
-    },
-    {
-      "id": "minecraft:white_wool",
-      "readable": "White Wool",
-      "texture": "1.16/white_wool.png"
-    },
-    {
-      "id": "minecraft:light_gray_wool",
-      "readable": "Light Gray Wool",
-      "texture": "1.16/light_gray_wool.png"
-    },
-    {
-      "id": "minecraft:gray_wool",
-      "readable": "Gray Wool",
-      "texture": "1.16/gray_wool.png"
-    },
-    {
-      "id": "minecraft:black_wool",
-      "readable": "Black Wool",
-      "texture": "1.16/black_wool.png"
-    },
-    {
-      "id": "minecraft:brown_wool",
-      "readable": "Brown Wool",
-      "texture": "1.16/brown_wool.png"
-    },
-    {
-      "id": "minecraft:red_wool",
-      "readable": "Red Wool",
-      "texture": "1.16/red_wool.png"
-    },
-    {
-      "id": "minecraft:orange_wool",
-      "readable": "Orange Wool",
-      "texture": "1.16/orange_wool.png"
-    },
-    {
-      "id": "minecraft:yellow_wool",
-      "readable": "Yellow Wool",
-      "texture": "1.16/yellow_wool.png"
-    },
-    {
-      "id": "minecraft:lime_wool",
-      "readable": "Lime Wool",
-      "texture": "1.16/lime_wool.png"
-    },
-    {
-      "id": "minecraft:green_wool",
-      "readable": "Green Wool",
-      "texture": "1.16/green_wool.png"
-    },
-    {
-      "id": "minecraft:cyan_wool",
-      "readable": "Cyan Wool",
-      "texture": "1.16/cyan_wool.png"
-    },
-    {
-      "id": "minecraft:light_blue_wool",
-      "readable": "Light Blue Wool",
-      "texture": "1.16/light_blue_wool.png"
-    },
-    {
-      "id": "minecraft:blue_wool",
-      "readable": "Blue Wool",
-      "texture": "1.16/blue_wool.png"
-    },
-    {
-      "id": "minecraft:purple_wool",
-      "readable": "Purple Wool",
-      "texture": "1.16/purple_wool.png"
-    },
-    {
-      "id": "minecraft:magenta_wool",
-      "readable": "Magenta Wool",
-      "texture": "1.16/magenta_wool.png"
-    },
-    {
-      "id": "minecraft:pink_wool",
-      "readable": "Pink Wool",
-      "texture": "1.16/pink_wool.png"
-    },
-    {
-      "id": "minecraft:white_carpet",
-      "readable": "White Carpet",
-      "texture": "1.16/white_carpet.png"
-    },
-    {
-      "id": "minecraft:light_gray_carpet",
-      "readable": "Light Gray Carpet",
-      "texture": "1.16/light_gray_carpet.png"
-    },
-    {
-      "id": "minecraft:gray_carpet",
-      "readable": "Gray Carpet",
-      "texture": "1.16/gray_carpet.png"
-    },
-    {
-      "id": "minecraft:black_carpet",
-      "readable": "Black Carpet",
-      "texture": "1.16/black_carpet.png"
-    },
-    {
-      "id": "minecraft:brown_carpet",
-      "readable": "Brown Carpet",
-      "texture": "1.16/brown_carpet.png"
-    },
-    {
-      "id": "minecraft:red_carpet",
-      "readable": "Red Carpet",
-      "texture": "1.16/red_carpet.png"
-    },
-    {
-      "id": "minecraft:orange_carpet",
-      "readable": "Orange Carpet",
-      "texture": "1.16/orange_carpet.png"
-    },
-    {
-      "id": "minecraft:yellow_carpet",
-      "readable": "Yellow Carpet",
-      "texture": "1.16/yellow_carpet.png"
-    },
-    {
-      "id": "minecraft:lime_carpet",
-      "readable": "Lime Carpet",
-      "texture": "1.16/lime_carpet.png"
-    },
-    {
-      "id": "minecraft:green_carpet",
-      "readable": "Green Carpet",
-      "texture": "1.16/green_carpet.png"
-    },
-    {
-      "id": "minecraft:cyan_carpet",
-      "readable": "Cyan Carpet",
-      "texture": "1.16/cyan_carpet.png"
-    },
-    {
-      "id": "minecraft:light_blue_carpet",
-      "readable": "Light Blue Carpet",
-      "texture": "1.16/light_blue_carpet.png"
-    },
-    {
-      "id": "minecraft:blue_carpet",
-      "readable": "Blue Carpet",
-      "texture": "1.16/blue_carpet.png"
-    },
-    {
-      "id": "minecraft:purple_carpet",
-      "readable": "Purple Carpet",
-      "texture": "1.16/purple_carpet.png"
-    },
-    {
-      "id": "minecraft:magenta_carpet",
-      "readable": "Magenta Carpet",
-      "texture": "1.16/magenta_carpet.png"
-    },
-    {
-      "id": "minecraft:pink_carpet",
-      "readable": "Pink Carpet",
-      "texture": "1.16/pink_carpet.png"
-    },
-    {
-      "id": "minecraft:terracotta",
-      "readable": "Terracotta",
-      "texture": "1.16/terracotta.png"
-    },
-    {
-      "id": "minecraft:white_terracotta",
-      "readable": "White Terracotta",
-      "texture": "1.16/white_terracotta.png"
-    },
-    {
-      "id": "minecraft:light_gray_terracotta",
-      "readable": "Light Gray Terracotta",
-      "texture": "1.16/light_gray_terracotta.png"
-    },
-    {
-      "id": "minecraft:gray_terracotta",
-      "readable": "Gray Terracotta",
-      "texture": "1.16/gray_terracotta.png"
-    },
-    {
-      "id": "minecraft:black_terracotta",
-      "readable": "Black Terracotta",
-      "texture": "1.16/black_terracotta.png"
-    },
-    {
-      "id": "minecraft:brown_terracotta",
-      "readable": "Brown Terracotta",
-      "texture": "1.16/brown_terracotta.png"
-    },
-    {
-      "id": "minecraft:red_terracotta",
-      "readable": "Red Terracotta",
-      "texture": "1.16/red_terracotta.png"
-    },
-    {
-      "id": "minecraft:orange_terracotta",
-      "readable": "Orange Terracotta",
-      "texture": "1.16/orange_terracotta.png"
-    },
-    {
-      "id": "minecraft:yellow_terracotta",
-      "readable": "Yellow Terracotta",
-      "texture": "1.16/yellow_terracotta.png"
-    },
-    {
-      "id": "minecraft:lime_terracotta",
-      "readable": "Lime Terracotta",
-      "texture": "1.16/lime_terracotta.png"
-    },
-    {
-      "id": "minecraft:green_terracotta",
-      "readable": "Green Terracotta",
-      "texture": "1.16/green_terracotta.png"
-    },
-    {
-      "id": "minecraft:cyan_terracotta",
-      "readable": "Cyan Terracotta",
-      "texture": "1.16/cyan_terracotta.png"
-    },
-    {
-      "id": "minecraft:light_blue_terracotta",
-      "readable": "Light Blue Terracotta",
-      "texture": "1.16/light_blue_terracotta.png"
-    },
-    {
-      "id": "minecraft:blue_terracotta",
-      "readable": "Blue Terracotta",
-      "texture": "1.16/blue_terracotta.png"
-    },
-    {
-      "id": "minecraft:purple_terracotta",
-      "readable": "Purple Terracotta",
-      "texture": "1.16/purple_terracotta.png"
-    },
-    {
-      "id": "minecraft:magenta_terracotta",
-      "readable": "Magenta Terracotta",
-      "texture": "1.16/magenta_terracotta.png"
-    },
-    {
-      "id": "minecraft:pink_terracotta",
-      "readable": "Pink Terracotta",
-      "texture": "1.16/pink_terracotta.png"
-    },
-    {
-      "id": "minecraft:white_concrete",
-      "readable": "White Concrete",
-      "texture": "1.16/white_concrete.png"
-    },
-    {
-      "id": "minecraft:light_gray_concrete",
-      "readable": "Light Gray Concrete",
-      "texture": "1.16/light_gray_concrete.png"
-    },
-    {
-      "id": "minecraft:gray_concrete",
-      "readable": "Gray Concrete",
-      "texture": "1.16/gray_concrete.png"
-    },
-    {
-      "id": "minecraft:black_concrete",
-      "readable": "Black Concrete",
-      "texture": "1.16/black_concrete.png"
-    },
-    {
-      "id": "minecraft:brown_concrete",
-      "readable": "Brown Concrete",
-      "texture": "1.16/brown_concrete.png"
-    },
-    {
-      "id": "minecraft:red_concrete",
-      "readable": "Red Concrete",
-      "texture": "1.16/red_concrete.png"
-    },
-    {
-      "id": "minecraft:orange_concrete",
-      "readable": "Orange Concrete",
-      "texture": "1.16/orange_concrete.png"
-    },
-    {
-      "id": "minecraft:yellow_concrete",
-      "readable": "Yellow Concrete",
-      "texture": "1.16/yellow_concrete.png"
-    },
-    {
-      "id": "minecraft:lime_concrete",
-      "readable": "Lime Concrete",
-      "texture": "1.16/lime_concrete.png"
-    },
-    {
-      "id": "minecraft:green_concrete",
-      "readable": "Green Concrete",
-      "texture": "1.16/green_concrete.png"
-    },
-    {
-      "id": "minecraft:cyan_concrete",
-      "readable": "Cyan Concrete",
-      "texture": "1.16/cyan_concrete.png"
-    },
-    {
-      "id": "minecraft:light_blue_concrete",
-      "readable": "Light Blue Concrete",
-      "texture": "1.16/light_blue_concrete.png"
-    },
-    {
-      "id": "minecraft:blue_concrete",
-      "readable": "Blue Concrete",
-      "texture": "1.16/blue_concrete.png"
-    },
-    {
-      "id": "minecraft:purple_concrete",
-      "readable": "Purple Concrete",
-      "texture": "1.16/purple_concrete.png"
-    },
-    {
-      "id": "minecraft:magenta_concrete",
-      "readable": "Magenta Concrete",
-      "texture": "1.16/magenta_concrete.png"
-    },
-    {
-      "id": "minecraft:pink_concrete",
-      "readable": "Pink Concrete",
-      "texture": "1.16/pink_concrete.png"
-    },
-    {
-      "id": "minecraft:white_concrete_powder",
-      "readable": "White Concrete Powder",
-      "texture": "1.16/white_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:light_gray_concrete_powder",
-      "readable": "Light Gray Concrete Powder",
-      "texture": "1.16/light_gray_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:gray_concrete_powder",
-      "readable": "Gray Concrete Powder",
-      "texture": "1.16/gray_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:black_concrete_powder",
-      "readable": "Black Concrete Powder",
-      "texture": "1.16/black_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:brown_concrete_powder",
-      "readable": "Brown Concrete Powder",
-      "texture": "1.16/brown_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:red_concrete_powder",
-      "readable": "Red Concrete Powder",
-      "texture": "1.16/red_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:orange_concrete_powder",
-      "readable": "Orange Concrete Powder",
-      "texture": "1.16/orange_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:yellow_concrete_powder",
-      "readable": "Yellow Concrete Powder",
-      "texture": "1.16/yellow_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:lime_concrete_powder",
-      "readable": "Lime Concrete Powder",
-      "texture": "1.16/lime_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:green_concrete_powder",
-      "readable": "Green Concrete Powder",
-      "texture": "1.16/green_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:cyan_concrete_powder",
-      "readable": "Cyan Concrete Powder",
-      "texture": "1.16/cyan_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:light_blue_concrete_powder",
-      "readable": "Light Blue Concrete Powder",
-      "texture": "1.16/light_blue_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:blue_concrete_powder",
-      "readable": "Blue Concrete Powder",
-      "texture": "1.16/blue_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:purple_concrete_powder",
-      "readable": "Purple Concrete Powder",
-      "texture": "1.16/purple_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:magenta_concrete_powder",
-      "readable": "Magenta Concrete Powder",
-      "texture": "1.16/magenta_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:pink_concrete_powder",
-      "readable": "Pink Concrete Powder",
-      "texture": "1.16/pink_concrete_powder.png"
-    },
-    {
-      "id": "minecraft:white_glazed_terracotta",
-      "readable": "White Glazed Terracotta",
-      "texture": "1.16/white_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:light_gray_glazed_terracotta",
-      "readable": "Light Gray Glazed Terracotta",
-      "texture": "1.16/light_gray_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:gray_glazed_terracotta",
-      "readable": "Gray Glazed Terracotta",
-      "texture": "1.16/gray_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:black_glazed_terracotta",
-      "readable": "Black Glazed Terracotta",
-      "texture": "1.16/black_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:brown_glazed_terracotta",
-      "readable": "Brown Glazed Terracotta",
-      "texture": "1.16/brown_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:red_glazed_terracotta",
-      "readable": "Red Glazed Terracotta",
-      "texture": "1.16/red_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:orange_glazed_terracotta",
-      "readable": "Orange Glazed Terracotta",
-      "texture": "1.16/orange_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:yellow_glazed_terracotta",
-      "readable": "Yellow Glazed Terracotta",
-      "texture": "1.16/yellow_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:lime_glazed_terracotta",
-      "readable": "Lime Glazed Terracotta",
-      "texture": "1.16/lime_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:green_glazed_terracotta",
-      "readable": "Green Glazed Terracotta",
-      "texture": "1.16/green_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:cyan_glazed_terracotta",
-      "readable": "Cyan Glazed Terracotta",
-      "texture": "1.16/cyan_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:light_blue_glazed_terracotta",
-      "readable": "Light Blue Glazed Terracotta",
-      "texture": "1.16/light_blue_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:blue_glazed_terracotta",
-      "readable": "Blue Glazed Terracotta",
-      "texture": "1.16/blue_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:purple_glazed_terracotta",
-      "readable": "Purple Glazed Terracotta",
-      "texture": "1.16/purple_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:magenta_glazed_terracotta",
-      "readable": "Magenta Glazed Terracotta",
-      "texture": "1.16/magenta_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:pink_glazed_terracotta",
-      "readable": "Pink Glazed Terracotta",
-      "texture": "1.16/pink_glazed_terracotta.png"
-    },
-    {
-      "id": "minecraft:glass",
-      "readable": "Glass",
-      "texture": "1.16/glass.png"
-    },
-    {
-      "id": "minecraft:white_stained_glass",
-      "readable": "White Stained Glass",
-      "texture": "1.16/white_stained_glass.png"
-    },
-    {
-      "id": "minecraft:light_gray_stained_glass",
-      "readable": "Light Gray Stained Glass",
-      "texture": "1.16/light_gray_stained_glass.png"
-    },
-    {
-      "id": "minecraft:gray_stained_glass",
-      "readable": "Gray Stained Glass",
-      "texture": "1.16/gray_stained_glass.png"
-    },
-    {
-      "id": "minecraft:black_stained_glass",
-      "readable": "Black Stained Glass",
-      "texture": "1.16/black_stained_glass.png"
-    },
-    {
-      "id": "minecraft:brown_stained_glass",
-      "readable": "Brown Stained Glass",
-      "texture": "1.16/brown_stained_glass.png"
-    },
-    {
-      "id": "minecraft:red_stained_glass",
-      "readable": "Red Stained Glass",
-      "texture": "1.16/red_stained_glass.png"
-    },
-    {
-      "id": "minecraft:orange_stained_glass",
-      "readable": "Orange Stained Glass",
-      "texture": "1.16/orange_stained_glass.png"
-    },
-    {
-      "id": "minecraft:yellow_stained_glass",
-      "readable": "Yellow Stained Glass",
-      "texture": "1.16/yellow_stained_glass.png"
-    },
-    {
-      "id": "minecraft:lime_stained_glass",
-      "readable": "Lime Stained Glass",
-      "texture": "1.16/lime_stained_glass.png"
-    },
-    {
-      "id": "minecraft:green_stained_glass",
-      "readable": "Green Stained Glass",
-      "texture": "1.16/green_stained_glass.png"
-    },
-    {
-      "id": "minecraft:cyan_stained_glass",
-      "readable": "Cyan Stained Glass",
-      "texture": "1.16/cyan_stained_glass.png"
-    },
-    {
-      "id": "minecraft:light_blue_stained_glass",
-      "readable": "Light Blue Stained Glass",
-      "texture": "1.16/light_blue_stained_glass.png"
-    },
-    {
-      "id": "minecraft:blue_stained_glass",
-      "readable": "Blue Stained Glass",
-      "texture": "1.16/blue_stained_glass.png"
-    },
-    {
-      "id": "minecraft:purple_stained_glass",
-      "readable": "Purple Stained Glass",
-      "texture": "1.16/purple_stained_glass.png"
-    },
-    {
-      "id": "minecraft:magenta_stained_glass",
-      "readable": "Magenta Stained Glass",
-      "texture": "1.16/magenta_stained_glass.png"
-    },
-    {
-      "id": "minecraft:pink_stained_glass",
-      "readable": "Pink Stained Glass",
-      "texture": "1.16/pink_stained_glass.png"
-    },
-    {
-      "id": "minecraft:glass_pane",
-      "readable": "Glass Pane",
-      "texture": "1.16/glass_pane.png"
-    },
-    {
-      "id": "minecraft:white_stained_glass_pane",
-      "readable": "White Stained Glass Pane",
-      "texture": "1.16/white_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:light_gray_stained_glass_pane",
-      "readable": "Light Gray Stained Glass Pane",
-      "texture": "1.16/light_gray_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:gray_stained_glass_pane",
-      "readable": "Gray Stained Glass Pane",
-      "texture": "1.16/gray_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:black_stained_glass_pane",
-      "readable": "Black Stained Glass Pane",
-      "texture": "1.16/black_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:brown_stained_glass_pane",
-      "readable": "Brown Stained Glass Pane",
-      "texture": "1.16/brown_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:red_stained_glass_pane",
-      "readable": "Red Stained Glass Pane",
-      "texture": "1.16/red_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:orange_stained_glass_pane",
-      "readable": "Orange Stained Glass Pane",
-      "texture": "1.16/orange_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:yellow_stained_glass_pane",
-      "readable": "Yellow Stained Glass Pane",
-      "texture": "1.16/yellow_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:lime_stained_glass_pane",
-      "readable": "Lime Stained Glass Pane",
-      "texture": "1.16/lime_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:green_stained_glass_pane",
-      "readable": "Green Stained Glass Pane",
-      "texture": "1.16/green_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:cyan_stained_glass_pane",
-      "readable": "Cyan Stained Glass Pane",
-      "texture": "1.16/cyan_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:light_blue_stained_glass_pane",
-      "readable": "Light Blue Stained Glass Pane",
-      "texture": "1.16/light_blue_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:blue_stained_glass_pane",
-      "readable": "Blue Stained Glass Pane",
-      "texture": "1.16/blue_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:purple_stained_glass_pane",
-      "readable": "Purple Stained Glass Pane",
-      "texture": "1.16/purple_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:magenta_stained_glass_pane",
-      "readable": "Magenta Stained Glass Pane",
-      "texture": "1.16/magenta_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:pink_stained_glass_pane",
-      "readable": "Pink Stained Glass Pane",
-      "texture": "1.16/pink_stained_glass_pane.png"
-    },
-    {
-      "id": "minecraft:shulker_box",
-      "readable": "Shulker Box",
-      "texture": "1.16/shulker_box.png"
-    },
-    {
-      "id": "minecraft:white_shulker_box",
-      "readable": "White Shulker Box",
-      "texture": "1.16/white_shulker_box.png"
-    },
-    {
-      "id": "minecraft:light_gray_shulker_box",
-      "readable": "Light Gray Shulker Box",
-      "texture": "1.16/light_gray_shulker_box.png"
-    },
-    {
-      "id": "minecraft:gray_shulker_box",
-      "readable": "Gray Shulker Box",
-      "texture": "1.16/gray_shulker_box.png"
-    },
-    {
-      "id": "minecraft:black_shulker_box",
-      "readable": "Black Shulker Box",
-      "texture": "1.16/black_shulker_box.png"
-    },
-    {
-      "id": "minecraft:brown_shulker_box",
-      "readable": "Brown Shulker Box",
-      "texture": "1.16/brown_shulker_box.png"
-    },
-    {
-      "id": "minecraft:red_shulker_box",
-      "readable": "Red Shulker Box",
-      "texture": "1.16/red_shulker_box.png"
-    },
-    {
-      "id": "minecraft:orange_shulker_box",
-      "readable": "Orange Shulker Box",
-      "texture": "1.16/orange_shulker_box.png"
-    },
-    {
-      "id": "minecraft:yellow_shulker_box",
-      "readable": "Yellow Shulker Box",
-      "texture": "1.16/yellow_shulker_box.png"
-    },
-    {
-      "id": "minecraft:lime_shulker_box",
-      "readable": "Lime Shulker Box",
-      "texture": "1.16/lime_shulker_box.png"
-    },
-    {
-      "id": "minecraft:green_shulker_box",
-      "readable": "Green Shulker Box",
-      "texture": "1.16/green_shulker_box.png"
-    },
-    {
-      "id": "minecraft:cyan_shulker_box",
-      "readable": "Cyan Shulker Box",
-      "texture": "1.16/cyan_shulker_box.png"
-    },
-    {
-      "id": "minecraft:light_blue_shulker_box",
-      "readable": "Light Blue Shulker Box",
-      "texture": "1.16/light_blue_shulker_box.png"
-    },
-    {
-      "id": "minecraft:blue_shulker_box",
-      "readable": "Blue Shulker Box",
-      "texture": "1.16/blue_shulker_box.png"
-    },
-    {
-      "id": "minecraft:purple_shulker_box",
-      "readable": "Purple Shulker Box",
-      "texture": "1.16/purple_shulker_box.png"
-    },
-    {
-      "id": "minecraft:magenta_shulker_box",
-      "readable": "Magenta Shulker Box",
-      "texture": "1.16/magenta_shulker_box.png"
-    },
-    {
-      "id": "minecraft:pink_shulker_box",
-      "readable": "Pink Shulker Box",
-      "texture": "1.16/pink_shulker_box.png"
-    },
-    {
-      "id": "minecraft:white_bed",
-      "readable": "White Bed",
-      "texture": "1.16/white_bed.png"
-    },
-    {
-      "id": "minecraft:light_gray_bed",
-      "readable": "Light Gray Bed",
-      "texture": "1.16/light_gray_bed.png"
-    },
-    {
-      "id": "minecraft:gray_bed",
-      "readable": "Gray Bed",
-      "texture": "1.16/gray_bed.png"
-    },
-    {
-      "id": "minecraft:black_bed",
-      "readable": "Black Bed",
-      "texture": "1.16/black_bed.png"
-    },
-    {
-      "id": "minecraft:brown_bed",
-      "readable": "Brown Bed",
-      "texture": "1.16/brown_bed.png"
-    },
-    {
-      "id": "minecraft:red_bed",
-      "readable": "Red Bed",
-      "texture": "1.16/red_bed.png"
-    },
-    {
-      "id": "minecraft:orange_bed",
-      "readable": "Orange Bed",
-      "texture": "1.16/orange_bed.png"
-    },
-    {
-      "id": "minecraft:yellow_bed",
-      "readable": "Yellow Bed",
-      "texture": "1.16/yellow_bed.png"
-    },
-    {
-      "id": "minecraft:lime_bed",
-      "readable": "Lime Bed",
-      "texture": "1.16/lime_bed.png"
-    },
-    {
-      "id": "minecraft:green_bed",
-      "readable": "Green Bed",
-      "texture": "1.16/green_bed.png"
-    },
-    {
-      "id": "minecraft:cyan_bed",
-      "readable": "Cyan Bed",
-      "texture": "1.16/cyan_bed.png"
-    },
-    {
-      "id": "minecraft:light_blue_bed",
-      "readable": "Light Blue Bed",
-      "texture": "1.16/light_blue_bed.png"
-    },
-    {
-      "id": "minecraft:blue_bed",
-      "readable": "Blue Bed",
-      "texture": "1.16/blue_bed.png"
-    },
-    {
-      "id": "minecraft:purple_bed",
-      "readable": "Purple Bed",
-      "texture": "1.16/purple_bed.png"
-    },
-    {
-      "id": "minecraft:magenta_bed",
-      "readable": "Magenta Bed",
-      "texture": "1.16/magenta_bed.png"
-    },
-    {
-      "id": "minecraft:pink_bed",
-      "readable": "Pink Bed",
-      "texture": "1.16/pink_bed.png"
-    },
-    {
-      "id": "minecraft:white_banner",
-      "readable": "White Banner",
-      "texture": "1.16/white_banner.png"
-    },
-    {
-      "id": "minecraft:light_gray_banner",
-      "readable": "Light Gray Banner",
-      "texture": "1.16/light_gray_banner.png"
-    },
-    {
-      "id": "minecraft:gray_banner",
-      "readable": "Gray Banner",
-      "texture": "1.16/gray_banner.png"
-    },
-    {
-      "id": "minecraft:black_banner",
-      "readable": "Black Banner",
-      "texture": "1.16/black_banner.png"
-    },
-    {
-      "id": "minecraft:brown_banner",
-      "readable": "Brown Banner",
-      "texture": "1.16/brown_banner.png"
-    },
-    {
-      "id": "minecraft:red_banner",
-      "readable": "Red Banner",
-      "texture": "1.16/red_banner.png"
-    },
-    {
-      "id": "minecraft:orange_banner",
-      "readable": "Orange Banner",
-      "texture": "1.16/orange_banner.png"
-    },
-    {
-      "id": "minecraft:yellow_banner",
-      "readable": "Yellow Banner",
-      "texture": "1.16/yellow_banner.png"
-    },
-    {
-      "id": "minecraft:lime_banner",
-      "readable": "Lime Banner",
-      "texture": "1.16/lime_banner.png"
-    },
-    {
-      "id": "minecraft:green_banner",
-      "readable": "Green Banner",
-      "texture": "1.16/green_banner.png"
-    },
-    {
-      "id": "minecraft:cyan_banner",
-      "readable": "Cyan Banner",
-      "texture": "1.16/cyan_banner.png"
-    },
-    {
-      "id": "minecraft:light_blue_banner",
-      "readable": "Light Blue Banner",
-      "texture": "1.16/light_blue_banner.png"
-    },
-    {
-      "id": "minecraft:blue_banner",
-      "readable": "Blue Banner",
-      "texture": "1.16/blue_banner.png"
-    },
-    {
-      "id": "minecraft:purple_banner",
-      "readable": "Purple Banner",
-      "texture": "1.16/purple_banner.png"
-    },
-    {
-      "id": "minecraft:magenta_banner",
-      "readable": "Magenta Banner",
-      "texture": "1.16/magenta_banner.png"
-    },
-    {
-      "id": "minecraft:pink_banner",
-      "readable": "Pink Banner",
-      "texture": "1.16/pink_banner.png"
-    },
-    {
-      "id": "minecraft:grass_block",
-      "readable": "Grass Block",
-      "texture": "1.16/grass_block.png"
-    },
-    {
-      "id": "minecraft:podzol",
-      "readable": "Podzol",
-      "texture": "1.16/podzol.png"
-    },
-    {
-      "id": "minecraft:mycelium",
-      "readable": "Mycelium",
-      "texture": "1.16/mycelium.png"
-    },
-    {
-      "id": "minecraft:dirt",
-      "readable": "Dirt",
-      "texture": "1.16/dirt.png"
-    },
-    {
-      "id": "minecraft:coarse_dirt",
-      "readable": "Coarse Dirt",
-      "texture": "1.16/coarse_dirt.png"
-    },
-    {
-      "id": "minecraft:farmland",
-      "readable": "Farmland",
-      "texture": "1.16/farmland.png"
-    },
-    {
-      "id": "minecraft:clay",
-      "readable": "Clay",
-      "texture": "1.16/clay.png"
-    },
-    {
-      "id": "minecraft:gravel",
-      "readable": "Gravel",
-      "texture": "1.16/gravel.png"
-    },
-    {
-      "id": "minecraft:sand",
-      "readable": "Sand",
-      "texture": "1.16/sand.png"
-    },
-    {
-      "id": "minecraft:red_sand",
-      "readable": "Red Sand",
-      "texture": "1.16/red_sand.png"
-    },
-    {
-      "id": "minecraft:ice",
-      "readable": "Ice",
-      "texture": "1.16/ice.png"
-    },
-    {
-      "id": "minecraft:packed_ice",
-      "readable": "Packed Ice",
-      "texture": "1.16/packed_ice.png"
-    },
-    {
-      "id": "minecraft:blue_ice",
-      "readable": "Blue Ice",
-      "texture": "1.16/blue_ice.png"
-    },
-    {
-      "id": "minecraft:snow_block",
-      "readable": "Snow Block",
-      "texture": "1.16/snow_block.png"
-    },
-    {
-      "id": "minecraft:snow",
-      "readable": "Snow",
-      "texture": "1.16/snow.png"
-    },
-    {
-      "id": "minecraft:magma_block",
-      "readable": "Magma Block",
-      "texture": "1.16/magma_block.png"
-    },
-    {
-      "id": "minecraft:obsidian",
-      "readable": "Obsidian",
-      "texture": "1.16/obsidian.png"
     },
     {
       "id": "minecraft:crying_obsidian",
@@ -2237,54 +263,9 @@
       "texture": "1.16/warped_nylium.png"
     },
     {
-      "id": "minecraft:soul_sand",
-      "readable": "Soul Sand",
-      "texture": "1.16/soul_sand.png"
-    },
-    {
       "id": "minecraft:soul_soil",
       "readable": "Soul Soil",
       "texture": "1.16/soul_soil.png"
-    },
-    {
-      "id": "minecraft:bone_block",
-      "readable": "Bone Block",
-      "texture": "1.16/bone_block.png"
-    },
-    {
-      "id": "minecraft:coal_ore",
-      "readable": "Coal Ore",
-      "texture": "1.16/coal_ore.png"
-    },
-    {
-      "id": "minecraft:iron_ore",
-      "readable": "Iron Ore",
-      "texture": "1.16/iron_ore.png"
-    },
-    {
-      "id": "minecraft:gold_ore",
-      "readable": "Gold Ore",
-      "texture": "1.16/gold_ore.png"
-    },
-    {
-      "id": "minecraft:redstone_ore",
-      "readable": "Redstone Ore",
-      "texture": "1.16/redstone_ore.png"
-    },
-    {
-      "id": "minecraft:emerald_ore",
-      "readable": "Emerald Ore",
-      "texture": "1.16/emerald_ore.png"
-    },
-    {
-      "id": "minecraft:lapis_ore",
-      "readable": "Lapis Lazuli Ore",
-      "texture": "1.16/lapis_ore.png"
-    },
-    {
-      "id": "minecraft:diamond_ore",
-      "readable": "Diamond Ore",
-      "texture": "1.16/diamond_ore.png"
     },
     {
       "id": "minecraft:nether_gold_ore",
@@ -2292,69 +273,9 @@
       "texture": "1.16/nether_gold_ore.png"
     },
     {
-      "id": "minecraft:nether_quartz_ore",
-      "readable": "Nether Quartz Ore",
-      "texture": "1.16/nether_quartz_ore.png"
-    },
-    {
       "id": "minecraft:ancient_debris",
       "readable": "Ancient Debris",
       "texture": "1.16/ancient_debris.png"
-    },
-    {
-      "id": "minecraft:glowstone",
-      "readable": "Glowstone",
-      "texture": "1.16/glowstone.png"
-    },
-    {
-      "id": "minecraft:mushroom_stem",
-      "readable": "Mushroom Stem",
-      "texture": "1.16/mushroom_stem.png"
-    },
-    {
-      "id": "minecraft:oak_leaves",
-      "readable": "Oak Leaves",
-      "texture": "1.16/oak_leaves.png"
-    },
-    {
-      "id": "minecraft:spruce_leaves",
-      "readable": "Spruce Leaves",
-      "texture": "1.16/spruce_leaves.png"
-    },
-    {
-      "id": "minecraft:birch_leaves",
-      "readable": "Birch Leaves",
-      "texture": "1.16/birch_leaves.png"
-    },
-    {
-      "id": "minecraft:jungle_leaves",
-      "readable": "Jungle Leaves",
-      "texture": "1.16/jungle_leaves.png"
-    },
-    {
-      "id": "minecraft:acacia_leaves",
-      "readable": "Acacia Leaves",
-      "texture": "1.16/acacia_leaves.png"
-    },
-    {
-      "id": "minecraft:dark_oak_leaves",
-      "readable": "Dark Oak Leaves",
-      "texture": "1.16/dark_oak_leaves.png"
-    },
-    {
-      "id": "minecraft:brown_mushroom_block",
-      "readable": "Brown Mushroom Block",
-      "texture": "1.16/brown_mushroom_block.png"
-    },
-    {
-      "id": "minecraft:red_mushroom_block",
-      "readable": "Red Mushroom Block",
-      "texture": "1.16/red_mushroom_block.png"
-    },
-    {
-      "id": "minecraft:nether_wart_block",
-      "readable": "Nether Wart Block",
-      "texture": "1.16/nether_wart_block.png"
     },
     {
       "id": "minecraft:warped_wart_block",
@@ -2367,46 +288,6 @@
       "texture": "1.16/shroomlight.png"
     },
     {
-      "id": "minecraft:oak_sapling",
-      "readable": "Oak Sapling",
-      "texture": "1.16/oak_sapling.png"
-    },
-    {
-      "id": "minecraft:spruce_sapling",
-      "readable": "Spruce Sapling",
-      "texture": "1.16/spruce_sapling.png"
-    },
-    {
-      "id": "minecraft:birch_sapling",
-      "readable": "Birch Sapling",
-      "texture": "1.16/birch_sapling.png"
-    },
-    {
-      "id": "minecraft:jungle_sapling",
-      "readable": "Jungle Sapling",
-      "texture": "1.16/jungle_sapling.png"
-    },
-    {
-      "id": "minecraft:acacia_sapling",
-      "readable": "Acacia Sapling",
-      "texture": "1.16/acacia_sapling.png"
-    },
-    {
-      "id": "minecraft:dark_oak_sapling",
-      "readable": "Dark Oak Sapling",
-      "texture": "1.16/dark_oak_sapling.png"
-    },
-    {
-      "id": "minecraft:brown_mushroom",
-      "readable": "Brown Mushroom",
-      "texture": "1.16/brown_mushroom.png"
-    },
-    {
-      "id": "minecraft:red_mushroom",
-      "readable": "Red Mushroom",
-      "texture": "1.16/red_mushroom.png"
-    },
-    {
       "id": "minecraft:crimson_fungus",
       "readable": "Crimson Fungus",
       "texture": "1.16/crimson_fungus.png"
@@ -2415,96 +296,6 @@
       "id": "minecraft:warped_fungus",
       "readable": "Warped Fungus",
       "texture": "1.16/warped_fungus.png"
-    },
-    {
-      "id": "minecraft:fern",
-      "readable": "Fern",
-      "texture": "1.16/fern.png"
-    },
-    {
-      "id": "minecraft:dead_bush",
-      "readable": "Dead Bush",
-      "texture": "1.16/dead_bush.png"
-    },
-    {
-      "id": "minecraft:dandelion",
-      "readable": "Dandelion",
-      "texture": "1.16/dandelion.png"
-    },
-    {
-      "id": "minecraft:poppy",
-      "readable": "Poppy",
-      "texture": "1.16/poppy.png"
-    },
-    {
-      "id": "minecraft:blue_orchid",
-      "readable": "Blue Orchid",
-      "texture": "1.16/blue_orchid.png"
-    },
-    {
-      "id": "minecraft:allium",
-      "readable": "Allium",
-      "texture": "1.16/allium.png"
-    },
-    {
-      "id": "minecraft:azure_bluet",
-      "readable": "Azure Bluet",
-      "texture": "1.16/azure_bluet.png"
-    },
-    {
-      "id": "minecraft:red_tulip",
-      "readable": "Red Tulip",
-      "texture": "1.16/red_tulip.png"
-    },
-    {
-      "id": "minecraft:orange_tulip",
-      "readable": "Orange Tulip",
-      "texture": "1.16/orange_tulip.png"
-    },
-    {
-      "id": "minecraft:white_tulip",
-      "readable": "White Tulip",
-      "texture": "1.16/white_tulip.png"
-    },
-    {
-      "id": "minecraft:pink_tulip",
-      "readable": "Pink Tulip",
-      "texture": "1.16/pink_tulip.png"
-    },
-    {
-      "id": "minecraft:oxeye_daisy",
-      "readable": "Oxeye Daisy",
-      "texture": "1.16/oxeye_daisy.png"
-    },
-    {
-      "id": "minecraft:cornflower",
-      "readable": "Cornflower",
-      "texture": "1.16/cornflower.png"
-    },
-    {
-      "id": "minecraft:lily_of_the_valley",
-      "readable": "Lily of the Valley",
-      "texture": "1.16/lily_of_the_valley.png"
-    },
-    {
-      "id": "minecraft:wither_rose",
-      "readable": "Wither Rose",
-      "texture": "1.16/wither_rose.png"
-    },
-    {
-      "id": "minecraft:bamboo",
-      "readable": "Bamboo",
-      "texture": "1.16/bamboo.png"
-    },
-    {
-      "id": "minecraft:sugar_cane",
-      "readable": "Sugar Cane",
-      "texture": "1.16/sugar_cane.png"
-    },
-    {
-      "id": "minecraft:cactus",
-      "readable": "Cactus",
-      "texture": "1.16/cactus.png"
     },
     {
       "id": "minecraft:crimson_roots",
@@ -2532,349 +323,9 @@
       "texture": "1.16/twisting_vines.png"
     },
     {
-      "id": "minecraft:vine",
-      "readable": "Vines",
-      "texture": "1.16/vine.png"
-    },
-    {
-      "id": "minecraft:tall_grass",
-      "readable": "Tall Grass",
-      "texture": "1.16/tall_grass.png"
-    },
-    {
-      "id": "minecraft:large_fern",
-      "readable": "Large Fern",
-      "texture": "1.16/large_fern.png"
-    },
-    {
-      "id": "minecraft:sunflower",
-      "readable": "Sunflower",
-      "texture": "1.16/sunflower.png"
-    },
-    {
-      "id": "minecraft:lilac",
-      "readable": "Lilac",
-      "texture": "1.16/lilac.png"
-    },
-    {
-      "id": "minecraft:rose_bush",
-      "readable": "Rose Bush",
-      "texture": "1.16/rose_bush.png"
-    },
-    {
-      "id": "minecraft:peony",
-      "readable": "Peony",
-      "texture": "1.16/peony.png"
-    },
-    {
-      "id": "minecraft:chorus_plant",
-      "readable": "Chorus Plant",
-      "texture": "1.16/chorus_plant.png"
-    },
-    {
-      "id": "minecraft:chorus_flower",
-      "readable": "Chorus Flower",
-      "texture": "1.16/chorus_flower.png"
-    },
-    {
-      "id": "minecraft:turtle_egg",
-      "readable": "Turtle Egg",
-      "texture": "1.16/turtle_egg.png"
-    },
-    {
-      "id": "minecraft:wheat_seeds",
-      "readable": "Wheat Seeds",
-      "texture": "1.16/wheat_seeds.png"
-    },
-    {
-      "id": "minecraft:cocoa_beans",
-      "readable": "Cocoa Beans",
-      "texture": "1.16/cocoa_beans.png"
-    },
-    {
-      "id": "minecraft:pumpkin_seeds",
-      "readable": "Pumpkin Seeds",
-      "texture": "1.16/pumpkin_seeds.png"
-    },
-    {
-      "id": "minecraft:melon_seeds",
-      "readable": "Melon Seeds",
-      "texture": "1.16/melon_seeds.png"
-    },
-    {
-      "id": "minecraft:beetroot_seeds",
-      "readable": "Beetroot Seeds",
-      "texture": "1.16/beetroot_seeds.png"
-    },
-    {
-      "id": "minecraft:sweet_berries",
-      "readable": "Sweet Berries",
-      "texture": "1.16/sweet_berries.png"
-    },
-    {
-      "id": "minecraft:nether_wart",
-      "readable": "Nether Wart",
-      "texture": "1.16/nether_wart.png"
-    },
-    {
-      "id": "minecraft:lily_pad",
-      "readable": "Lily Pad",
-      "texture": "1.16/lily_pad.png"
-    },
-    {
-      "id": "minecraft:seagrass",
-      "readable": "Seagrass",
-      "texture": "1.16/seagrass.png"
-    },
-    {
-      "id": "minecraft:sea_pickle",
-      "readable": "Sea Pickle",
-      "texture": "1.16/sea_pickle.png"
-    },
-    {
-      "id": "minecraft:kelp",
-      "readable": "Kelp",
-      "texture": "1.16/kelp.png"
-    },
-    {
-      "id": "minecraft:dried_kelp_block",
-      "readable": "Dried Kelp Block",
-      "texture": "1.16/dried_kelp_block.png"
-    },
-    {
-      "id": "minecraft:tube_coral_block",
-      "readable": "Tube Coral Block",
-      "texture": "1.16/tube_coral_block.png"
-    },
-    {
-      "id": "minecraft:brain_coral_block",
-      "readable": "Brain Coral Block",
-      "texture": "1.16/brain_coral_block.png"
-    },
-    {
-      "id": "minecraft:bubble_coral_block",
-      "readable": "Bubble Coral Block",
-      "texture": "1.16/bubble_coral_block.png"
-    },
-    {
-      "id": "minecraft:fire_coral_block",
-      "readable": "Fire Coral Block",
-      "texture": "1.16/fire_coral_block.png"
-    },
-    {
-      "id": "minecraft:horn_coral_block",
-      "readable": "Horn Coral Block",
-      "texture": "1.16/horn_coral_block.png"
-    },
-    {
-      "id": "minecraft:dead_tube_coral_block",
-      "readable": "Dead Tube Coral Block",
-      "texture": "1.16/dead_tube_coral_block.png"
-    },
-    {
-      "id": "minecraft:dead_brain_coral_block",
-      "readable": "Dead Brain Coral Block",
-      "texture": "1.16/dead_brain_coral_block.png"
-    },
-    {
-      "id": "minecraft:dead_bubble_coral_block",
-      "readable": "Dead Bubble Coral Block",
-      "texture": "1.16/dead_bubble_coral_block.png"
-    },
-    {
-      "id": "minecraft:dead_fire_coral_block",
-      "readable": "Dead Fire Coral Block",
-      "texture": "1.16/dead_fire_coral_block.png"
-    },
-    {
-      "id": "minecraft:dead_horn_coral_block",
-      "readable": "Dead Horn Coral Block",
-      "texture": "1.16/dead_horn_coral_block.png"
-    },
-    {
-      "id": "minecraft:tube_coral",
-      "readable": "Tube Coral",
-      "texture": "1.16/tube_coral.png"
-    },
-    {
-      "id": "minecraft:brain_coral",
-      "readable": "Brain Coral",
-      "texture": "1.16/brain_coral.png"
-    },
-    {
-      "id": "minecraft:bubble_coral",
-      "readable": "Bubble Coral",
-      "texture": "1.16/bubble_coral.png"
-    },
-    {
-      "id": "minecraft:fire_coral",
-      "readable": "Fire Coral",
-      "texture": "1.16/fire_coral.png"
-    },
-    {
-      "id": "minecraft:horn_coral",
-      "readable": "Horn Coral",
-      "texture": "1.16/horn_coral.png"
-    },
-    {
-      "id": "minecraft:dead_tube_coral",
-      "readable": "Dead Tube Coral",
-      "texture": "1.16/dead_tube_coral.png"
-    },
-    {
-      "id": "minecraft:dead_brain_coral",
-      "readable": "Dead Brain Coral",
-      "texture": "1.16/dead_brain_coral.png"
-    },
-    {
-      "id": "minecraft:dead_bubble_coral",
-      "readable": "Dead Bubble Coral",
-      "texture": "1.16/dead_bubble_coral.png"
-    },
-    {
-      "id": "minecraft:dead_fire_coral",
-      "readable": "Dead Fire Coral",
-      "texture": "1.16/dead_fire_coral.png"
-    },
-    {
-      "id": "minecraft:dead_horn_coral",
-      "readable": "Dead Horn Coral",
-      "texture": "1.16/dead_horn_coral.png"
-    },
-    {
-      "id": "minecraft:tube_coral_fan",
-      "readable": "Tube Coral Fan",
-      "texture": "1.16/tube_coral_fan.png"
-    },
-    {
-      "id": "minecraft:brain_coral_fan",
-      "readable": "Brain Coral Fan",
-      "texture": "1.16/brain_coral_fan.png"
-    },
-    {
-      "id": "minecraft:bubble_coral_fan",
-      "readable": "Bubble Coral Fan",
-      "texture": "1.16/bubble_coral_fan.png"
-    },
-    {
-      "id": "minecraft:fire_coral_fan",
-      "readable": "Fire Coral Fan",
-      "texture": "1.16/fire_coral_fan.png"
-    },
-    {
-      "id": "minecraft:horn_coral_fan",
-      "readable": "Horn Coral Fan",
-      "texture": "1.16/horn_coral_fan.png"
-    },
-    {
-      "id": "minecraft:dead_tube_coral_fan",
-      "readable": "Dead Tube Coral Fan",
-      "texture": "1.16/dead_tube_coral_fan.png"
-    },
-    {
-      "id": "minecraft:dead_brain_coral_fan",
-      "readable": "Dead Brain Coral Fan",
-      "texture": "1.16/dead_brain_coral_fan.png"
-    },
-    {
-      "id": "minecraft:dead_bubble_coral_fan",
-      "readable": "Dead Bubble Coral Fan",
-      "texture": "1.16/dead_bubble_coral_fan.png"
-    },
-    {
-      "id": "minecraft:dead_fire_coral_fan",
-      "readable": "Dead Fire Coral Fan",
-      "texture": "1.16/dead_fire_coral_fan.png"
-    },
-    {
-      "id": "minecraft:dead_horn_coral_fan",
-      "readable": "Dead Horn Coral Fan",
-      "texture": "1.16/dead_horn_coral_fan.png"
-    },
-    {
-      "id": "minecraft:sponge",
-      "readable": "Sponge",
-      "texture": "1.16/sponge.png"
-    },
-    {
-      "id": "minecraft:wet_sponge",
-      "readable": "Wet Sponge",
-      "texture": "1.16/wet_sponge.png"
-    },
-    {
-      "id": "minecraft:melon",
-      "readable": "Melon",
-      "texture": "1.16/melon.png"
-    },
-    {
-      "id": "minecraft:pumpkin",
-      "readable": "Pumpkin",
-      "texture": "1.16/pumpkin.png"
-    },
-    {
-      "id": "minecraft:carved_pumpkin",
-      "readable": "Carved Pumpkin",
-      "texture": "1.16/carved_pumpkin.png"
-    },
-    {
-      "id": "minecraft:jack_o_lantern",
-      "readable": "Jack o'Lantern",
-      "texture": "1.16/jack_o_lantern.png"
-    },
-    {
-      "id": "minecraft:hay_block",
-      "readable": "Hay Bale",
-      "texture": "1.16/hay_block.png"
-    },
-    {
-      "id": "minecraft:bee_nest",
-      "readable": "Bee Nest",
-      "texture": "1.16/bee_nest.png"
-    },
-    {
-      "id": "minecraft:honeycomb_block",
-      "readable": "Honeycomb Block",
-      "texture": "1.16/honeycomb_block.png"
-    },
-    {
-      "id": "minecraft:slime_block",
-      "readable": "Slime Block",
-      "texture": "1.16/slime_block.png"
-    },
-    {
-      "id": "minecraft:honey_block",
-      "readable": "Honey Block",
-      "texture": "1.16/honey_block.png"
-    },
-    {
-      "id": "minecraft:cobweb",
-      "readable": "Cobweb",
-      "texture": "1.16/cobweb.png"
-    },
-    {
-      "id": "minecraft:bedrock",
-      "readable": "Bedrock",
-      "texture": "1.16/bedrock.png"
-    },
-    {
-      "id": "minecraft:torch",
-      "readable": "Torch",
-      "texture": "1.16/torch.png"
-    },
-    {
       "id": "minecraft:soul_torch",
       "readable": "Soul Torch",
       "texture": "1.16/soul_torch.png"
-    },
-    {
-      "id": "minecraft:redstone_torch",
-      "readable": "Redstone Torch",
-      "texture": "1.16/redstone_torch.png"
-    },
-    {
-      "id": "minecraft:lantern",
-      "readable": "Lantern",
-      "texture": "1.16/lantern.png"
     },
     {
       "id": "minecraft:soul_lantern",
@@ -2882,219 +333,14 @@
       "texture": "1.16/soul_lantern.png"
     },
     {
-      "id": "minecraft:end_rod",
-      "readable": "End Rod",
-      "texture": "1.16/end_rod.png"
-    },
-    {
-      "id": "minecraft:redstone_lamp",
-      "readable": "Redstone Lamp",
-      "texture": "1.16/redstone_lamp.png"
-    },
-    {
-      "id": "minecraft:crafting_table",
-      "readable": "Crafting Table",
-      "texture": "1.16/crafting_table.png"
-    },
-    {
-      "id": "minecraft:stonecutter",
-      "readable": "Stonecutter",
-      "texture": "1.16/stonecutter.png"
-    },
-    {
-      "id": "minecraft:cartography_table",
-      "readable": "Cartography Table",
-      "texture": "1.16/cartography_table.png"
-    },
-    {
-      "id": "minecraft:fletching_table",
-      "readable": "Fletching Table",
-      "texture": "1.16/fletching_table.png"
-    },
-    {
-      "id": "minecraft:smithing_table",
-      "readable": "Smithing Table",
-      "texture": "1.16/smithing_table.png"
-    },
-    {
-      "id": "minecraft:grindstone",
-      "readable": "Grindstone",
-      "texture": "1.16/grindstone.png"
-    },
-    {
-      "id": "minecraft:loom",
-      "readable": "Loom",
-      "texture": "1.16/loom.png"
-    },
-    {
-      "id": "minecraft:furnace",
-      "readable": "Furnace",
-      "texture": "1.16/furnace.png"
-    },
-    {
-      "id": "minecraft:smoker",
-      "readable": "Smoker",
-      "texture": "1.16/smoker.png"
-    },
-    {
-      "id": "minecraft:blast_furnace",
-      "readable": "Blast Furnace",
-      "texture": "1.16/blast_furnace.png"
-    },
-    {
-      "id": "minecraft:campfire",
-      "readable": "Campfire",
-      "texture": "1.16/campfire.png"
-    },
-    {
       "id": "minecraft:soul_campfire",
       "readable": "Soul Campfire",
       "texture": "1.16/soul_campfire.png"
     },
     {
-      "id": "minecraft:anvil",
-      "readable": "Anvil",
-      "texture": "1.16/anvil.png"
-    },
-    {
-      "id": "minecraft:chipped_anvil",
-      "readable": "Chipped Anvil",
-      "texture": "1.16/chipped_anvil.png"
-    },
-    {
-      "id": "minecraft:damaged_anvil",
-      "readable": "Damaged Anvil",
-      "texture": "1.16/damaged_anvil.png"
-    },
-    {
-      "id": "minecraft:composter",
-      "readable": "Composter",
-      "texture": "1.16/composter.png"
-    },
-    {
-      "id": "minecraft:note_block",
-      "readable": "Note Block",
-      "texture": "1.16/note_block.png"
-    },
-    {
-      "id": "minecraft:jukebox",
-      "readable": "Jukebox",
-      "texture": "1.16/jukebox.png"
-    },
-    {
-      "id": "minecraft:enchanting_table",
-      "readable": "Enchanting Table",
-      "texture": "1.16/enchanting_table.png"
-    },
-    {
-      "id": "minecraft:end_crystal",
-      "readable": "End Crystal",
-      "texture": "1.16/end_crystal.png"
-    },
-    {
-      "id": "minecraft:brewing_stand",
-      "readable": "Brewing Stand",
-      "texture": "1.16/brewing_stand.png"
-    },
-    {
-      "id": "minecraft:cauldron",
-      "readable": "Cauldron",
-      "texture": "1.16/cauldron.png"
-    },
-    {
-      "id": "minecraft:bell",
-      "readable": "Bell",
-      "texture": "1.16/bell.png"
-    },
-    {
-      "id": "minecraft:beacon",
-      "readable": "Beacon",
-      "texture": "1.16/beacon.png"
-    },
-    {
-      "id": "minecraft:conduit",
-      "readable": "Conduit",
-      "texture": "1.16/conduit.png"
-    },
-    {
       "id": "minecraft:lodestone",
       "readable": "Lodestone",
       "texture": "1.16/lodestone.png"
-    },
-    {
-      "id": "minecraft:ladder",
-      "readable": "Ladder",
-      "texture": "1.16/ladder.png"
-    },
-    {
-      "id": "minecraft:scaffolding",
-      "readable": "Scaffolding",
-      "texture": "1.16/scaffolding.png"
-    },
-    {
-      "id": "minecraft:beehive",
-      "readable": "Beehive",
-      "texture": "1.16/beehive.png"
-    },
-    {
-      "id": "minecraft:flower_pot",
-      "readable": "Flower Pot",
-      "texture": "1.16/flower_pot.png"
-    },
-    {
-      "id": "minecraft:armor_stand",
-      "readable": "Armor Stand",
-      "texture": "1.16/armor_stand.png"
-    },
-    {
-      "id": "minecraft:item_frame",
-      "readable": "Item Frame",
-      "texture": "1.16/item_frame.png"
-    },
-    {
-      "id": "minecraft:painting",
-      "readable": "Painting",
-      "texture": "1.16/painting.png"
-    },
-    {
-      "id": "minecraft:bookshelf",
-      "readable": "Bookshelf",
-      "texture": "1.16/bookshelf.png"
-    },
-    {
-      "id": "minecraft:lectern",
-      "readable": "Lectern",
-      "texture": "1.16/lectern.png"
-    },
-    {
-      "id": "minecraft:oak_sign",
-      "readable": "Oak Sign",
-      "texture": "1.16/oak_sign.png"
-    },
-    {
-      "id": "minecraft:spruce_sign",
-      "readable": "Spruce Sign",
-      "texture": "1.16/spruce_sign.png"
-    },
-    {
-      "id": "minecraft:birch_sign",
-      "readable": "Birch Sign",
-      "texture": "1.16/birch_sign.png"
-    },
-    {
-      "id": "minecraft:jungle_sign",
-      "readable": "Jungle Sign",
-      "texture": "1.16/jungle_sign.png"
-    },
-    {
-      "id": "minecraft:acacia_sign",
-      "readable": "Acacia Sign",
-      "texture": "1.16/acacia_sign.png"
-    },
-    {
-      "id": "minecraft:dark_oak_sign",
-      "readable": "Dark Oak Sign",
-      "texture": "1.16/dark_oak_sign.png"
     },
     {
       "id": "minecraft:crimson_sign",
@@ -3107,324 +353,14 @@
       "texture": "1.16/warped_sign.png"
     },
     {
-      "id": "minecraft:chest",
-      "readable": "Chest",
-      "texture": "1.16/chest.png"
-    },
-    {
-      "id": "minecraft:barrel",
-      "readable": "Barrel",
-      "texture": "1.16/barrel.png"
-    },
-    {
-      "id": "minecraft:ender_chest",
-      "readable": "Ender Chest",
-      "texture": "1.16/ender_chest.png"
-    },
-    {
       "id": "minecraft:respawn_anchor",
       "readable": "Respawn Anchor",
       "texture": "1.16/respawn_anchor.png"
     },
     {
-      "id": "minecraft:skeleton_skull",
-      "readable": "Skeleton Skull",
-      "texture": "1.16/skeleton_skull.png"
-    },
-    {
-      "id": "minecraft:wither_skeleton_skull",
-      "readable": "Wither Skeleton Skull",
-      "texture": "1.16/wither_skeleton_skull.png"
-    },
-    {
-      "id": "minecraft:player_head",
-      "readable": "Player Head",
-      "texture": "1.16/player_head.png"
-    },
-    {
-      "id": "minecraft:zombie_head",
-      "readable": "Zombie Head",
-      "texture": "1.16/zombie_head.png"
-    },
-    {
-      "id": "minecraft:creeper_head",
-      "readable": "Creeper Head",
-      "texture": "1.16/creeper_head.png"
-    },
-    {
-      "id": "minecraft:dragon_head",
-      "readable": "Dragon Head",
-      "texture": "1.16/dragon_head.png"
-    },
-    {
-      "id": "minecraft:dragon_egg",
-      "readable": "Dragon Egg",
-      "texture": "1.16/dragon_egg.png"
-    },
-    {
-      "id": "minecraft:end_portal_frame",
-      "readable": "End Portal Frame",
-      "texture": "1.16/end_portal_frame.png"
-    },
-    {
-      "id": "minecraft:ender_eye",
-      "readable": "Eye of Ender",
-      "texture": "1.16/ender_eye.png"
-    },
-    {
-      "id": "minecraft:infested_stone",
-      "readable": "Infested Stone",
-      "texture": "1.16/infested_stone.png"
-    },
-    {
-      "id": "minecraft:infested_cobblestone",
-      "readable": "Infested Cobblestone",
-      "texture": "1.16/infested_cobblestone.png"
-    },
-    {
-      "id": "minecraft:infested_stone_bricks",
-      "readable": "Infested Stone Bricks",
-      "texture": "1.16/infested_stone_bricks.png"
-    },
-    {
-      "id": "minecraft:infested_mossy_stone_bricks",
-      "readable": "Infested Mossy Stone Bricks",
-      "texture": "1.16/infested_mossy_stone_bricks.png"
-    },
-    {
-      "id": "minecraft:infested_cracked_stone_bricks",
-      "readable": "Infested Cracked Stone Bricks",
-      "texture": "1.16/infested_cracked_stone_bricks.png"
-    },
-    {
-      "id": "minecraft:infested_chiseled_stone_bricks",
-      "readable": "Infested Chiseled Stone Bricks",
-      "texture": "1.16/infested_chiseled_stone_bricks.png"
-    },
-    {
-      "id": "minecraft:redstone",
-      "readable": "Redstone Dust",
-      "texture": "1.16/redstone.png"
-    },
-    {
-      "id": "minecraft:repeater",
-      "readable": "Redstone Repeater",
-      "texture": "1.16/repeater.png"
-    },
-    {
-      "id": "minecraft:comparator",
-      "readable": "Redstone Comparator",
-      "texture": "1.16/comparator.png"
-    },
-    {
       "id": "minecraft:target",
       "readable": "Target",
       "texture": "1.16/target.png"
-    },
-    {
-      "id": "minecraft:lever",
-      "readable": "Lever",
-      "texture": "1.16/lever.png"
-    },
-    {
-      "id": "minecraft:tripwire_hook",
-      "readable": "Tripwire Hook",
-      "texture": "1.16/tripwire_hook.png"
-    },
-    {
-      "id": "minecraft:string",
-      "readable": "String",
-      "texture": "1.16/string.png"
-    },
-    {
-      "id": "minecraft:daylight_detector",
-      "readable": "Daylight Detector",
-      "texture": "1.16/daylight_detector.png"
-    },
-    {
-      "id": "minecraft:piston",
-      "readable": "Piston",
-      "texture": "1.16/piston.png"
-    },
-    {
-      "id": "minecraft:sticky_piston",
-      "readable": "Sticky Piston",
-      "texture": "1.16/sticky_piston.png"
-    },
-    {
-      "id": "minecraft:dispenser",
-      "readable": "Dispenser",
-      "texture": "1.16/dispenser.png"
-    },
-    {
-      "id": "minecraft:dropper",
-      "readable": "Dropper",
-      "texture": "1.16/dropper.png"
-    },
-    {
-      "id": "minecraft:hopper",
-      "readable": "Hopper",
-      "texture": "1.16/hopper.png"
-    },
-    {
-      "id": "minecraft:trapped_chest",
-      "readable": "Trapped Chest",
-      "texture": "1.16/trapped_chest.png"
-    },
-    {
-      "id": "minecraft:observer",
-      "readable": "Observer",
-      "texture": "1.16/observer.png"
-    },
-    {
-      "id": "minecraft:rail",
-      "readable": "Rail",
-      "texture": "1.16/rail.png"
-    },
-    {
-      "id": "minecraft:powered_rail",
-      "readable": "Powered Rail",
-      "texture": "1.16/powered_rail.png"
-    },
-    {
-      "id": "minecraft:detector_rail",
-      "readable": "Detector Rail",
-      "texture": "1.16/detector_rail.png"
-    },
-    {
-      "id": "minecraft:activator_rail",
-      "readable": "Activator Rail",
-      "texture": "1.16/activator_rail.png"
-    },
-    {
-      "id": "minecraft:minecart",
-      "readable": "Minecart",
-      "texture": "1.16/minecart.png"
-    },
-    {
-      "id": "minecraft:hopper_minecart",
-      "readable": "Minecart with Hopper",
-      "texture": "1.16/hopper_minecart.png"
-    },
-    {
-      "id": "minecraft:chest_minecart",
-      "readable": "Minecart with Chest",
-      "texture": "1.16/chest_minecart.png"
-    },
-    {
-      "id": "minecraft:furnace_minecart",
-      "readable": "Minecart with Furnace",
-      "texture": "1.16/furnace_minecart.png"
-    },
-    {
-      "id": "minecraft:tnt_minecart",
-      "readable": "Minecart with TNT",
-      "texture": "1.16/tnt_minecart.png"
-    },
-    {
-      "id": "minecraft:tnt",
-      "readable": "TNT",
-      "texture": "1.16/tnt.png"
-    },
-    {
-      "id": "minecraft:wooden_shovel",
-      "readable": "Wooden Shovel",
-      "texture": "1.16/wooden_shovel.png"
-    },
-    {
-      "id": "minecraft:wooden_pickaxe",
-      "readable": "Wooden Pickaxe",
-      "texture": "1.16/wooden_pickaxe.png"
-    },
-    {
-      "id": "minecraft:wooden_axe",
-      "readable": "Wooden Axe",
-      "texture": "1.16/wooden_axe.png"
-    },
-    {
-      "id": "minecraft:wooden_hoe",
-      "readable": "Wooden Hoe",
-      "texture": "1.16/wooden_hoe.png"
-    },
-    {
-      "id": "minecraft:stone_shovel",
-      "readable": "Stone Shovel",
-      "texture": "1.16/stone_shovel.png"
-    },
-    {
-      "id": "minecraft:stone_pickaxe",
-      "readable": "Stone Pickaxe",
-      "texture": "1.16/stone_pickaxe.png"
-    },
-    {
-      "id": "minecraft:stone_axe",
-      "readable": "Stone Axe",
-      "texture": "1.16/stone_axe.png"
-    },
-    {
-      "id": "minecraft:stone_hoe",
-      "readable": "Stone Hoe",
-      "texture": "1.16/stone_hoe.png"
-    },
-    {
-      "id": "minecraft:iron_shovel",
-      "readable": "Iron Shovel",
-      "texture": "1.16/iron_shovel.png"
-    },
-    {
-      "id": "minecraft:iron_pickaxe",
-      "readable": "Iron Pickaxe",
-      "texture": "1.16/iron_pickaxe.png"
-    },
-    {
-      "id": "minecraft:iron_axe",
-      "readable": "Iron Axe",
-      "texture": "1.16/iron_axe.png"
-    },
-    {
-      "id": "minecraft:iron_hoe",
-      "readable": "Iron Hoe",
-      "texture": "1.16/iron_hoe.png"
-    },
-    {
-      "id": "minecraft:golden_shovel",
-      "readable": "Golden Shovel",
-      "texture": "1.16/golden_shovel.png"
-    },
-    {
-      "id": "minecraft:golden_pickaxe",
-      "readable": "Golden Pickaxe",
-      "texture": "1.16/golden_pickaxe.png"
-    },
-    {
-      "id": "minecraft:golden_axe",
-      "readable": "Golden Axe",
-      "texture": "1.16/golden_axe.png"
-    },
-    {
-      "id": "minecraft:golden_hoe",
-      "readable": "Golden Hoe",
-      "texture": "1.16/golden_hoe.png"
-    },
-    {
-      "id": "minecraft:diamond_shovel",
-      "readable": "Diamond Shovel",
-      "texture": "1.16/diamond_shovel.png"
-    },
-    {
-      "id": "minecraft:diamond_pickaxe",
-      "readable": "Diamond Pickaxe",
-      "texture": "1.16/diamond_pickaxe.png"
-    },
-    {
-      "id": "minecraft:diamond_axe",
-      "readable": "Diamond Axe",
-      "texture": "1.16/diamond_axe.png"
-    },
-    {
-      "id": "minecraft:diamond_hoe",
-      "readable": "Diamond Hoe",
-      "texture": "1.16/diamond_hoe.png"
     },
     {
       "id": "minecraft:netherite_shovel",
@@ -3447,219 +383,9 @@
       "texture": "1.16/netherite_hoe.png"
     },
     {
-      "id": "minecraft:bucket",
-      "readable": "Bucket",
-      "texture": "1.16/bucket.png"
-    },
-    {
-      "id": "minecraft:water_bucket",
-      "readable": "Water Bucket",
-      "texture": "1.16/water_bucket.png"
-    },
-    {
-      "id": "minecraft:cod_bucket",
-      "readable": "Bucket of Cod",
-      "texture": "1.16/cod_bucket.png"
-    },
-    {
-      "id": "minecraft:salmon_bucket",
-      "readable": "Bucket of Salmon",
-      "texture": "1.16/salmon_bucket.png"
-    },
-    {
-      "id": "minecraft:tropical_fish_bucket",
-      "readable": "Bucket of Tropical Fish",
-      "texture": "1.16/tropical_fish_bucket.png"
-    },
-    {
-      "id": "minecraft:pufferfish_bucket",
-      "readable": "Bucket of Pufferfish",
-      "texture": "1.16/pufferfish_bucket.png"
-    },
-    {
-      "id": "minecraft:lava_bucket",
-      "readable": "Lava Bucket",
-      "texture": "1.16/lava_bucket.png"
-    },
-    {
-      "id": "minecraft:milk_bucket",
-      "readable": "Milk Bucket",
-      "texture": "1.16/milk_bucket.png"
-    },
-    {
-      "id": "minecraft:fishing_rod",
-      "readable": "Fishing Rod",
-      "texture": "1.16/fishing_rod.png"
-    },
-    {
-      "id": "minecraft:flint_and_steel",
-      "readable": "Flint and Steel",
-      "texture": "1.16/flint_and_steel.png"
-    },
-    {
-      "id": "minecraft:fire_charge",
-      "readable": "Fire Charge",
-      "texture": "1.16/fire_charge.png"
-    },
-    {
-      "id": "minecraft:bone_meal",
-      "readable": "Bone Meal",
-      "texture": "1.16/bone_meal.png"
-    },
-    {
-      "id": "minecraft:shears",
-      "readable": "Shears",
-      "texture": "1.16/shears.png"
-    },
-    {
-      "id": "minecraft:name_tag",
-      "readable": "Name Tag",
-      "texture": "1.16/name_tag.png"
-    },
-    {
-      "id": "minecraft:lead",
-      "readable": "Lead",
-      "texture": "1.16/lead.png"
-    },
-    {
-      "id": "minecraft:compass",
-      "readable": "Compass",
-      "texture": "1.16/compass.png"
-    },
-    {
-      "id": "minecraft:clock",
-      "readable": "Clock",
-      "texture": "1.16/clock.png"
-    },
-    {
-      "id": "minecraft:map",
-      "readable": "Empty Map",
-      "texture": "1.16/map.png"
-    },
-    {
-      "id": "minecraft:writable_book",
-      "readable": "Book and Quill",
-      "texture": "1.16/writable_book.png"
-    },
-    {
-      "id": "minecraft:ender_pearl",
-      "readable": "Ender Pearl",
-      "texture": "1.16/ender_pearl.png"
-    },
-    {
-      "id": "minecraft:elytra",
-      "readable": "Elytra",
-      "texture": "1.16/elytra.png"
-    },
-    {
-      "id": "minecraft:firework_rocket",
-      "readable": "Firework Rocket",
-      "texture": "1.16/firework_rocket.png"
-    },
-    {
-      "id": "minecraft:saddle",
-      "readable": "Saddle",
-      "texture": "1.16/saddle.png"
-    },
-    {
-      "id": "minecraft:carrot_on_a_stick",
-      "readable": "Carrot on a Stick",
-      "texture": "1.16/carrot_on_a_stick.png"
-    },
-    {
       "id": "minecraft:warped_fungus_on_a_stick",
       "readable": "Warped Fungus on a Stick",
       "texture": "1.16/warped_fungus_on_a_stick.png"
-    },
-    {
-      "id": "minecraft:oak_boat",
-      "readable": "Oak Boat",
-      "texture": "1.16/oak_boat.png"
-    },
-    {
-      "id": "minecraft:spruce_boat",
-      "readable": "Spruce Boat",
-      "texture": "1.16/spruce_boat.png"
-    },
-    {
-      "id": "minecraft:birch_boat",
-      "readable": "Birch Boat",
-      "texture": "1.16/birch_boat.png"
-    },
-    {
-      "id": "minecraft:jungle_boat",
-      "readable": "Jungle Boat",
-      "texture": "1.16/jungle_boat.png"
-    },
-    {
-      "id": "minecraft:acacia_boat",
-      "readable": "Acacia Boat",
-      "texture": "1.16/acacia_boat.png"
-    },
-    {
-      "id": "minecraft:dark_oak_boat",
-      "readable": "Dark Oak Boat",
-      "texture": "1.16/dark_oak_boat.png"
-    },
-    {
-      "id": "minecraft:music_disc_13",
-      "readable": "13 Disc",
-      "texture": "1.16/music_disc_13.png"
-    },
-    {
-      "id": "minecraft:music_disc_cat",
-      "readable": "Cat Disc",
-      "texture": "1.16/music_disc_cat.png"
-    },
-    {
-      "id": "minecraft:music_disc_blocks",
-      "readable": "Blocks Disc",
-      "texture": "1.16/music_disc_blocks.png"
-    },
-    {
-      "id": "minecraft:music_disc_chirp",
-      "readable": "Chirp Disc",
-      "texture": "1.16/music_disc_chirp.png"
-    },
-    {
-      "id": "minecraft:music_disc_far",
-      "readable": "Far Disc",
-      "texture": "1.16/music_disc_far.png"
-    },
-    {
-      "id": "minecraft:music_disc_mall",
-      "readable": "Mall Disc",
-      "texture": "1.16/music_disc_mall.png"
-    },
-    {
-      "id": "minecraft:music_disc_mellohi",
-      "readable": "Mellohi Disc",
-      "texture": "1.16/music_disc_mellohi.png"
-    },
-    {
-      "id": "minecraft:music_disc_stal",
-      "readable": "Stal Disc",
-      "texture": "1.16/music_disc_stal.png"
-    },
-    {
-      "id": "minecraft:music_disc_strad",
-      "readable": "Strad Disc",
-      "texture": "1.16/music_disc_strad.png"
-    },
-    {
-      "id": "minecraft:music_disc_ward",
-      "readable": "Ward Disc",
-      "texture": "1.16/music_disc_ward.png"
-    },
-    {
-      "id": "minecraft:music_disc_11",
-      "readable": "11 Disc",
-      "texture": "1.16/music_disc_11.png"
-    },
-    {
-      "id": "minecraft:music_disc_wait",
-      "readable": "Wait Disc",
-      "texture": "1.16/music_disc_wait.png"
     },
     {
       "id": "minecraft:music_disc_pigstep",
@@ -3667,144 +393,9 @@
       "texture": "1.16/music_disc_pigstep.png"
     },
     {
-      "id": "minecraft:wooden_sword",
-      "readable": "Wooden Sword",
-      "texture": "1.16/wooden_sword.png"
-    },
-    {
-      "id": "minecraft:stone_sword",
-      "readable": "Stone Sword",
-      "texture": "1.16/stone_sword.png"
-    },
-    {
-      "id": "minecraft:iron_sword",
-      "readable": "Iron Sword",
-      "texture": "1.16/iron_sword.png"
-    },
-    {
-      "id": "minecraft:golden_sword",
-      "readable": "Golden Sword",
-      "texture": "1.16/golden_sword.png"
-    },
-    {
-      "id": "minecraft:diamond_sword",
-      "readable": "Diamond Sword",
-      "texture": "1.16/diamond_sword.png"
-    },
-    {
       "id": "minecraft:netherite_sword",
       "readable": "Netherite Sword",
       "texture": "1.16/netherite_sword.png"
-    },
-    {
-      "id": "minecraft:trident",
-      "readable": "Trident",
-      "texture": "1.16/trident.png"
-    },
-    {
-      "id": "minecraft:shield",
-      "readable": "Shield",
-      "texture": "1.16/shield.png"
-    },
-    {
-      "id": "minecraft:leather_helmet",
-      "readable": "Leather Cap",
-      "texture": "1.16/leather_helmet.png"
-    },
-    {
-      "id": "minecraft:leather_chestplate",
-      "readable": "Leather Tunic",
-      "texture": "1.16/leather_chestplate.png"
-    },
-    {
-      "id": "minecraft:leather_leggings",
-      "readable": "Leather Pants",
-      "texture": "1.16/leather_leggings.png"
-    },
-    {
-      "id": "minecraft:leather_boots",
-      "readable": "Leather Boots",
-      "texture": "1.16/leather_boots.png"
-    },
-    {
-      "id": "minecraft:chainmail_helmet",
-      "readable": "Chainmail Helmet",
-      "texture": "1.16/chainmail_helmet.png"
-    },
-    {
-      "id": "minecraft:chainmail_chestplate",
-      "readable": "Chainmail Chestplate",
-      "texture": "1.16/chainmail_chestplate.png"
-    },
-    {
-      "id": "minecraft:chainmail_leggings",
-      "readable": "Chainmail Leggings",
-      "texture": "1.16/chainmail_leggings.png"
-    },
-    {
-      "id": "minecraft:chainmail_boots",
-      "readable": "Chainmail Boots",
-      "texture": "1.16/chainmail_boots.png"
-    },
-    {
-      "id": "minecraft:iron_helmet",
-      "readable": "Iron Helmet",
-      "texture": "1.16/iron_helmet.png"
-    },
-    {
-      "id": "minecraft:iron_chestplate",
-      "readable": "Iron Chestplate",
-      "texture": "1.16/iron_chestplate.png"
-    },
-    {
-      "id": "minecraft:iron_leggings",
-      "readable": "Iron Leggings",
-      "texture": "1.16/iron_leggings.png"
-    },
-    {
-      "id": "minecraft:iron_boots",
-      "readable": "Iron Boots",
-      "texture": "1.16/iron_boots.png"
-    },
-    {
-      "id": "minecraft:golden_helmet",
-      "readable": "Golden Helmet",
-      "texture": "1.16/golden_helmet.png"
-    },
-    {
-      "id": "minecraft:golden_chestplate",
-      "readable": "Golden Chestplate",
-      "texture": "1.16/golden_chestplate.png"
-    },
-    {
-      "id": "minecraft:golden_leggings",
-      "readable": "Golden Leggings",
-      "texture": "1.16/golden_leggings.png"
-    },
-    {
-      "id": "minecraft:golden_boots",
-      "readable": "Golden Boots",
-      "texture": "1.16/golden_boots.png"
-    },
-    {
-      "id": "minecraft:diamond_helmet",
-      "readable": "Diamond Helmet",
-      "texture": "1.16/diamond_helmet.png"
-    },
-    {
-      "id": "minecraft:diamond_chestplate",
-      "readable": "Diamond Chestplate",
-      "texture": "1.16/diamond_chestplate.png"
-    },
-    {
-      "id": "minecraft:diamond_leggings",
-      "readable": "Diamond Leggings",
-      "texture": "1.16/diamond_leggings.png"
-    },
-    {
-      "id": "minecraft:diamond_boots",
-      "readable": "Diamond Boots",
-      "texture": "1.16/diamond_boots.png"
     },
     {
       "id": "minecraft:netherite_helmet",
@@ -3827,331 +418,6 @@
       "texture": "1.16/netherite_boots.png"
     },
     {
-      "id": "minecraft:turtle_helmet",
-      "readable": "Turtle Shell",
-      "texture": "1.16/turtle_helmet.png"
-    },
-    {
-      "id": "minecraft:leather_horse_armor",
-      "readable": "Leather Horse Armor",
-      "texture": "1.16/leather_horse_armor.png"
-    },
-    {
-      "id": "minecraft:iron_horse_armor",
-      "readable": "Iron Horse Armor",
-      "texture": "1.16/iron_horse_armor.png"
-    },
-    {
-      "id": "minecraft:golden_horse_armor",
-      "readable": "Golden Horse Armor",
-      "texture": "1.16/golden_horse_armor.png"
-    },
-    {
-      "id": "minecraft:diamond_horse_armor",
-      "readable": "Diamond Horse Armor",
-      "texture": "1.16/diamond_horse_armor.png"
-    },
-    {
-      "id": "minecraft:totem_of_undying",
-      "readable": "Totem of Undying",
-      "texture": "1.16/totem_of_undying.png"
-    },
-    {
-      "id": "minecraft:snowball",
-      "readable": "Snowball",
-      "texture": "1.16/snowball.png"
-    },
-    {
-      "id": "minecraft:egg",
-      "readable": "Egg",
-      "texture": "1.16/egg.png"
-    },
-    {
-      "id": "minecraft:bow",
-      "readable": "Bow",
-      "texture": "1.16/bow.png"
-    },
-    {
-      "id": "minecraft:crossbow",
-      "readable": "Crossbow",
-      "texture": "1.16/crossbow.png"
-    },
-    {
-      "id": "minecraft:arrow",
-      "readable": "Arrow",
-      "texture": "1.16/arrow.png"
-    },
-    {
-      "id": "minecraft:spectral_arrow",
-      "readable": "Spectral Arrow",
-      "texture": "1.16/spectral_arrow.png"
-    },
-    {
-      "id": "minecraft:tipped_arrow",
-      "readable": "Tipped Arrow",
-      "texture": "1.16/tipped_arrow.png"
-    },
-    {
-      "id": "minecraft:apple",
-      "readable": "Apple",
-      "texture": "1.16/apple.png"
-    },
-    {
-      "id": "minecraft:golden_apple",
-      "readable": "Golden Apple",
-      "texture": "1.16/golden_apple.png"
-    },
-    {
-      "id": "minecraft:enchanted_golden_apple",
-      "readable": "Enchanted Golden Apple",
-      "texture": "1.16/enchanted_golden_apple.png"
-    },
-    {
-      "id": "minecraft:melon_slice",
-      "readable": "Melon Slice",
-      "texture": "1.16/melon_slice.png"
-    },
-    {
-      "id": "minecraft:chorus_fruit",
-      "readable": "Chorus Fruit",
-      "texture": "1.16/chorus_fruit.png"
-    },
-    {
-      "id": "minecraft:carrot",
-      "readable": "Carrot",
-      "texture": "1.16/carrot.png"
-    },
-    {
-      "id": "minecraft:golden_carrot",
-      "readable": "Golden Carrot",
-      "texture": "1.16/golden_carrot.png"
-    },
-    {
-      "id": "minecraft:potato",
-      "readable": "Potato",
-      "texture": "1.16/potato.png"
-    },
-    {
-      "id": "minecraft:baked_potato",
-      "readable": "Baked Potato",
-      "texture": "1.16/baked_potato.png"
-    },
-    {
-      "id": "minecraft:poisonous_potato",
-      "readable": "Poisonous Potato",
-      "texture": "1.16/poisonous_potato.png"
-    },
-    {
-      "id": "minecraft:beetroot",
-      "readable": "Beetroot",
-      "texture": "1.16/beetroot.png"
-    },
-    {
-      "id": "minecraft:dried_kelp",
-      "readable": "Dried Kelp",
-      "texture": "1.16/dried_kelp.png"
-    },
-    {
-      "id": "minecraft:beef",
-      "readable": "Raw Beef",
-      "texture": "1.16/beef.png"
-    },
-    {
-      "id": "minecraft:cooked_beef",
-      "readable": "Steak",
-      "texture": "1.16/cooked_beef.png"
-    },
-    {
-      "id": "minecraft:porkchop",
-      "readable": "Raw Porkchop",
-      "texture": "1.16/porkchop.png"
-    },
-    {
-      "id": "minecraft:cooked_porkchop",
-      "readable": "Cooked Porkchop",
-      "texture": "1.16/cooked_porkchop.png"
-    },
-    {
-      "id": "minecraft:mutton",
-      "readable": "Raw Mutton",
-      "texture": "1.16/mutton.png"
-    },
-    {
-      "id": "minecraft:cooked_mutton",
-      "readable": "Cooked Mutton",
-      "texture": "1.16/cooked_mutton.png"
-    },
-    {
-      "id": "minecraft:chicken",
-      "readable": "Raw Chicken",
-      "texture": "1.16/chicken.png"
-    },
-    {
-      "id": "minecraft:cooked_chicken",
-      "readable": "Cooked Chicken",
-      "texture": "1.16/cooked_chicken.png"
-    },
-    {
-      "id": "minecraft:rabbit",
-      "readable": "Raw Rabbit",
-      "texture": "1.16/rabbit.png"
-    },
-    {
-      "id": "minecraft:cooked_rabbit",
-      "readable": "Cooked Rabbit",
-      "texture": "1.16/cooked_rabbit.png"
-    },
-    {
-      "id": "minecraft:cod",
-      "readable": "Raw Cod",
-      "texture": "1.16/cod.png"
-    },
-    {
-      "id": "minecraft:cooked_cod",
-      "readable": "Cooked Cod",
-      "texture": "1.16/cooked_cod.png"
-    },
-    {
-      "id": "minecraft:salmon",
-      "readable": "Raw Salmon",
-      "texture": "1.16/salmon.png"
-    },
-    {
-      "id": "minecraft:cooked_salmon",
-      "readable": "Cooked Salmon",
-      "texture": "1.16/cooked_salmon.png"
-    },
-    {
-      "id": "minecraft:tropical_fish",
-      "readable": "Tropical Fish",
-      "texture": "1.16/tropical_fish.png"
-    },
-    {
-      "id": "minecraft:pufferfish",
-      "readable": "Pufferfish",
-      "texture": "1.16/pufferfish.png"
-    },
-    {
-      "id": "minecraft:bread",
-      "readable": "Bread",
-      "texture": "1.16/bread.png"
-    },
-    {
-      "id": "minecraft:cookie",
-      "readable": "Cookie",
-      "texture": "1.16/cookie.png"
-    },
-    {
-      "id": "minecraft:cake",
-      "readable": "Cake",
-      "texture": "1.16/cake.png"
-    },
-    {
-      "id": "minecraft:pumpkin_pie",
-      "readable": "Pumpkin Pie",
-      "texture": "1.16/pumpkin_pie.png"
-    },
-    {
-      "id": "minecraft:rotten_flesh",
-      "readable": "Rotten Flesh",
-      "texture": "1.16/rotten_flesh.png"
-    },
-    {
-      "id": "minecraft:spider_eye",
-      "readable": "Spider Eye",
-      "texture": "1.16/spider_eye.png"
-    },
-    {
-      "id": "minecraft:mushroom_stew",
-      "readable": "Mushroom Stew",
-      "texture": "1.16/mushroom_stew.png"
-    },
-    {
-      "id": "minecraft:beetroot_soup",
-      "readable": "Beetroot Soup",
-      "texture": "1.16/beetroot_soup.png"
-    },
-    {
-      "id": "minecraft:rabbit_stew",
-      "readable": "Rabbit Stew",
-      "texture": "1.16/rabbit_stew.png"
-    },
-    {
-      "id": "minecraft:suspicious_stew",
-      "readable": "Suspicious Stew",
-      "texture": "1.16/suspicious_stew.png"
-    },
-    {
-      "id": "minecraft:honey_bottle",
-      "readable": "Honey Bottle",
-      "texture": "1.16/honey_bottle.png"
-    },
-    {
-      "id": "minecraft:potion",
-      "readable": "Potion",
-      "texture": "1.16/potion.png"
-    },
-    {
-      "id": "minecraft:splash_potion",
-      "readable": "Splash Potion",
-      "texture": "1.16/splash_potion.png"
-    },
-    {
-      "id": "minecraft:lingering_potion",
-      "readable": "Lingering Potion",
-      "texture": "1.16/lingering_potion.png"
-    },
-    {
-      "id": "minecraft:coal",
-      "readable": "Coal",
-      "texture": "1.16/coal.png"
-    },
-    {
-      "id": "minecraft:charcoal",
-      "readable": "Charcoal",
-      "texture": "1.16/charcoal.png"
-    },
-    {
-      "id": "minecraft:emerald",
-      "readable": "Emerald",
-      "texture": "1.16/emerald.png"
-    },
-    {
-      "id": "minecraft:lapis_lazuli",
-      "readable": "Lapis Lazuli",
-      "texture": "1.16/lapis_lazuli.png"
-    },
-    {
-      "id": "minecraft:diamond",
-      "readable": "Diamond",
-      "texture": "1.16/diamond.png"
-    },
-    {
-      "id": "minecraft:quartz",
-      "readable": "Nether Quartz",
-      "texture": "1.16/quartz.png"
-    },
-    {
-      "id": "minecraft:iron_nugget",
-      "readable": "Iron Nugget",
-      "texture": "1.16/iron_nugget.png"
-    },
-    {
-      "id": "minecraft:gold_nugget",
-      "readable": "Gold Nugget",
-      "texture": "1.16/gold_nugget.png"
-    },
-    {
-      "id": "minecraft:iron_ingot",
-      "readable": "Iron Ingot",
-      "texture": "1.16/iron_ingot.png"
-    },
-    {
-      "id": "minecraft:gold_ingot",
-      "readable": "Gold Ingot",
-      "texture": "1.16/gold_ingot.png"
-    },
-    {
       "id": "minecraft:netherite_scrap",
       "readable": "Netherite Scrap",
       "texture": "1.16/netherite_scrap.png"
@@ -4162,589 +428,14 @@
       "texture": "1.16/netherite_ingot.png"
     },
     {
-      "id": "minecraft:stick",
-      "readable": "Stick",
-      "texture": "1.16/stick.png"
-    },
-    {
-      "id": "minecraft:flint",
-      "readable": "Flint",
-      "texture": "1.16/flint.png"
-    },
-    {
-      "id": "minecraft:wheat",
-      "readable": "Wheat Crops",
-      "texture": "1.16/wheat.png"
-    },
-    {
-      "id": "minecraft:bone",
-      "readable": "Bone",
-      "texture": "1.16/bone.png"
-    },
-    {
-      "id": "minecraft:feather",
-      "readable": "Feather",
-      "texture": "1.16/feather.png"
-    },
-    {
-      "id": "minecraft:leather",
-      "readable": "Leather",
-      "texture": "1.16/leather.png"
-    },
-    {
-      "id": "minecraft:rabbit_hide",
-      "readable": "Rabbit Hide",
-      "texture": "1.16/rabbit_hide.png"
-    },
-    {
-      "id": "minecraft:honeycomb",
-      "readable": "Honeycomb",
-      "texture": "1.16/honeycomb.png"
-    },
-    {
-      "id": "minecraft:ink_sac",
-      "readable": "Ink Sac",
-      "texture": "1.16/ink_sac.png"
-    },
-    {
-      "id": "minecraft:slime_ball",
-      "readable": "Slimeball",
-      "texture": "1.16/slime_ball.png"
-    },
-    {
-      "id": "minecraft:clay_ball",
-      "readable": "Clay Ball",
-      "texture": "1.16/clay_ball.png"
-    },
-    {
-      "id": "minecraft:prismarine_shard",
-      "readable": "Prismarine Shard",
-      "texture": "1.16/prismarine_shard.png"
-    },
-    {
-      "id": "minecraft:prismarine_crystals",
-      "readable": "Prismarine Crystals",
-      "texture": "1.16/prismarine_crystals.png"
-    },
-    {
-      "id": "minecraft:nautilus_shell",
-      "readable": "Nautilus Shell",
-      "texture": "1.16/nautilus_shell.png"
-    },
-    {
-      "id": "minecraft:heart_of_the_sea",
-      "readable": "Heart of the Sea",
-      "texture": "1.16/heart_of_the_sea.png"
-    },
-    {
-      "id": "minecraft:blaze_rod",
-      "readable": "Blaze Rod",
-      "texture": "1.16/blaze_rod.png"
-    },
-    {
-      "id": "minecraft:nether_star",
-      "readable": "Nether Star",
-      "texture": "1.16/nether_star.png"
-    },
-    {
-      "id": "minecraft:shulker_shell",
-      "readable": "Shulker Shell",
-      "texture": "1.16/shulker_shell.png"
-    },
-    {
-      "id": "minecraft:popped_chorus_fruit",
-      "readable": "Popped Chorus Fruit",
-      "texture": "1.16/popped_chorus_fruit.png"
-    },
-    {
-      "id": "minecraft:white_dye",
-      "readable": "White Dye",
-      "texture": "1.16/white_dye.png"
-    },
-    {
-      "id": "minecraft:light_gray_dye",
-      "readable": "Light Gray Dye",
-      "texture": "1.16/light_gray_dye.png"
-    },
-    {
-      "id": "minecraft:gray_dye",
-      "readable": "Gray Dye",
-      "texture": "1.16/gray_dye.png"
-    },
-    {
-      "id": "minecraft:black_dye",
-      "readable": "Black Dye",
-      "texture": "1.16/black_dye.png"
-    },
-    {
-      "id": "minecraft:brown_dye",
-      "readable": "Brown Dye",
-      "texture": "1.16/brown_dye.png"
-    },
-    {
-      "id": "minecraft:red_dye",
-      "readable": "Red Dye",
-      "texture": "1.16/red_dye.png"
-    },
-    {
-      "id": "minecraft:orange_dye",
-      "readable": "Orange Dye",
-      "texture": "1.16/orange_dye.png"
-    },
-    {
-      "id": "minecraft:yellow_dye",
-      "readable": "Yellow Dye",
-      "texture": "1.16/yellow_dye.png"
-    },
-    {
-      "id": "minecraft:lime_dye",
-      "readable": "Lime Dye",
-      "texture": "1.16/lime_dye.png"
-    },
-    {
-      "id": "minecraft:green_dye",
-      "readable": "Green Dye",
-      "texture": "1.16/green_dye.png"
-    },
-    {
-      "id": "minecraft:cyan_dye",
-      "readable": "Cyan Dye",
-      "texture": "1.16/cyan_dye.png"
-    },
-    {
-      "id": "minecraft:light_blue_dye",
-      "readable": "Light Blue Dye",
-      "texture": "1.16/light_blue_dye.png"
-    },
-    {
-      "id": "minecraft:blue_dye",
-      "readable": "Blue Dye",
-      "texture": "1.16/blue_dye.png"
-    },
-    {
-      "id": "minecraft:purple_dye",
-      "readable": "Purple Dye",
-      "texture": "1.16/purple_dye.png"
-    },
-    {
-      "id": "minecraft:magenta_dye",
-      "readable": "Magenta Dye",
-      "texture": "1.16/magenta_dye.png"
-    },
-    {
-      "id": "minecraft:pink_dye",
-      "readable": "Pink Dye",
-      "texture": "1.16/pink_dye.png"
-    },
-    {
-      "id": "minecraft:bowl",
-      "readable": "Bowl",
-      "texture": "1.16/bowl.png"
-    },
-    {
-      "id": "minecraft:brick",
-      "readable": "Brick",
-      "texture": "1.16/brick.png"
-    },
-    {
-      "id": "minecraft:nether_brick",
-      "readable": "Nether Brick",
-      "texture": "1.16/nether_brick.png"
-    },
-    {
-      "id": "minecraft:paper",
-      "readable": "Paper",
-      "texture": "1.16/paper.png"
-    },
-    {
-      "id": "minecraft:book",
-      "readable": "Book",
-      "texture": "1.16/book.png"
-    },
-    {
-      "id": "minecraft:firework_star",
-      "readable": "Firework Star",
-      "texture": "1.16/firework_star.png"
-    },
-    {
-      "id": "minecraft:glass_bottle",
-      "readable": "Glass Bottle",
-      "texture": "1.16/glass_bottle.png"
-    },
-    {
-      "id": "minecraft:glowstone_dust",
-      "readable": "Glowstone Dust",
-      "texture": "1.16/glowstone_dust.png"
-    },
-    {
-      "id": "minecraft:gunpowder",
-      "readable": "Gunpowder",
-      "texture": "1.16/gunpowder.png"
-    },
-    {
-      "id": "minecraft:dragon_breath",
-      "readable": "Dragon's Breath",
-      "texture": "1.16/dragon_breath.png"
-    },
-    {
-      "id": "minecraft:fermented_spider_eye",
-      "readable": "Fermented Spider Eye",
-      "texture": "1.16/fermented_spider_eye.png"
-    },
-    {
-      "id": "minecraft:blaze_powder",
-      "readable": "Blaze Powder",
-      "texture": "1.16/blaze_powder.png"
-    },
-    {
-      "id": "minecraft:sugar",
-      "readable": "Sugar",
-      "texture": "1.16/sugar.png"
-    },
-    {
-      "id": "minecraft:rabbit_foot",
-      "readable": "Rabbit's Foot",
-      "texture": "1.16/rabbit_foot.png"
-    },
-    {
-      "id": "minecraft:glistering_melon_slice",
-      "readable": "Glistering Melon Slice",
-      "texture": "1.16/glistering_melon_slice.png"
-    },
-    {
-      "id": "minecraft:magma_cream",
-      "readable": "Magma Cream",
-      "texture": "1.16/magma_cream.png"
-    },
-    {
-      "id": "minecraft:ghast_tear",
-      "readable": "Ghast Tear",
-      "texture": "1.16/ghast_tear.png"
-    },
-    {
-      "id": "minecraft:phantom_membrane",
-      "readable": "Phantom Membrane",
-      "texture": "1.16/phantom_membrane.png"
-    },
-    {
-      "id": "minecraft:flower_banner_pattern",
-      "readable": "Flower Banner Pattern",
-      "texture": "1.16/flower_banner_pattern.png"
-    },
-    {
-      "id": "minecraft:creeper_banner_pattern",
-      "readable": "Creeper Banner Pattern",
-      "texture": "1.16/creeper_banner_pattern.png"
-    },
-    {
-      "id": "minecraft:skull_banner_pattern",
-      "readable": "Skull Banner Pattern",
-      "texture": "1.16/skull_banner_pattern.png"
-    },
-    {
-      "id": "minecraft:mojang_banner_pattern",
-      "readable": "Thing Banner Pattern",
-      "texture": "1.16/mojang_banner_pattern.png"
-    },
-    {
-      "id": "minecraft:globe_banner_pattern",
-      "readable": "Globe Banner Pattern",
-      "texture": "1.16/globe_banner_pattern.png"
-    },
-    {
       "id": "minecraft:piglin_banner_pattern",
       "readable": "Piglin Banner Pattern",
       "texture": "1.16/piglin_banner_pattern.png"
     },
     {
-      "id": "minecraft:experience_bottle",
-      "readable": "Bottle o' Enchanting",
-      "texture": "1.16/experience_bottle.png"
-    },
-    {
-      "id": "minecraft:enchanted_book",
-      "readable": "Enchanted Book",
-      "texture": "1.16/enchanted_book.png"
-    },
-    {
-      "id": "minecraft:spawner",
-      "readable": "Monster Spawner",
-      "texture": "1.16/spawner.png"
-    },
-    {
-      "id": "minecraft:chicken_spawn_egg",
-      "readable": "Chicken Spawn Egg",
-      "texture": "1.16/chicken_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:cow_spawn_egg",
-      "readable": "Cow Spawn Egg",
-      "texture": "1.16/cow_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:pig_spawn_egg",
-      "readable": "Pig Spawn Egg",
-      "texture": "1.16/pig_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:sheep_spawn_egg",
-      "readable": "Sheep Spawn Egg",
-      "texture": "1.16/sheep_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:donkey_spawn_egg",
-      "readable": "Donkey Spawn Egg",
-      "texture": "1.16/donkey_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:horse_spawn_egg",
-      "readable": "Horse Spawn Egg",
-      "texture": "1.16/horse_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:mule_spawn_egg",
-      "readable": "Mule Spawn Egg",
-      "texture": "1.16/mule_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:cat_spawn_egg",
-      "readable": "Cat Spawn Egg",
-      "texture": "1.16/cat_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:parrot_spawn_egg",
-      "readable": "Parrot Spawn Egg",
-      "texture": "1.16/parrot_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:wolf_spawn_egg",
-      "readable": "Wolf Spawn Egg",
-      "texture": "1.16/wolf_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:bat_spawn_egg",
-      "readable": "Bat Spawn Egg",
-      "texture": "1.16/bat_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:bee_spawn_egg",
-      "readable": "Bee Spawn Egg",
-      "texture": "1.16/bee_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:fox_spawn_egg",
-      "readable": "Fox Spawn Egg",
-      "texture": "1.16/fox_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:llama_spawn_egg",
-      "readable": "Llama Spawn Egg",
-      "texture": "1.16/llama_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:ocelot_spawn_egg",
-      "readable": "Ocelot Spawn Egg",
-      "texture": "1.16/ocelot_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:panda_spawn_egg",
-      "readable": "Panda Spawn Egg",
-      "texture": "1.16/panda_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:polar_bear_spawn_egg",
-      "readable": "Polar Bear Spawn Egg",
-      "texture": "1.16/polar_bear_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:rabbit_spawn_egg",
-      "readable": "Rabbit Spawn Egg",
-      "texture": "1.16/rabbit_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:cod_spawn_egg",
-      "readable": "Cod Spawn Egg",
-      "texture": "1.16/cod_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:dolphin_spawn_egg",
-      "readable": "Dolphin Spawn Egg",
-      "texture": "1.16/dolphin_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:pufferfish_spawn_egg",
-      "readable": "Pufferfish Spawn Egg",
-      "texture": "1.16/pufferfish_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:salmon_spawn_egg",
-      "readable": "Salmon Spawn Egg",
-      "texture": "1.16/salmon_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:squid_spawn_egg",
-      "readable": "Squid Spawn Egg",
-      "texture": "1.16/squid_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:tropical_fish_spawn_egg",
-      "readable": "Tropical Fish Spawn Egg",
-      "texture": "1.16/tropical_fish_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:turtle_spawn_egg",
-      "readable": "Turtle Spawn Egg",
-      "texture": "1.16/turtle_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:mooshroom_spawn_egg",
-      "readable": "Mooshroom Spawn Egg",
-      "texture": "1.16/mooshroom_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:trader_llama_spawn_egg",
-      "readable": "Trader Llama Spawn Egg",
-      "texture": "1.16/trader_llama_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:villager_spawn_egg",
-      "readable": "Villager Spawn Egg",
-      "texture": "1.16/villager_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:wandering_trader_spawn_egg",
-      "readable": "Wandering Trader Spawn Egg",
-      "texture": "1.16/wandering_trader_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:drowned_spawn_egg",
-      "readable": "Drowned Spawn Egg",
-      "texture": "1.16/drowned_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:husk_spawn_egg",
-      "readable": "Husk Spawn Egg",
-      "texture": "1.16/husk_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:skeleton_spawn_egg",
-      "readable": "Skeleton Spawn Egg",
-      "texture": "1.16/skeleton_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:skeleton_horse_spawn_egg",
-      "readable": "Skeleton Horse Spawn Egg",
-      "texture": "1.16/skeleton_horse_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:stray_spawn_egg",
-      "readable": "Stray Spawn Egg",
-      "texture": "1.16/stray_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:zombie_spawn_egg",
-      "readable": "Zombie Spawn Egg",
-      "texture": "1.16/zombie_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:zombie_horse_spawn_egg",
-      "readable": "Zombie Horse Spawn Egg",
-      "texture": "1.16/zombie_horse_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:zombie_villager_spawn_egg",
-      "readable": "Zombie Villager Spawn Egg",
-      "texture": "1.16/zombie_villager_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:cave_spider_spawn_egg",
-      "readable": "Cave Spider Spawn Egg",
-      "texture": "1.16/cave_spider_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:spider_spawn_egg",
-      "readable": "Spider Spawn Egg",
-      "texture": "1.16/spider_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:creeper_spawn_egg",
-      "readable": "Creeper Spawn Egg",
-      "texture": "1.16/creeper_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:elder_guardian_spawn_egg",
-      "readable": "Elder Guardian Spawn Egg",
-      "texture": "1.16/elder_guardian_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:guardian_spawn_egg",
-      "readable": "Guardian Spawn Egg",
-      "texture": "1.16/guardian_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:phantom_spawn_egg",
-      "readable": "Phantom Spawn Egg",
-      "texture": "1.16/phantom_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:silverfish_spawn_egg",
-      "readable": "Silverfish Spawn Egg",
-      "texture": "1.16/silverfish_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:slime_spawn_egg",
-      "readable": "Slime Spawn Egg",
-      "texture": "1.16/slime_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:witch_spawn_egg",
-      "readable": "Witch Spawn Egg",
-      "texture": "1.16/witch_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:evoker_spawn_egg",
-      "readable": "Evoker Spawn Egg",
-      "texture": "1.16/evoker_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:pillager_spawn_egg",
-      "readable": "Pillager Spawn Egg",
-      "texture": "1.16/pillager_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:ravager_spawn_egg",
-      "readable": "Ravager Spawn Egg",
-      "texture": "1.16/ravager_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:vex_spawn_egg",
-      "readable": "Vex Spawn Egg",
-      "texture": "1.16/vex_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:vindicator_spawn_egg",
-      "readable": "Vindicator Spawn Egg",
-      "texture": "1.16/vindicator_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:blaze_spawn_egg",
-      "readable": "Blaze Spawn Egg",
-      "texture": "1.16/blaze_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:ghast_spawn_egg",
-      "readable": "Ghast Spawn Egg",
-      "texture": "1.16/ghast_spawn_egg.png"
-    },
-    {
       "id": "minecraft:hoglin_spawn_egg",
       "readable": "Hoglin Spawn Egg",
       "texture": "1.16/hoglin_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:magma_cube_spawn_egg",
-      "readable": "Magma Cube Spawn Egg",
-      "texture": "1.16/magma_cube_spawn_egg.png"
     },
     {
       "id": "minecraft:piglin_spawn_egg",
@@ -4762,11 +453,6 @@
       "texture": "1.16/strider_spawn_egg.png"
     },
     {
-      "id": "minecraft:wither_skeleton_spawn_egg",
-      "readable": "Wither Skeleton Spawn Egg",
-      "texture": "1.16/wither_skeleton_spawn_egg.png"
-    },
-    {
       "id": "minecraft:zoglin_spawn_egg",
       "readable": "Zoglin Spawn Egg",
       "texture": "1.16/zoglin_spawn_egg.png"
@@ -4777,109 +463,1089 @@
       "texture": "1.16/zombified_piglin_spawn_egg.png"
     },
     {
-      "id": "minecraft:enderman_spawn_egg",
-      "readable": "Enderman Spawn Egg",
-      "texture": "1.16/enderman_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:endermite_spawn_egg",
-      "readable": "Endermite Spawn Egg",
-      "texture": "1.16/endermite_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:shulker_spawn_egg",
-      "readable": "Shulker Spawn Egg",
-      "texture": "1.16/shulker_spawn_egg.png"
-    },
-    {
-      "id": "minecraft:grass",
-      "readable": "Grass",
-      "texture": "1.16/grass.png"
-    },
-    {
-      "id": "minecraft:petrified_oak_slab",
-      "readable": "Petrified Oak Slab",
-      "texture": "1.16/petrified_oak_slab.png"
-    },
-    {
-      "id": "minecraft:frosted_ice",
-      "readable": "Frosted Ice",
-      "texture": "1.16/frosted_ice.png"
-    },
-    {
-      "id": "minecraft:grass_path",
-      "readable": "Grass Path",
-      "texture": "1.16/grass_path.png"
-    },
-    {
-      "id": "minecraft:command_block_minecart",
-      "readable": "Minecart with Command Block",
-      "texture": "1.16/command_block_minecart.png"
-    },
-    {
-      "id": "minecraft:knowledge_book",
-      "readable": "Knowledge Book",
-      "texture": "1.16/knowledge_book.png"
-    },
-    {
-      "id": "minecraft:written_book",
-      "readable": "Written Book",
-      "texture": "1.16/written_book.png"
-    },
-    {
-      "id": "minecraft:filled_map",
-      "readable": "Map",
-      "texture": "1.16/filled_map.png"
-    },
-    {
-      "id": "minecraft:scute",
-      "readable": "Scute",
-      "texture": "1.16/scute.png"
-    },
-    {
-      "id": "minecraft:command_block",
-      "readable": "Command Block",
-      "texture": "1.16/command_block.png"
-    },
-    {
-      "id": "minecraft:repeating_command_block",
-      "readable": "Repeating Command Block",
-      "texture": "1.16/repeating_command_block.png"
-    },
-    {
-      "id": "minecraft:chain_command_block",
-      "readable": "Chain Command Block",
-      "texture": "1.16/chain_command_block.png"
-    },
-    {
-      "id": "minecraft:barrier",
-      "readable": "Barrier",
-      "texture": "1.16/barrier.png"
-    },
-    {
-      "id": "minecraft:structure_block",
-      "readable": "Structure Block",
-      "texture": "1.16/structure_block.png"
-    },
-    {
-      "id": "minecraft:structure_void",
-      "readable": "Structure Void",
-      "texture": "1.16/structure_void.png"
-    },
-    {
-      "id": "minecraft:debug_stick",
-      "readable": "Debug Stick",
-      "texture": "1.16/debug_stick.png"
-    },
-    {
-      "id": "minecraft:jigsaw",
-      "readable": "Jigsaw Block",
-      "texture": "1.16/jigsaw.png"
-    },
-    {
       "id": "minecraft:chain",
       "readable": "Chain",
       "texture": "1.16/chain.png"
     }
+  ],
+  "remove": ["minecraft:zombie_pigman_spawn_egg"],
+  "update": {
+    "minecraft:purpur_pillar": {
+      "texture": "1.16/purpur_pillar.png"
+    },
+    "minecraft:smooth_quartz": {
+      "readable": "Smooth Quartz Block"
+    },
+    "minecraft:white_banner": {
+      "texture": "1.16/white_banner.png"
+    },
+    "minecraft:light_gray_banner": {
+      "texture": "1.16/light_gray_banner.png"
+    },
+    "minecraft:gray_banner": {
+      "texture": "1.16/gray_banner.png"
+    },
+    "minecraft:black_banner": {
+      "texture": "1.16/black_banner.png"
+    },
+    "minecraft:brown_banner": {
+      "texture": "1.16/brown_banner.png"
+    },
+    "minecraft:red_banner": {
+      "texture": "1.16/red_banner.png"
+    },
+    "minecraft:orange_banner": {
+      "texture": "1.16/orange_banner.png"
+    },
+    "minecraft:yellow_banner": {
+      "texture": "1.16/yellow_banner.png"
+    },
+    "minecraft:lime_banner": {
+      "texture": "1.16/lime_banner.png"
+    },
+    "minecraft:green_banner": {
+      "texture": "1.16/green_banner.png"
+    },
+    "minecraft:cyan_banner": {
+      "texture": "1.16/cyan_banner.png"
+    },
+    "minecraft:light_blue_banner": {
+      "texture": "1.16/light_blue_banner.png"
+    },
+    "minecraft:blue_banner": {
+      "texture": "1.16/blue_banner.png"
+    },
+    "minecraft:purple_banner": {
+      "texture": "1.16/purple_banner.png"
+    },
+    "minecraft:magenta_banner": {
+      "texture": "1.16/magenta_banner.png"
+    },
+    "minecraft:pink_banner": {
+      "texture": "1.16/pink_banner.png"
+    },
+    "minecraft:nether_wart_block": {
+      "texture": "1.16/nether_wart_block.png"
+    },
+    "minecraft:dragon_head": {
+      "texture": "1.16/dragon_head.png"
+    },
+    "minecraft:wooden_hoe": {
+      "texture": "1.16/wooden_hoe.png"
+    },
+    "minecraft:golden_pickaxe": {
+      "texture": "1.16/golden_pickaxe.png"
+    },
+    "minecraft:golden_hoe": {
+      "texture": "1.16/golden_hoe.png"
+    },
+    "minecraft:diamond_shovel": {
+      "texture": "1.16/diamond_shovel.png"
+    },
+    "minecraft:diamond_pickaxe": {
+      "texture": "1.16/diamond_pickaxe.png"
+    },
+    "minecraft:diamond_axe": {
+      "texture": "1.16/diamond_axe.png"
+    },
+    "minecraft:diamond_hoe": {
+      "texture": "1.16/diamond_hoe.png"
+    },
+    "minecraft:diamond_sword": {
+      "texture": "1.16/diamond_sword.png"
+    },
+    "minecraft:diamond_helmet": {
+      "texture": "1.16/diamond_helmet.png"
+    },
+    "minecraft:diamond_leggings": {
+      "texture": "1.16/diamond_leggings.png"
+    },
+    "minecraft:diamond_boots": {
+      "texture": "1.16/diamond_boots.png"
+    },
+    "minecraft:clay_ball": {
+      "readable": "Clay Ball"
+    },
+    "minecraft:jigsaw": {
+      "texture": "1.16/jigsaw.png"
+    }
+  },
+  "order": [
+    "minecraft:oak_log",
+    "minecraft:oak_wood",
+    "minecraft:stripped_oak_log",
+    "minecraft:stripped_oak_wood",
+    "minecraft:oak_planks",
+    "minecraft:oak_stairs",
+    "minecraft:oak_slab",
+    "minecraft:oak_fence",
+    "minecraft:oak_fence_gate",
+    "minecraft:oak_door",
+    "minecraft:oak_trapdoor",
+    "minecraft:oak_pressure_plate",
+    "minecraft:oak_button",
+    "minecraft:spruce_log",
+    "minecraft:spruce_wood",
+    "minecraft:stripped_spruce_log",
+    "minecraft:stripped_spruce_wood",
+    "minecraft:spruce_planks",
+    "minecraft:spruce_stairs",
+    "minecraft:spruce_slab",
+    "minecraft:spruce_fence",
+    "minecraft:spruce_fence_gate",
+    "minecraft:spruce_door",
+    "minecraft:spruce_trapdoor",
+    "minecraft:spruce_pressure_plate",
+    "minecraft:spruce_button",
+    "minecraft:birch_log",
+    "minecraft:birch_wood",
+    "minecraft:stripped_birch_log",
+    "minecraft:stripped_birch_wood",
+    "minecraft:birch_planks",
+    "minecraft:birch_stairs",
+    "minecraft:birch_slab",
+    "minecraft:birch_fence",
+    "minecraft:birch_fence_gate",
+    "minecraft:birch_door",
+    "minecraft:birch_trapdoor",
+    "minecraft:birch_pressure_plate",
+    "minecraft:birch_button",
+    "minecraft:jungle_log",
+    "minecraft:jungle_wood",
+    "minecraft:stripped_jungle_log",
+    "minecraft:stripped_jungle_wood",
+    "minecraft:jungle_planks",
+    "minecraft:jungle_stairs",
+    "minecraft:jungle_slab",
+    "minecraft:jungle_fence",
+    "minecraft:jungle_fence_gate",
+    "minecraft:jungle_door",
+    "minecraft:jungle_trapdoor",
+    "minecraft:jungle_pressure_plate",
+    "minecraft:jungle_button",
+    "minecraft:acacia_log",
+    "minecraft:acacia_wood",
+    "minecraft:stripped_acacia_log",
+    "minecraft:stripped_acacia_wood",
+    "minecraft:acacia_planks",
+    "minecraft:acacia_stairs",
+    "minecraft:acacia_slab",
+    "minecraft:acacia_fence",
+    "minecraft:acacia_fence_gate",
+    "minecraft:acacia_door",
+    "minecraft:acacia_trapdoor",
+    "minecraft:acacia_pressure_plate",
+    "minecraft:acacia_button",
+    "minecraft:dark_oak_log",
+    "minecraft:dark_oak_wood",
+    "minecraft:stripped_dark_oak_log",
+    "minecraft:stripped_dark_oak_wood",
+    "minecraft:dark_oak_planks",
+    "minecraft:dark_oak_stairs",
+    "minecraft:dark_oak_slab",
+    "minecraft:dark_oak_fence",
+    "minecraft:dark_oak_fence_gate",
+    "minecraft:dark_oak_door",
+    "minecraft:dark_oak_trapdoor",
+    "minecraft:dark_oak_pressure_plate",
+    "minecraft:dark_oak_button",
+    "minecraft:crimson_stem",
+    "minecraft:crimson_hyphae",
+    "minecraft:stripped_crimson_stem",
+    "minecraft:stripped_crimson_hyphae",
+    "minecraft:crimson_planks",
+    "minecraft:crimson_stairs",
+    "minecraft:crimson_slab",
+    "minecraft:crimson_fence",
+    "minecraft:crimson_fence_gate",
+    "minecraft:crimson_door",
+    "minecraft:crimson_trapdoor",
+    "minecraft:crimson_pressure_plate",
+    "minecraft:crimson_button",
+    "minecraft:warped_stem",
+    "minecraft:warped_hyphae",
+    "minecraft:stripped_warped_stem",
+    "minecraft:stripped_warped_hyphae",
+    "minecraft:warped_planks",
+    "minecraft:warped_stairs",
+    "minecraft:warped_slab",
+    "minecraft:warped_fence",
+    "minecraft:warped_fence_gate",
+    "minecraft:warped_door",
+    "minecraft:warped_trapdoor",
+    "minecraft:warped_pressure_plate",
+    "minecraft:warped_button",
+    "minecraft:stone",
+    "minecraft:stone_stairs",
+    "minecraft:stone_slab",
+    "minecraft:stone_pressure_plate",
+    "minecraft:stone_button",
+    "minecraft:cobblestone",
+    "minecraft:cobblestone_stairs",
+    "minecraft:cobblestone_slab",
+    "minecraft:cobblestone_wall",
+    "minecraft:mossy_cobblestone",
+    "minecraft:mossy_cobblestone_stairs",
+    "minecraft:mossy_cobblestone_slab",
+    "minecraft:mossy_cobblestone_wall",
+    "minecraft:smooth_stone",
+    "minecraft:smooth_stone_slab",
+    "minecraft:stone_bricks",
+    "minecraft:cracked_stone_bricks",
+    "minecraft:stone_brick_stairs",
+    "minecraft:stone_brick_slab",
+    "minecraft:stone_brick_wall",
+    "minecraft:chiseled_stone_bricks",
+    "minecraft:mossy_stone_bricks",
+    "minecraft:mossy_stone_brick_stairs",
+    "minecraft:mossy_stone_brick_slab",
+    "minecraft:mossy_stone_brick_wall",
+    "minecraft:granite",
+    "minecraft:granite_stairs",
+    "minecraft:granite_slab",
+    "minecraft:granite_wall",
+    "minecraft:polished_granite",
+    "minecraft:polished_granite_stairs",
+    "minecraft:polished_granite_slab",
+    "minecraft:diorite",
+    "minecraft:diorite_stairs",
+    "minecraft:diorite_slab",
+    "minecraft:diorite_wall",
+    "minecraft:polished_diorite",
+    "minecraft:polished_diorite_stairs",
+    "minecraft:polished_diorite_slab",
+    "minecraft:andesite",
+    "minecraft:andesite_stairs",
+    "minecraft:andesite_slab",
+    "minecraft:andesite_wall",
+    "minecraft:polished_andesite",
+    "minecraft:polished_andesite_stairs",
+    "minecraft:polished_andesite_slab",
+    "minecraft:bricks",
+    "minecraft:brick_stairs",
+    "minecraft:brick_slab",
+    "minecraft:brick_wall",
+    "minecraft:sandstone",
+    "minecraft:sandstone_stairs",
+    "minecraft:sandstone_slab",
+    "minecraft:sandstone_wall",
+    "minecraft:chiseled_sandstone",
+    "minecraft:smooth_sandstone",
+    "minecraft:smooth_sandstone_stairs",
+    "minecraft:smooth_sandstone_slab",
+    "minecraft:cut_sandstone",
+    "minecraft:cut_sandstone_slab",
+    "minecraft:red_sandstone",
+    "minecraft:red_sandstone_stairs",
+    "minecraft:red_sandstone_slab",
+    "minecraft:red_sandstone_wall",
+    "minecraft:chiseled_red_sandstone",
+    "minecraft:smooth_red_sandstone",
+    "minecraft:smooth_red_sandstone_stairs",
+    "minecraft:smooth_red_sandstone_slab",
+    "minecraft:cut_red_sandstone",
+    "minecraft:cut_red_sandstone_slab",
+    "minecraft:sea_lantern",
+    "minecraft:prismarine",
+    "minecraft:prismarine_stairs",
+    "minecraft:prismarine_slab",
+    "minecraft:prismarine_wall",
+    "minecraft:prismarine_bricks",
+    "minecraft:prismarine_brick_stairs",
+    "minecraft:prismarine_brick_slab",
+    "minecraft:dark_prismarine",
+    "minecraft:dark_prismarine_stairs",
+    "minecraft:dark_prismarine_slab",
+    "minecraft:netherrack",
+    "minecraft:nether_bricks",
+    "minecraft:cracked_nether_bricks",
+    "minecraft:nether_brick_stairs",
+    "minecraft:nether_brick_slab",
+    "minecraft:nether_brick_wall",
+    "minecraft:nether_brick_fence",
+    "minecraft:chiseled_nether_bricks",
+    "minecraft:red_nether_bricks",
+    "minecraft:red_nether_brick_stairs",
+    "minecraft:red_nether_brick_slab",
+    "minecraft:red_nether_brick_wall",
+    "minecraft:basalt",
+    "minecraft:polished_basalt",
+    "minecraft:blackstone",
+    "minecraft:gilded_blackstone",
+    "minecraft:blackstone_stairs",
+    "minecraft:blackstone_slab",
+    "minecraft:blackstone_wall",
+    "minecraft:chiseled_polished_blackstone",
+    "minecraft:polished_blackstone",
+    "minecraft:polished_blackstone_stairs",
+    "minecraft:polished_blackstone_slab",
+    "minecraft:polished_blackstone_wall",
+    "minecraft:polished_blackstone_pressure_plate",
+    "minecraft:polished_blackstone_button",
+    "minecraft:polished_blackstone_bricks",
+    "minecraft:cracked_polished_blackstone_bricks",
+    "minecraft:polished_blackstone_brick_stairs",
+    "minecraft:polished_blackstone_brick_slab",
+    "minecraft:polished_blackstone_brick_wall",
+    "minecraft:end_stone",
+    "minecraft:end_stone_bricks",
+    "minecraft:end_stone_brick_stairs",
+    "minecraft:end_stone_brick_slab",
+    "minecraft:end_stone_brick_wall",
+    "minecraft:purpur_block",
+    "minecraft:purpur_pillar",
+    "minecraft:purpur_stairs",
+    "minecraft:purpur_slab",
+    "minecraft:coal_block",
+    "minecraft:iron_block",
+    "minecraft:iron_bars",
+    "minecraft:iron_door",
+    "minecraft:iron_trapdoor",
+    "minecraft:heavy_weighted_pressure_plate",
+    "minecraft:gold_block",
+    "minecraft:light_weighted_pressure_plate",
+    "minecraft:redstone_block",
+    "minecraft:emerald_block",
+    "minecraft:lapis_block",
+    "minecraft:diamond_block",
+    "minecraft:netherite_block",
+    "minecraft:quartz_block",
+    "minecraft:quartz_stairs",
+    "minecraft:quartz_slab",
+    "minecraft:chiseled_quartz_block",
+    "minecraft:quartz_bricks",
+    "minecraft:quartz_pillar",
+    "minecraft:smooth_quartz",
+    "minecraft:smooth_quartz_stairs",
+    "minecraft:smooth_quartz_slab",
+    "minecraft:white_wool",
+    "minecraft:light_gray_wool",
+    "minecraft:gray_wool",
+    "minecraft:black_wool",
+    "minecraft:brown_wool",
+    "minecraft:red_wool",
+    "minecraft:orange_wool",
+    "minecraft:yellow_wool",
+    "minecraft:lime_wool",
+    "minecraft:green_wool",
+    "minecraft:cyan_wool",
+    "minecraft:light_blue_wool",
+    "minecraft:blue_wool",
+    "minecraft:purple_wool",
+    "minecraft:magenta_wool",
+    "minecraft:pink_wool",
+    "minecraft:white_carpet",
+    "minecraft:light_gray_carpet",
+    "minecraft:gray_carpet",
+    "minecraft:black_carpet",
+    "minecraft:brown_carpet",
+    "minecraft:red_carpet",
+    "minecraft:orange_carpet",
+    "minecraft:yellow_carpet",
+    "minecraft:lime_carpet",
+    "minecraft:green_carpet",
+    "minecraft:cyan_carpet",
+    "minecraft:light_blue_carpet",
+    "minecraft:blue_carpet",
+    "minecraft:purple_carpet",
+    "minecraft:magenta_carpet",
+    "minecraft:pink_carpet",
+    "minecraft:terracotta",
+    "minecraft:white_terracotta",
+    "minecraft:light_gray_terracotta",
+    "minecraft:gray_terracotta",
+    "minecraft:black_terracotta",
+    "minecraft:brown_terracotta",
+    "minecraft:red_terracotta",
+    "minecraft:orange_terracotta",
+    "minecraft:yellow_terracotta",
+    "minecraft:lime_terracotta",
+    "minecraft:green_terracotta",
+    "minecraft:cyan_terracotta",
+    "minecraft:light_blue_terracotta",
+    "minecraft:blue_terracotta",
+    "minecraft:purple_terracotta",
+    "minecraft:magenta_terracotta",
+    "minecraft:pink_terracotta",
+    "minecraft:white_concrete",
+    "minecraft:light_gray_concrete",
+    "minecraft:gray_concrete",
+    "minecraft:black_concrete",
+    "minecraft:brown_concrete",
+    "minecraft:red_concrete",
+    "minecraft:orange_concrete",
+    "minecraft:yellow_concrete",
+    "minecraft:lime_concrete",
+    "minecraft:green_concrete",
+    "minecraft:cyan_concrete",
+    "minecraft:light_blue_concrete",
+    "minecraft:blue_concrete",
+    "minecraft:purple_concrete",
+    "minecraft:magenta_concrete",
+    "minecraft:pink_concrete",
+    "minecraft:white_concrete_powder",
+    "minecraft:light_gray_concrete_powder",
+    "minecraft:gray_concrete_powder",
+    "minecraft:black_concrete_powder",
+    "minecraft:brown_concrete_powder",
+    "minecraft:red_concrete_powder",
+    "minecraft:orange_concrete_powder",
+    "minecraft:yellow_concrete_powder",
+    "minecraft:lime_concrete_powder",
+    "minecraft:green_concrete_powder",
+    "minecraft:cyan_concrete_powder",
+    "minecraft:light_blue_concrete_powder",
+    "minecraft:blue_concrete_powder",
+    "minecraft:purple_concrete_powder",
+    "minecraft:magenta_concrete_powder",
+    "minecraft:pink_concrete_powder",
+    "minecraft:white_glazed_terracotta",
+    "minecraft:light_gray_glazed_terracotta",
+    "minecraft:gray_glazed_terracotta",
+    "minecraft:black_glazed_terracotta",
+    "minecraft:brown_glazed_terracotta",
+    "minecraft:red_glazed_terracotta",
+    "minecraft:orange_glazed_terracotta",
+    "minecraft:yellow_glazed_terracotta",
+    "minecraft:lime_glazed_terracotta",
+    "minecraft:green_glazed_terracotta",
+    "minecraft:cyan_glazed_terracotta",
+    "minecraft:light_blue_glazed_terracotta",
+    "minecraft:blue_glazed_terracotta",
+    "minecraft:purple_glazed_terracotta",
+    "minecraft:magenta_glazed_terracotta",
+    "minecraft:pink_glazed_terracotta",
+    "minecraft:glass",
+    "minecraft:white_stained_glass",
+    "minecraft:light_gray_stained_glass",
+    "minecraft:gray_stained_glass",
+    "minecraft:black_stained_glass",
+    "minecraft:brown_stained_glass",
+    "minecraft:red_stained_glass",
+    "minecraft:orange_stained_glass",
+    "minecraft:yellow_stained_glass",
+    "minecraft:lime_stained_glass",
+    "minecraft:green_stained_glass",
+    "minecraft:cyan_stained_glass",
+    "minecraft:light_blue_stained_glass",
+    "minecraft:blue_stained_glass",
+    "minecraft:purple_stained_glass",
+    "minecraft:magenta_stained_glass",
+    "minecraft:pink_stained_glass",
+    "minecraft:glass_pane",
+    "minecraft:white_stained_glass_pane",
+    "minecraft:light_gray_stained_glass_pane",
+    "minecraft:gray_stained_glass_pane",
+    "minecraft:black_stained_glass_pane",
+    "minecraft:brown_stained_glass_pane",
+    "minecraft:red_stained_glass_pane",
+    "minecraft:orange_stained_glass_pane",
+    "minecraft:yellow_stained_glass_pane",
+    "minecraft:lime_stained_glass_pane",
+    "minecraft:green_stained_glass_pane",
+    "minecraft:cyan_stained_glass_pane",
+    "minecraft:light_blue_stained_glass_pane",
+    "minecraft:blue_stained_glass_pane",
+    "minecraft:purple_stained_glass_pane",
+    "minecraft:magenta_stained_glass_pane",
+    "minecraft:pink_stained_glass_pane",
+    "minecraft:shulker_box",
+    "minecraft:white_shulker_box",
+    "minecraft:light_gray_shulker_box",
+    "minecraft:gray_shulker_box",
+    "minecraft:black_shulker_box",
+    "minecraft:brown_shulker_box",
+    "minecraft:red_shulker_box",
+    "minecraft:orange_shulker_box",
+    "minecraft:yellow_shulker_box",
+    "minecraft:lime_shulker_box",
+    "minecraft:green_shulker_box",
+    "minecraft:cyan_shulker_box",
+    "minecraft:light_blue_shulker_box",
+    "minecraft:blue_shulker_box",
+    "minecraft:purple_shulker_box",
+    "minecraft:magenta_shulker_box",
+    "minecraft:pink_shulker_box",
+    "minecraft:white_bed",
+    "minecraft:light_gray_bed",
+    "minecraft:gray_bed",
+    "minecraft:black_bed",
+    "minecraft:brown_bed",
+    "minecraft:red_bed",
+    "minecraft:orange_bed",
+    "minecraft:yellow_bed",
+    "minecraft:lime_bed",
+    "minecraft:green_bed",
+    "minecraft:cyan_bed",
+    "minecraft:light_blue_bed",
+    "minecraft:blue_bed",
+    "minecraft:purple_bed",
+    "minecraft:magenta_bed",
+    "minecraft:pink_bed",
+    "minecraft:white_banner",
+    "minecraft:light_gray_banner",
+    "minecraft:gray_banner",
+    "minecraft:black_banner",
+    "minecraft:brown_banner",
+    "minecraft:red_banner",
+    "minecraft:orange_banner",
+    "minecraft:yellow_banner",
+    "minecraft:lime_banner",
+    "minecraft:green_banner",
+    "minecraft:cyan_banner",
+    "minecraft:light_blue_banner",
+    "minecraft:blue_banner",
+    "minecraft:purple_banner",
+    "minecraft:magenta_banner",
+    "minecraft:pink_banner",
+    "minecraft:grass_block",
+    "minecraft:podzol",
+    "minecraft:mycelium",
+    "minecraft:dirt",
+    "minecraft:coarse_dirt",
+    "minecraft:farmland",
+    "minecraft:clay",
+    "minecraft:gravel",
+    "minecraft:sand",
+    "minecraft:red_sand",
+    "minecraft:ice",
+    "minecraft:packed_ice",
+    "minecraft:blue_ice",
+    "minecraft:snow_block",
+    "minecraft:snow",
+    "minecraft:magma_block",
+    "minecraft:obsidian",
+    "minecraft:crying_obsidian",
+    "minecraft:crimson_nylium",
+    "minecraft:warped_nylium",
+    "minecraft:soul_sand",
+    "minecraft:soul_soil",
+    "minecraft:bone_block",
+    "minecraft:coal_ore",
+    "minecraft:iron_ore",
+    "minecraft:gold_ore",
+    "minecraft:redstone_ore",
+    "minecraft:emerald_ore",
+    "minecraft:lapis_ore",
+    "minecraft:diamond_ore",
+    "minecraft:nether_gold_ore",
+    "minecraft:nether_quartz_ore",
+    "minecraft:ancient_debris",
+    "minecraft:glowstone",
+    "minecraft:mushroom_stem",
+    "minecraft:oak_leaves",
+    "minecraft:spruce_leaves",
+    "minecraft:birch_leaves",
+    "minecraft:jungle_leaves",
+    "minecraft:acacia_leaves",
+    "minecraft:dark_oak_leaves",
+    "minecraft:brown_mushroom_block",
+    "minecraft:red_mushroom_block",
+    "minecraft:nether_wart_block",
+    "minecraft:warped_wart_block",
+    "minecraft:shroomlight",
+    "minecraft:oak_sapling",
+    "minecraft:spruce_sapling",
+    "minecraft:birch_sapling",
+    "minecraft:jungle_sapling",
+    "minecraft:acacia_sapling",
+    "minecraft:dark_oak_sapling",
+    "minecraft:brown_mushroom",
+    "minecraft:red_mushroom",
+    "minecraft:crimson_fungus",
+    "minecraft:warped_fungus",
+    "minecraft:fern",
+    "minecraft:dead_bush",
+    "minecraft:dandelion",
+    "minecraft:poppy",
+    "minecraft:blue_orchid",
+    "minecraft:allium",
+    "minecraft:azure_bluet",
+    "minecraft:red_tulip",
+    "minecraft:orange_tulip",
+    "minecraft:white_tulip",
+    "minecraft:pink_tulip",
+    "minecraft:oxeye_daisy",
+    "minecraft:cornflower",
+    "minecraft:lily_of_the_valley",
+    "minecraft:wither_rose",
+    "minecraft:bamboo",
+    "minecraft:sugar_cane",
+    "minecraft:cactus",
+    "minecraft:crimson_roots",
+    "minecraft:warped_roots",
+    "minecraft:nether_sprouts",
+    "minecraft:weeping_vines",
+    "minecraft:twisting_vines",
+    "minecraft:vine",
+    "minecraft:tall_grass",
+    "minecraft:large_fern",
+    "minecraft:sunflower",
+    "minecraft:lilac",
+    "minecraft:rose_bush",
+    "minecraft:peony",
+    "minecraft:chorus_plant",
+    "minecraft:chorus_flower",
+    "minecraft:turtle_egg",
+    "minecraft:wheat_seeds",
+    "minecraft:cocoa_beans",
+    "minecraft:pumpkin_seeds",
+    "minecraft:melon_seeds",
+    "minecraft:beetroot_seeds",
+    "minecraft:sweet_berries",
+    "minecraft:nether_wart",
+    "minecraft:lily_pad",
+    "minecraft:seagrass",
+    "minecraft:sea_pickle",
+    "minecraft:kelp",
+    "minecraft:dried_kelp_block",
+    "minecraft:tube_coral_block",
+    "minecraft:brain_coral_block",
+    "minecraft:bubble_coral_block",
+    "minecraft:fire_coral_block",
+    "minecraft:horn_coral_block",
+    "minecraft:dead_tube_coral_block",
+    "minecraft:dead_brain_coral_block",
+    "minecraft:dead_bubble_coral_block",
+    "minecraft:dead_fire_coral_block",
+    "minecraft:dead_horn_coral_block",
+    "minecraft:tube_coral",
+    "minecraft:brain_coral",
+    "minecraft:bubble_coral",
+    "minecraft:fire_coral",
+    "minecraft:horn_coral",
+    "minecraft:dead_tube_coral",
+    "minecraft:dead_brain_coral",
+    "minecraft:dead_bubble_coral",
+    "minecraft:dead_fire_coral",
+    "minecraft:dead_horn_coral",
+    "minecraft:tube_coral_fan",
+    "minecraft:brain_coral_fan",
+    "minecraft:bubble_coral_fan",
+    "minecraft:fire_coral_fan",
+    "minecraft:horn_coral_fan",
+    "minecraft:dead_tube_coral_fan",
+    "minecraft:dead_brain_coral_fan",
+    "minecraft:dead_bubble_coral_fan",
+    "minecraft:dead_fire_coral_fan",
+    "minecraft:dead_horn_coral_fan",
+    "minecraft:sponge",
+    "minecraft:wet_sponge",
+    "minecraft:melon",
+    "minecraft:pumpkin",
+    "minecraft:carved_pumpkin",
+    "minecraft:jack_o_lantern",
+    "minecraft:hay_block",
+    "minecraft:bee_nest",
+    "minecraft:honeycomb_block",
+    "minecraft:slime_block",
+    "minecraft:honey_block",
+    "minecraft:cobweb",
+    "minecraft:bedrock",
+    "minecraft:torch",
+    "minecraft:soul_torch",
+    "minecraft:redstone_torch",
+    "minecraft:lantern",
+    "minecraft:soul_lantern",
+    "minecraft:end_rod",
+    "minecraft:redstone_lamp",
+    "minecraft:crafting_table",
+    "minecraft:stonecutter",
+    "minecraft:cartography_table",
+    "minecraft:fletching_table",
+    "minecraft:smithing_table",
+    "minecraft:grindstone",
+    "minecraft:loom",
+    "minecraft:furnace",
+    "minecraft:smoker",
+    "minecraft:blast_furnace",
+    "minecraft:campfire",
+    "minecraft:soul_campfire",
+    "minecraft:anvil",
+    "minecraft:chipped_anvil",
+    "minecraft:damaged_anvil",
+    "minecraft:composter",
+    "minecraft:note_block",
+    "minecraft:jukebox",
+    "minecraft:enchanting_table",
+    "minecraft:end_crystal",
+    "minecraft:brewing_stand",
+    "minecraft:cauldron",
+    "minecraft:bell",
+    "minecraft:beacon",
+    "minecraft:conduit",
+    "minecraft:lodestone",
+    "minecraft:ladder",
+    "minecraft:scaffolding",
+    "minecraft:beehive",
+    "minecraft:flower_pot",
+    "minecraft:armor_stand",
+    "minecraft:item_frame",
+    "minecraft:painting",
+    "minecraft:bookshelf",
+    "minecraft:lectern",
+    "minecraft:oak_sign",
+    "minecraft:spruce_sign",
+    "minecraft:birch_sign",
+    "minecraft:jungle_sign",
+    "minecraft:acacia_sign",
+    "minecraft:dark_oak_sign",
+    "minecraft:crimson_sign",
+    "minecraft:warped_sign",
+    "minecraft:chest",
+    "minecraft:barrel",
+    "minecraft:ender_chest",
+    "minecraft:respawn_anchor",
+    "minecraft:skeleton_skull",
+    "minecraft:wither_skeleton_skull",
+    "minecraft:player_head",
+    "minecraft:zombie_head",
+    "minecraft:creeper_head",
+    "minecraft:dragon_head",
+    "minecraft:dragon_egg",
+    "minecraft:end_portal_frame",
+    "minecraft:ender_eye",
+    "minecraft:infested_stone",
+    "minecraft:infested_cobblestone",
+    "minecraft:infested_stone_bricks",
+    "minecraft:infested_mossy_stone_bricks",
+    "minecraft:infested_cracked_stone_bricks",
+    "minecraft:infested_chiseled_stone_bricks",
+    "minecraft:redstone",
+    "minecraft:repeater",
+    "minecraft:comparator",
+    "minecraft:target",
+    "minecraft:lever",
+    "minecraft:tripwire_hook",
+    "minecraft:string",
+    "minecraft:daylight_detector",
+    "minecraft:piston",
+    "minecraft:sticky_piston",
+    "minecraft:dispenser",
+    "minecraft:dropper",
+    "minecraft:hopper",
+    "minecraft:trapped_chest",
+    "minecraft:observer",
+    "minecraft:rail",
+    "minecraft:powered_rail",
+    "minecraft:detector_rail",
+    "minecraft:activator_rail",
+    "minecraft:minecart",
+    "minecraft:hopper_minecart",
+    "minecraft:chest_minecart",
+    "minecraft:furnace_minecart",
+    "minecraft:tnt_minecart",
+    "minecraft:tnt",
+    "minecraft:wooden_shovel",
+    "minecraft:wooden_pickaxe",
+    "minecraft:wooden_axe",
+    "minecraft:wooden_hoe",
+    "minecraft:stone_shovel",
+    "minecraft:stone_pickaxe",
+    "minecraft:stone_axe",
+    "minecraft:stone_hoe",
+    "minecraft:iron_shovel",
+    "minecraft:iron_pickaxe",
+    "minecraft:iron_axe",
+    "minecraft:iron_hoe",
+    "minecraft:golden_shovel",
+    "minecraft:golden_pickaxe",
+    "minecraft:golden_axe",
+    "minecraft:golden_hoe",
+    "minecraft:diamond_shovel",
+    "minecraft:diamond_pickaxe",
+    "minecraft:diamond_axe",
+    "minecraft:diamond_hoe",
+    "minecraft:netherite_shovel",
+    "minecraft:netherite_pickaxe",
+    "minecraft:netherite_axe",
+    "minecraft:netherite_hoe",
+    "minecraft:bucket",
+    "minecraft:water_bucket",
+    "minecraft:cod_bucket",
+    "minecraft:salmon_bucket",
+    "minecraft:tropical_fish_bucket",
+    "minecraft:pufferfish_bucket",
+    "minecraft:lava_bucket",
+    "minecraft:milk_bucket",
+    "minecraft:fishing_rod",
+    "minecraft:flint_and_steel",
+    "minecraft:fire_charge",
+    "minecraft:bone_meal",
+    "minecraft:shears",
+    "minecraft:name_tag",
+    "minecraft:lead",
+    "minecraft:compass",
+    "minecraft:clock",
+    "minecraft:map",
+    "minecraft:writable_book",
+    "minecraft:ender_pearl",
+    "minecraft:elytra",
+    "minecraft:firework_rocket",
+    "minecraft:saddle",
+    "minecraft:carrot_on_a_stick",
+    "minecraft:warped_fungus_on_a_stick",
+    "minecraft:oak_boat",
+    "minecraft:spruce_boat",
+    "minecraft:birch_boat",
+    "minecraft:jungle_boat",
+    "minecraft:acacia_boat",
+    "minecraft:dark_oak_boat",
+    "minecraft:music_disc_13",
+    "minecraft:music_disc_cat",
+    "minecraft:music_disc_blocks",
+    "minecraft:music_disc_chirp",
+    "minecraft:music_disc_far",
+    "minecraft:music_disc_mall",
+    "minecraft:music_disc_mellohi",
+    "minecraft:music_disc_stal",
+    "minecraft:music_disc_strad",
+    "minecraft:music_disc_ward",
+    "minecraft:music_disc_11",
+    "minecraft:music_disc_wait",
+    "minecraft:music_disc_pigstep",
+    "minecraft:wooden_sword",
+    "minecraft:stone_sword",
+    "minecraft:iron_sword",
+    "minecraft:golden_sword",
+    "minecraft:diamond_sword",
+    "minecraft:netherite_sword",
+    "minecraft:trident",
+    "minecraft:shield",
+    "minecraft:leather_helmet",
+    "minecraft:leather_chestplate",
+    "minecraft:leather_leggings",
+    "minecraft:leather_boots",
+    "minecraft:chainmail_helmet",
+    "minecraft:chainmail_chestplate",
+    "minecraft:chainmail_leggings",
+    "minecraft:chainmail_boots",
+    "minecraft:iron_helmet",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_leggings",
+    "minecraft:iron_boots",
+    "minecraft:golden_helmet",
+    "minecraft:golden_chestplate",
+    "minecraft:golden_leggings",
+    "minecraft:golden_boots",
+    "minecraft:diamond_helmet",
+    "minecraft:diamond_chestplate",
+    "minecraft:diamond_leggings",
+    "minecraft:diamond_boots",
+    "minecraft:netherite_helmet",
+    "minecraft:netherite_chestplate",
+    "minecraft:netherite_leggings",
+    "minecraft:netherite_boots",
+    "minecraft:turtle_helmet",
+    "minecraft:leather_horse_armor",
+    "minecraft:iron_horse_armor",
+    "minecraft:golden_horse_armor",
+    "minecraft:diamond_horse_armor",
+    "minecraft:totem_of_undying",
+    "minecraft:snowball",
+    "minecraft:egg",
+    "minecraft:bow",
+    "minecraft:crossbow",
+    "minecraft:arrow",
+    "minecraft:spectral_arrow",
+    "minecraft:tipped_arrow",
+    "minecraft:apple",
+    "minecraft:golden_apple",
+    "minecraft:enchanted_golden_apple",
+    "minecraft:melon_slice",
+    "minecraft:chorus_fruit",
+    "minecraft:carrot",
+    "minecraft:golden_carrot",
+    "minecraft:potato",
+    "minecraft:baked_potato",
+    "minecraft:poisonous_potato",
+    "minecraft:beetroot",
+    "minecraft:dried_kelp",
+    "minecraft:beef",
+    "minecraft:cooked_beef",
+    "minecraft:porkchop",
+    "minecraft:cooked_porkchop",
+    "minecraft:mutton",
+    "minecraft:cooked_mutton",
+    "minecraft:chicken",
+    "minecraft:cooked_chicken",
+    "minecraft:rabbit",
+    "minecraft:cooked_rabbit",
+    "minecraft:cod",
+    "minecraft:cooked_cod",
+    "minecraft:salmon",
+    "minecraft:cooked_salmon",
+    "minecraft:tropical_fish",
+    "minecraft:pufferfish",
+    "minecraft:bread",
+    "minecraft:cookie",
+    "minecraft:cake",
+    "minecraft:pumpkin_pie",
+    "minecraft:rotten_flesh",
+    "minecraft:spider_eye",
+    "minecraft:mushroom_stew",
+    "minecraft:beetroot_soup",
+    "minecraft:rabbit_stew",
+    "minecraft:suspicious_stew",
+    "minecraft:honey_bottle",
+    "minecraft:potion",
+    "minecraft:splash_potion",
+    "minecraft:lingering_potion",
+    "minecraft:coal",
+    "minecraft:charcoal",
+    "minecraft:emerald",
+    "minecraft:lapis_lazuli",
+    "minecraft:diamond",
+    "minecraft:quartz",
+    "minecraft:iron_nugget",
+    "minecraft:gold_nugget",
+    "minecraft:iron_ingot",
+    "minecraft:gold_ingot",
+    "minecraft:netherite_scrap",
+    "minecraft:netherite_ingot",
+    "minecraft:stick",
+    "minecraft:flint",
+    "minecraft:wheat",
+    "minecraft:bone",
+    "minecraft:feather",
+    "minecraft:leather",
+    "minecraft:rabbit_hide",
+    "minecraft:honeycomb",
+    "minecraft:ink_sac",
+    "minecraft:slime_ball",
+    "minecraft:clay_ball",
+    "minecraft:prismarine_shard",
+    "minecraft:prismarine_crystals",
+    "minecraft:nautilus_shell",
+    "minecraft:heart_of_the_sea",
+    "minecraft:blaze_rod",
+    "minecraft:nether_star",
+    "minecraft:shulker_shell",
+    "minecraft:popped_chorus_fruit",
+    "minecraft:white_dye",
+    "minecraft:light_gray_dye",
+    "minecraft:gray_dye",
+    "minecraft:black_dye",
+    "minecraft:brown_dye",
+    "minecraft:red_dye",
+    "minecraft:orange_dye",
+    "minecraft:yellow_dye",
+    "minecraft:lime_dye",
+    "minecraft:green_dye",
+    "minecraft:cyan_dye",
+    "minecraft:light_blue_dye",
+    "minecraft:blue_dye",
+    "minecraft:purple_dye",
+    "minecraft:magenta_dye",
+    "minecraft:pink_dye",
+    "minecraft:bowl",
+    "minecraft:brick",
+    "minecraft:nether_brick",
+    "minecraft:paper",
+    "minecraft:book",
+    "minecraft:firework_star",
+    "minecraft:glass_bottle",
+    "minecraft:glowstone_dust",
+    "minecraft:gunpowder",
+    "minecraft:dragon_breath",
+    "minecraft:fermented_spider_eye",
+    "minecraft:blaze_powder",
+    "minecraft:sugar",
+    "minecraft:rabbit_foot",
+    "minecraft:glistering_melon_slice",
+    "minecraft:magma_cream",
+    "minecraft:ghast_tear",
+    "minecraft:phantom_membrane",
+    "minecraft:flower_banner_pattern",
+    "minecraft:creeper_banner_pattern",
+    "minecraft:skull_banner_pattern",
+    "minecraft:mojang_banner_pattern",
+    "minecraft:globe_banner_pattern",
+    "minecraft:piglin_banner_pattern",
+    "minecraft:experience_bottle",
+    "minecraft:enchanted_book",
+    "minecraft:spawner",
+    "minecraft:chicken_spawn_egg",
+    "minecraft:cow_spawn_egg",
+    "minecraft:pig_spawn_egg",
+    "minecraft:sheep_spawn_egg",
+    "minecraft:donkey_spawn_egg",
+    "minecraft:horse_spawn_egg",
+    "minecraft:mule_spawn_egg",
+    "minecraft:cat_spawn_egg",
+    "minecraft:parrot_spawn_egg",
+    "minecraft:wolf_spawn_egg",
+    "minecraft:bat_spawn_egg",
+    "minecraft:bee_spawn_egg",
+    "minecraft:fox_spawn_egg",
+    "minecraft:llama_spawn_egg",
+    "minecraft:ocelot_spawn_egg",
+    "minecraft:panda_spawn_egg",
+    "minecraft:polar_bear_spawn_egg",
+    "minecraft:rabbit_spawn_egg",
+    "minecraft:cod_spawn_egg",
+    "minecraft:dolphin_spawn_egg",
+    "minecraft:pufferfish_spawn_egg",
+    "minecraft:salmon_spawn_egg",
+    "minecraft:squid_spawn_egg",
+    "minecraft:tropical_fish_spawn_egg",
+    "minecraft:turtle_spawn_egg",
+    "minecraft:mooshroom_spawn_egg",
+    "minecraft:trader_llama_spawn_egg",
+    "minecraft:villager_spawn_egg",
+    "minecraft:wandering_trader_spawn_egg",
+    "minecraft:drowned_spawn_egg",
+    "minecraft:husk_spawn_egg",
+    "minecraft:skeleton_spawn_egg",
+    "minecraft:skeleton_horse_spawn_egg",
+    "minecraft:stray_spawn_egg",
+    "minecraft:zombie_spawn_egg",
+    "minecraft:zombie_horse_spawn_egg",
+    "minecraft:zombie_villager_spawn_egg",
+    "minecraft:cave_spider_spawn_egg",
+    "minecraft:spider_spawn_egg",
+    "minecraft:creeper_spawn_egg",
+    "minecraft:elder_guardian_spawn_egg",
+    "minecraft:guardian_spawn_egg",
+    "minecraft:phantom_spawn_egg",
+    "minecraft:silverfish_spawn_egg",
+    "minecraft:slime_spawn_egg",
+    "minecraft:witch_spawn_egg",
+    "minecraft:evoker_spawn_egg",
+    "minecraft:pillager_spawn_egg",
+    "minecraft:ravager_spawn_egg",
+    "minecraft:vex_spawn_egg",
+    "minecraft:vindicator_spawn_egg",
+    "minecraft:blaze_spawn_egg",
+    "minecraft:ghast_spawn_egg",
+    "minecraft:hoglin_spawn_egg",
+    "minecraft:magma_cube_spawn_egg",
+    "minecraft:piglin_spawn_egg",
+    "minecraft:piglin_brute_spawn_egg",
+    "minecraft:strider_spawn_egg",
+    "minecraft:wither_skeleton_spawn_egg",
+    "minecraft:zoglin_spawn_egg",
+    "minecraft:zombified_piglin_spawn_egg",
+    "minecraft:enderman_spawn_egg",
+    "minecraft:endermite_spawn_egg",
+    "minecraft:shulker_spawn_egg",
+    "minecraft:grass",
+    "minecraft:petrified_oak_slab",
+    "minecraft:frosted_ice",
+    "minecraft:grass_path",
+    "minecraft:command_block_minecart",
+    "minecraft:knowledge_book",
+    "minecraft:written_book",
+    "minecraft:filled_map",
+    "minecraft:scute",
+    "minecraft:command_block",
+    "minecraft:repeating_command_block",
+    "minecraft:chain_command_block",
+    "minecraft:barrier",
+    "minecraft:structure_block",
+    "minecraft:structure_void",
+    "minecraft:debug_stick",
+    "minecraft:jigsaw",
+    "minecraft:chain"
   ]
 }
