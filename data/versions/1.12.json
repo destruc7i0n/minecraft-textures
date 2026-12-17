@@ -527,11 +527,6 @@
       "texture": "1.12/stone_slab_1.png"
     },
     {
-      "id": "minecraft:stone_slab:2",
-      "readable": "Wooden Slab",
-      "texture": "1.12/stone_slab_2.png"
-    },
-    {
       "id": "minecraft:stone_slab:3",
       "readable": "Cobblestone Slab",
       "texture": "1.12/stone_slab_3.png"
