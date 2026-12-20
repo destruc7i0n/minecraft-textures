@@ -538,6 +538,9 @@
     },
     "minecraft:spawner": {
       "texture": "1.20/spawner.png"
+    },
+    "minecraft:frosted_ice": {
+      "texture": "1.20/frosted_ice.png"
     }
   },
   "remove": ["minecraft:grass", "minecraft:scute"],

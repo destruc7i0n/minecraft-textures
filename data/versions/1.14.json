@@ -2262,6 +2262,9 @@
     },
     "minecraft:lingering_potion": {
       "texture": "1.14/lingering_potion.png"
+    },
+    "minecraft:frosted_ice": {
+      "texture": "1.14/frosted_ice.png"
     }
   },
   "remove": [
