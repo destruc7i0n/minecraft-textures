@@ -3,7 +3,7 @@
   "extends": "1.13",
   "update": {
     "minecraft:lingering_potion|minecraft:awkward": {
-      "texture": "1.14/potions/lingering_potion_water.png"
+      "texture": "1.14/potions/lingering_potion_awkward.png"
     },
     "minecraft:lingering_potion|minecraft:fire_resistance": {
       "texture": "1.14/potions/lingering_potion_fire_resistance.png"
@@ -66,7 +66,7 @@
       "texture": "1.14/potions/lingering_potion_luck.png"
     },
     "minecraft:lingering_potion|minecraft:mundane": {
-      "texture": "1.14/potions/lingering_potion_water.png"
+      "texture": "1.14/potions/lingering_potion_mundane.png"
     },
     "minecraft:lingering_potion|minecraft:night_vision": {
       "texture": "1.14/potions/lingering_potion_night_vision.png"
@@ -111,19 +111,19 @@
       "texture": "1.14/potions/lingering_potion_swiftness.png"
     },
     "minecraft:lingering_potion|minecraft:strong_turtle_master": {
-      "texture": "1.14/potions/lingering_potion_strong_turtle_master.png"
+      "texture": "1.14/potions/lingering_potion_turtle_master_2.png"
     },
     "minecraft:lingering_potion|minecraft:swiftness": {
       "texture": "1.14/potions/lingering_potion_swiftness.png"
     },
     "minecraft:lingering_potion|minecraft:thick": {
-      "texture": "1.14/potions/lingering_potion_water.png"
+      "texture": "1.14/potions/lingering_potion_thick.png"
     },
     "minecraft:lingering_potion|minecraft:turtle_master": {
       "texture": "1.14/potions/lingering_potion_turtle_master.png"
     },
     "minecraft:lingering_potion|minecraft:water": {
-      "texture": "1.14/potions/lingering_potion_water.png"
+      "texture": "1.14/potions/lingering_potion_water_2.png"
     },
     "minecraft:lingering_potion|minecraft:water_breathing": {
       "texture": "1.14/potions/lingering_potion_water_breathing.png"
@@ -135,7 +135,7 @@
       "texture": "1.14/potions/lingering_potion_wither.png"
     },
     "minecraft:potion|minecraft:awkward": {
-      "texture": "1.14/potions/potion_water.png"
+      "texture": "1.14/potions/potion_awkward.png"
     },
     "minecraft:potion|minecraft:fire_resistance": {
       "texture": "1.14/potions/potion_fire_resistance.png"
@@ -198,7 +198,7 @@
       "texture": "1.14/potions/potion_luck.png"
     },
     "minecraft:potion|minecraft:mundane": {
-      "texture": "1.14/potions/potion_water.png"
+      "texture": "1.14/potions/potion_mundane.png"
     },
     "minecraft:potion|minecraft:night_vision": {
       "texture": "1.14/potions/potion_night_vision.png"
@@ -243,19 +243,19 @@
       "texture": "1.14/potions/potion_swiftness.png"
     },
     "minecraft:potion|minecraft:strong_turtle_master": {
-      "texture": "1.14/potions/potion_strong_turtle_master.png"
+      "texture": "1.14/potions/potion_turtle_master_2.png"
     },
     "minecraft:potion|minecraft:swiftness": {
       "texture": "1.14/potions/potion_swiftness.png"
     },
     "minecraft:potion|minecraft:thick": {
-      "texture": "1.14/potions/potion_water.png"
+      "texture": "1.14/potions/potion_thick.png"
     },
     "minecraft:potion|minecraft:turtle_master": {
       "texture": "1.14/potions/potion_turtle_master.png"
     },
     "minecraft:potion|minecraft:water": {
-      "texture": "1.14/potions/potion_water.png"
+      "texture": "1.14/potions/potion_water_2.png"
     },
     "minecraft:potion|minecraft:water_breathing": {
       "texture": "1.14/potions/potion_water_breathing.png"
@@ -267,7 +267,7 @@
       "texture": "1.14/potions/potion_wither.png"
     },
     "minecraft:splash_potion|minecraft:awkward": {
-      "texture": "1.14/potions/splash_potion_water.png"
+      "texture": "1.14/potions/splash_potion_awkward.png"
     },
     "minecraft:splash_potion|minecraft:fire_resistance": {
       "texture": "1.14/potions/splash_potion_fire_resistance.png"
@@ -330,7 +330,7 @@
       "texture": "1.14/potions/splash_potion_luck.png"
     },
     "minecraft:splash_potion|minecraft:mundane": {
-      "texture": "1.14/potions/splash_potion_water.png"
+      "texture": "1.14/potions/splash_potion_mundane.png"
     },
     "minecraft:splash_potion|minecraft:night_vision": {
       "texture": "1.14/potions/splash_potion_night_vision.png"
@@ -375,19 +375,19 @@
       "texture": "1.14/potions/splash_potion_swiftness.png"
     },
     "minecraft:splash_potion|minecraft:strong_turtle_master": {
-      "texture": "1.14/potions/splash_potion_strong_turtle_master.png"
+      "texture": "1.14/potions/splash_potion_turtle_master_2.png"
     },
     "minecraft:splash_potion|minecraft:swiftness": {
       "texture": "1.14/potions/splash_potion_swiftness.png"
     },
     "minecraft:splash_potion|minecraft:thick": {
-      "texture": "1.14/potions/splash_potion_water.png"
+      "texture": "1.14/potions/splash_potion_thick.png"
     },
     "minecraft:splash_potion|minecraft:turtle_master": {
       "texture": "1.14/potions/splash_potion_turtle_master.png"
     },
     "minecraft:splash_potion|minecraft:water": {
-      "texture": "1.14/potions/splash_potion_water.png"
+      "texture": "1.14/potions/splash_potion_water_2.png"
     },
     "minecraft:splash_potion|minecraft:water_breathing": {
       "texture": "1.14/potions/splash_potion_water_breathing.png"
@@ -399,7 +399,7 @@
       "texture": "1.14/potions/splash_potion_wither.png"
     },
     "minecraft:tipped_arrow|minecraft:awkward": {
-      "texture": "1.14/potions/tipped_arrow_water.png"
+      "texture": "1.14/potions/tipped_arrow_awkward.png"
     },
     "minecraft:tipped_arrow|minecraft:fire_resistance": {
       "texture": "1.14/potions/tipped_arrow_fire_resistance.png"
@@ -462,7 +462,7 @@
       "texture": "1.14/potions/tipped_arrow_luck.png"
     },
     "minecraft:tipped_arrow|minecraft:mundane": {
-      "texture": "1.14/potions/tipped_arrow_water.png"
+      "texture": "1.14/potions/tipped_arrow_mundane.png"
     },
     "minecraft:tipped_arrow|minecraft:night_vision": {
       "texture": "1.14/potions/tipped_arrow_night_vision.png"
@@ -507,19 +507,19 @@
       "texture": "1.14/potions/tipped_arrow_swiftness.png"
     },
     "minecraft:tipped_arrow|minecraft:strong_turtle_master": {
-      "texture": "1.14/potions/tipped_arrow_strong_turtle_master.png"
+      "texture": "1.14/potions/tipped_arrow_turtle_master_2.png"
     },
     "minecraft:tipped_arrow|minecraft:swiftness": {
       "texture": "1.14/potions/tipped_arrow_swiftness.png"
     },
     "minecraft:tipped_arrow|minecraft:thick": {
-      "texture": "1.14/potions/tipped_arrow_water.png"
+      "texture": "1.14/potions/tipped_arrow_thick.png"
     },
     "minecraft:tipped_arrow|minecraft:turtle_master": {
       "texture": "1.14/potions/tipped_arrow_turtle_master.png"
     },
     "minecraft:tipped_arrow|minecraft:water": {
-      "texture": "1.14/potions/tipped_arrow_water.png"
+      "texture": "1.14/potions/tipped_arrow_water_2.png"
     },
     "minecraft:tipped_arrow|minecraft:water_breathing": {
       "texture": "1.14/potions/tipped_arrow_water_breathing.png"

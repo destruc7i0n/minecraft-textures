@@ -39,8 +39,74 @@
     "minecraft:warped_sign": {
       "texture": "1.18/warped_sign.png"
     },
-    "minecraft:music_disc_pigstep": {
-      "texture": "1.18/music_disc_pigstep.png"
+    "minecraft:oak_door": {
+      "texture": "1.18/oak_door.png"
+    },
+    "minecraft:spruce_door": {
+      "texture": "1.18/spruce_door.png"
+    },
+    "minecraft:birch_door": {
+      "texture": "1.18/birch_door.png"
+    },
+    "minecraft:jungle_door": {
+      "texture": "1.18/jungle_door.png"
+    },
+    "minecraft:acacia_door": {
+      "texture": "1.18/acacia_door.png"
+    },
+    "minecraft:dark_oak_log": {
+      "texture": "1.18/dark_oak_log.png"
+    },
+    "minecraft:stripped_dark_oak_log": {
+      "texture": "1.18/stripped_dark_oak_log.png"
+    },
+    "minecraft:stripped_dark_oak_wood": {
+      "texture": "1.18/stripped_dark_oak_wood.png"
+    },
+    "minecraft:dark_oak_door": {
+      "texture": "1.18/dark_oak_door.png"
+    },
+    "minecraft:crimson_stem": {
+      "texture": "1.18/crimson_stem.png"
+    },
+    "minecraft:warped_stem": {
+      "texture": "1.18/warped_stem.png"
+    },
+    "minecraft:iron_door": {
+      "texture": "1.18/iron_door.png"
+    },
+    "minecraft:red_stained_glass": {
+      "texture": "1.18/red_stained_glass.png"
+    },
+    "minecraft:blue_stained_glass": {
+      "texture": "1.18/blue_stained_glass.png"
+    },
+    "minecraft:red_stained_glass_pane": {
+      "texture": "1.18/red_stained_glass_pane.png"
+    },
+    "minecraft:blue_stained_glass_pane": {
+      "texture": "1.18/blue_stained_glass_pane.png"
+    },
+    "minecraft:dirt_path": {
+      "texture": "1.18/dirt_path.png"
+    },
+    "minecraft:melon_seeds": {
+      "texture": "1.18/melon_seeds.png"
+    },
+    "minecraft:beetroot_seeds": {
+      "texture": "1.18/beetroot_seeds.png"
+    },
+    "minecraft:cartography_table": {
+      "texture": "1.18/cartography_table.png"
+    },
+    "minecraft:campfire": {
+      "texture": "1.18/campfire.png"
+    },
+    "minecraft:soul_campfire": {
+      "texture": "1.18/soul_campfire.png"
+    },
+    "minecraft:lectern": {
+      "texture": "1.18/lectern.png"
     }
   },
   "order": [

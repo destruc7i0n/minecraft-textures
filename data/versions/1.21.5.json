@@ -59,33 +59,6 @@
     }
   ],
   "update": {
-    "minecraft:dead_bush": {
-      "texture": "1.21.5/dead_bush.png"
-    },
-    "minecraft:dandelion": {
-      "texture": "1.21.5/dandelion.png"
-    },
-    "minecraft:wither_rose": {
-      "texture": "1.21.5/wither_rose.png"
-    },
-    "minecraft:cactus": {
-      "texture": "1.21.5/cactus.png"
-    },
-    "minecraft:crimson_roots": {
-      "texture": "1.21.5/crimson_roots.png"
-    },
-    "minecraft:nether_sprouts": {
-      "texture": "1.21.5/nether_sprouts.png"
-    },
-    "minecraft:small_dripleaf": {
-      "texture": "1.21.5/small_dripleaf.png"
-    },
-    "minecraft:enchanted_golden_apple": {
-      "texture": "1.21.5/enchanted_golden_apple.png"
-    },
-    "minecraft:melon_slice": {
-      "texture": "1.21.5/melon_slice.png"
-    },
     "minecraft:chicken_spawn_egg": {
       "texture": "1.21.5/chicken_spawn_egg.png"
     },

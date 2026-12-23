@@ -31,7 +31,7 @@
       "potion": "minecraft:strong_slowness",
       "bedrockPotion": "minecraft:strong_slowness",
       "readable": "Lingering Potion of Slowness",
-      "texture": "1.12/potions/lingering_potion_slowness.png",
+      "texture": "1.13/potions/lingering_potion_slowness.png",
       "tooltip": ["Slowness IV (0:05)"]
     },
     {
@@ -39,7 +39,7 @@
       "potion": "minecraft:strong_turtle_master",
       "bedrockPotion": "minecraft:strong_turtle_master",
       "readable": "Lingering Potion of the Turtle Master",
-      "texture": "1.13/potions/lingering_potion_strong_turtle_master.png",
+      "texture": "1.13/potions/lingering_potion_turtle_master_2.png",
       "tooltip": ["Slowness VI (0:05)", "Resistance IV (0:05)"]
     },
     {
@@ -79,7 +79,7 @@
       "potion": "minecraft:strong_slowness",
       "bedrockPotion": "minecraft:strong_slowness",
       "readable": "Potion of Slowness",
-      "texture": "1.12/potions/potion_slowness.png",
+      "texture": "1.13/potions/potion_slowness.png",
       "tooltip": ["Slowness IV (0:20)"]
     },
     {
@@ -87,7 +87,7 @@
       "potion": "minecraft:strong_turtle_master",
       "bedrockPotion": "minecraft:strong_turtle_master",
       "readable": "Potion of the Turtle Master",
-      "texture": "1.13/potions/potion_strong_turtle_master.png",
+      "texture": "1.13/potions/potion_turtle_master_2.png",
       "tooltip": ["Slowness VI (0:20)", "Resistance IV (0:20)"]
     },
     {
@@ -127,7 +127,7 @@
       "potion": "minecraft:strong_slowness",
       "bedrockPotion": "minecraft:strong_slowness",
       "readable": "Splash Potion of Slowness",
-      "texture": "1.12/potions/splash_potion_slowness.png",
+      "texture": "1.13/potions/splash_potion_slowness.png",
       "tooltip": ["Slowness IV (0:20)"]
     },
     {
@@ -135,7 +135,7 @@
       "potion": "minecraft:strong_turtle_master",
       "bedrockPotion": "minecraft:strong_turtle_master",
       "readable": "Splash Potion of the Turtle Master",
-      "texture": "1.13/potions/splash_potion_strong_turtle_master.png",
+      "texture": "1.13/potions/splash_potion_turtle_master_2.png",
       "tooltip": ["Slowness VI (0:20)", "Resistance IV (0:20)"]
     },
     {
@@ -175,7 +175,7 @@
       "potion": "minecraft:strong_slowness",
       "bedrockPotion": "minecraft:strong_slowness",
       "readable": "Arrow of Slowness",
-      "texture": "1.12/potions/tipped_arrow_slowness.png",
+      "texture": "1.13/potions/tipped_arrow_slowness.png",
       "tooltip": ["Slowness IV (0:02)"]
     },
     {
@@ -183,7 +183,7 @@
       "potion": "minecraft:strong_turtle_master",
       "bedrockPotion": "minecraft:strong_turtle_master",
       "readable": "Arrow of the Turtle Master",
-      "texture": "1.13/potions/tipped_arrow_strong_turtle_master.png",
+      "texture": "1.13/potions/tipped_arrow_turtle_master_2.png",
       "tooltip": ["Slowness VI (0:02)", "Resistance IV (0:02)"]
     },
     {

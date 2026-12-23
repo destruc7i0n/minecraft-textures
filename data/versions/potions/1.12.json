@@ -6,7 +6,7 @@
       "potion": "minecraft:awkward",
       "bedrockPotion": "minecraft:awkward",
       "readable": "Awkward Lingering Potion",
-      "texture": "1.12/potions/lingering_potion_water.png",
+      "texture": "1.12/potions/lingering_potion_awkward.png",
       "tooltip": []
     },
     {
@@ -155,7 +155,7 @@
       "potion": "minecraft:mundane",
       "bedrockPotion": "minecraft:mundane",
       "readable": "Mundane Lingering Potion",
-      "texture": "1.12/potions/lingering_potion_water.png",
+      "texture": "1.12/potions/lingering_potion_mundane.png",
       "tooltip": []
     },
     {
@@ -267,7 +267,7 @@
       "potion": "minecraft:thick",
       "bedrockPotion": "minecraft:thick",
       "readable": "Thick Lingering Potion",
-      "texture": "1.12/potions/lingering_potion_water.png",
+      "texture": "1.12/potions/lingering_potion_thick.png",
       "tooltip": []
     },
     {
@@ -275,7 +275,7 @@
       "potion": "minecraft:water",
       "bedrockPotion": "minecraft:water",
       "readable": "Lingering Water Bottle",
-      "texture": "1.12/potions/lingering_potion_water.png",
+      "texture": "1.12/potions/lingering_potion_water_2.png",
       "tooltip": []
     },
     {
@@ -305,7 +305,7 @@
       "potion": "minecraft:awkward",
       "bedrockPotion": "minecraft:awkward",
       "readable": "Awkward Potion",
-      "texture": "1.12/potions/potion_water.png",
+      "texture": "1.12/potions/potion_awkward.png",
       "tooltip": []
     },
     {
@@ -454,7 +454,7 @@
       "potion": "minecraft:mundane",
       "bedrockPotion": "minecraft:mundane",
       "readable": "Mundane Potion",
-      "texture": "1.12/potions/potion_water.png",
+      "texture": "1.12/potions/potion_mundane.png",
       "tooltip": []
     },
     {
@@ -566,7 +566,7 @@
       "potion": "minecraft:thick",
       "bedrockPotion": "minecraft:thick",
       "readable": "Thick Potion",
-      "texture": "1.12/potions/potion_water.png",
+      "texture": "1.12/potions/potion_thick.png",
       "tooltip": []
     },
     {
@@ -574,7 +574,7 @@
       "potion": "minecraft:water",
       "bedrockPotion": "minecraft:water",
       "readable": "Water Bottle",
-      "texture": "1.12/potions/potion_water.png",
+      "texture": "1.12/potions/potion_water_2.png",
       "tooltip": []
     },
     {
@@ -604,7 +604,7 @@
       "potion": "minecraft:awkward",
       "bedrockPotion": "minecraft:awkward",
       "readable": "Awkward Splash Potion",
-      "texture": "1.12/potions/splash_potion_water.png",
+      "texture": "1.12/potions/splash_potion_awkward.png",
       "tooltip": []
     },
     {
@@ -753,7 +753,7 @@
       "potion": "minecraft:mundane",
       "bedrockPotion": "minecraft:mundane",
       "readable": "Mundane Splash Potion",
-      "texture": "1.12/potions/splash_potion_water.png",
+      "texture": "1.12/potions/splash_potion_mundane.png",
       "tooltip": []
     },
     {
@@ -865,7 +865,7 @@
       "potion": "minecraft:thick",
       "bedrockPotion": "minecraft:thick",
       "readable": "Thick Splash Potion",
-      "texture": "1.12/potions/splash_potion_water.png",
+      "texture": "1.12/potions/splash_potion_thick.png",
       "tooltip": []
     },
     {
@@ -873,7 +873,7 @@
       "potion": "minecraft:water",
       "bedrockPotion": "minecraft:water",
       "readable": "Splash Water Bottle",
-      "texture": "1.12/potions/splash_potion_water.png",
+      "texture": "1.12/potions/splash_potion_water_2.png",
       "tooltip": []
     },
     {
@@ -903,7 +903,7 @@
       "potion": "minecraft:awkward",
       "bedrockPotion": "minecraft:awkward",
       "readable": "Tipped Arrow",
-      "texture": "1.12/potions/tipped_arrow_water.png",
+      "texture": "1.12/potions/tipped_arrow_awkward.png",
       "tooltip": []
     },
     {
@@ -1052,7 +1052,7 @@
       "potion": "minecraft:mundane",
       "bedrockPotion": "minecraft:mundane",
       "readable": "Tipped Arrow",
-      "texture": "1.12/potions/tipped_arrow_water.png",
+      "texture": "1.12/potions/tipped_arrow_mundane.png",
       "tooltip": []
     },
     {
@@ -1164,7 +1164,7 @@
       "potion": "minecraft:thick",
       "bedrockPotion": "minecraft:thick",
       "readable": "Tipped Arrow",
-      "texture": "1.12/potions/tipped_arrow_water.png",
+      "texture": "1.12/potions/tipped_arrow_thick.png",
       "tooltip": []
     },
     {
@@ -1172,7 +1172,7 @@
       "potion": "minecraft:water",
       "bedrockPotion": "minecraft:water",
       "readable": "Arrow of Splashing",
-      "texture": "1.12/potions/tipped_arrow_water.png",
+      "texture": "1.12/potions/tipped_arrow_water_2.png",
       "tooltip": []
     },
     {
