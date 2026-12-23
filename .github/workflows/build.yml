@@ -94,7 +94,7 @@ jobs:
           if-no-files-found: ignore
 
   pages:
-    if: github.ref == 'refs/heads/master'
+    if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
 

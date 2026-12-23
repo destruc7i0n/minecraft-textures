@@ -127,5 +127,5 @@ This project is not affiliated with Mojang Studios.
 [npm-version-href]: https://npmjs.com/package/minecraft-textures
 [npm-downloads-src]: https://img.shields.io/npm/dm/minecraft-textures?style=flat-square
 [npm-downloads-href]: https://npmjs.com/package/minecraft-textures
-[github-actions-src]: https://img.shields.io/github/actions/workflow/status/destruc7i0n/minecraft-textures/build.yml?style=flat-square&branch=master
+[github-actions-src]: https://img.shields.io/github/actions/workflow/status/destruc7i0n/minecraft-textures/build.yml?style=flat-square&branch=main
 [github-actions-href]: https://github.com/destruc7i0n/minecraft-textures/actions/workflows/build.yml
