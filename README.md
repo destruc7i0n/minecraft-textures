@@ -4,7 +4,7 @@
 [![GitHub Actions][github-actions-src]][github-actions-href]
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
 
-Minecraft item texture metadata and PNG assets for versions 1.12 through 26.3.
+Minecraft item texture metadata and PNG assets for versions 1.12 through 26.4.
 
 `npm install minecraft-textures`
 
@@ -14,7 +14,7 @@ Use the generated manifests for item metadata and relative PNG asset paths:
 
 ```js
 import manifestIndex from 'minecraft-textures/manifest/index.json' with { type: 'json' };
-import manifest from 'minecraft-textures/manifest/26.3.json' with { type: 'json' };
+import manifest from 'minecraft-textures/manifest/26.4.json' with { type: 'json' };
 
 const assetBaseUrl = `/minecraft-textures/${manifestIndex.packageVersion}`;
 
@@ -46,7 +46,7 @@ if (hasVersion(version)) {
 }
 
 console.log(versions); // all available versions
-console.log(latestVersion); // '26.3'
+console.log(latestVersion); // '26.4'
 ```
 
 ## Deprecated Base64 Compatibility
@@ -55,7 +55,7 @@ The legacy base64 JSON files are still generated for compatibility, but they
 are deprecated. New consumers should use `minecraft-textures/manifest/*.json`
 plus PNG assets from `dist/textures/assets`.
 
-These imports will be removed in a future major release.
+These imports will be removed in 27.1.
 
 For legacy array JSON:
 
@@ -87,6 +87,10 @@ const sword = textures.items['minecraft:diamond_sword'];
 ```
 
 ## Update Notes
+
+### 26.4.0
+
+- Add 28 items, and add a 26.4 potion manifest with the freezing potions.
 
 ### 26.3.0
 
